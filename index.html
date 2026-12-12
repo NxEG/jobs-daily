@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رادار الوظائف — تقرير يومي للوظائف والفريلانس</title>
+<meta name="description" content="تقرير يومي محدّث بالوظائف المتاحة في مصر (تصميم جرافيك، تسويق إلكتروني، سيو، تصميم مواقع، سائقين) وطلبات الفريلانسر العربية والأجنبية، مع بحث وفلاتر وترتيب.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f7fb; --card:#fff; --ink:#141a24; --muted:#5c6779; --line:#e3e7ef;
+  --accent:#1f6feb; --accent-soft:#e8f0fe; --good:#0f7b4f; --good-soft:#e6f5ee;
+  --warn:#8a5b00; --warn-soft:#fff4dc; --bad:#a3231f; --bad-soft:#fdeceb;
+  --radius:14px; --shadow:0 1px 2px rgba(16,24,40,.06),0 8px 24px rgba(16,24,40,.06);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:'Cairo',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;line-height:1.65}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px 64px}
+header.top{background:linear-gradient(180deg,#fff,#fbfcff);border-bottom:1px solid var(--line)}
+.top-inner{max-width:1180px;margin:0 auto;padding:22px 16px 18px;display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;justify-content:space-between}
+h1{font-size:1.55rem;margin:0 0 4px;font-weight:700;letter-spacing:-.2px}
+.sub{color:var(--muted);font-size:.92rem;margin:0}
+.pill{display:inline-flex;align-items:center;gap:6px;background:var(--accent-soft);color:#0b4bb3;border-radius:999px;padding:4px 12px;font-size:.82rem;font-weight:600}
+.stats{display:flex;gap:10px;flex-wrap:wrap}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 14px;text-align:center;min-width:92px}
+.stat b{display:block;font-size:1.25rem;line-height:1.2}
+.stat span{font-size:.75rem;color:var(--muted)}
+nav.tabs{display:flex;gap:8px;margin:22px 0 16px;flex-wrap:wrap}
+.tab{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:9px 18px;font:inherit;font-weight:600;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.panel{display:none}
+.panel.active{display:block}
+.filters{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px;box-shadow:var(--shadow);display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-bottom:14px}
+.filters .full{grid-column:1/-1}
+label.f{display:flex;flex-direction:column;gap:5px;font-size:.78rem;color:var(--muted);font-weight:600}
+input[type=search],select,input[type=date]{font:inherit;font-size:.9rem;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:10px;padding:9px 11px;width:100%}
+input[type=search]:focus,select:focus,input[type=date]:focus{outline:2px solid var(--accent-soft);border-color:var(--accent)}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.check{display:inline-flex;align-items:center;gap:7px;font-size:.85rem;color:var(--ink);font-weight:600;background:#fff;border:1px solid var(--line);border-radius:10px;padding:9px 12px;cursor:pointer}
+.btn{font:inherit;font-weight:600;font-size:.85rem;border-radius:10px;border:1px solid var(--line);background:#fff;padding:9px 14px;cursor:pointer;color:var(--ink)}
+.btn:hover{background:#f3f5f9}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.count{color:var(--muted);font-size:.86rem;margin:6px 2px 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:10px;position:relative}
+.card h3{margin:0;font-size:1.02rem;line-height:1.45;padding-inline-end:30px}
+.card .co{color:var(--muted);font-size:.86rem;font-weight:600}
+.badges{display:flex;gap:6px;flex-wrap:wrap}
+.b{font-size:.74rem;font-weight:700;border-radius:999px;padding:3px 10px;background:#eef1f6;color:#39445a}
+.b.part{background:var(--good-soft);color:var(--good)}
+.b.remote{background:var(--accent-soft);color:#0b4bb3}
+.b.est{background:var(--warn-soft);color:var(--warn)}
+.b.below{background:var(--bad-soft);color:var(--bad)}
+.b.closed{background:#eceff4;color:#6b7280}
+.salary{font-weight:700;font-size:.95rem}
+.salary small{font-weight:600;color:var(--muted);font-size:.78rem}
+.meta{display:flex;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:.8rem}
+.summary{margin:0;font-size:.9rem;color:#26303f}
+.actions{display:flex;gap:8px;align-items:center;justify-content:space-between;margin-top:auto;padding-top:6px;border-top:1px dashed var(--line)}
+.fav{position:absolute;inset-inline-start:auto;inset-inline-end:14px;top:14px;background:none;border:none;font-size:1.15rem;cursor:pointer;line-height:1;padding:2px;color:#c3cad8}
+.fav.on{color:#e8a800}
+.empty{background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:34px;text-align:center;color:var(--muted)}
+footer.foot{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:.82rem}
+footer.foot p{margin:6px 0}
+.archive-list{display:grid;gap:10px}
+.archive-item{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+@media (max-width:560px){h1{font-size:1.25rem}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <div>
+      <h1>رادار الوظائف <span class="pill" id="datePill">—</span></h1>
+      <p class="sub">وظائف مصر في: تصميم جرافيك، تسويق إلكتروني، سيو، تصميم مواقع، سائقين — وتبويب مستقل لطلبات الفريلانسر العربية والأجنبية بأولوية للسيو.</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><b id="statJobs">0</b><span>وظيفة</span></div>
+      <div class="stat"><b id="statPart">0</b><span>دوام جزئي</span></div>
+      <div class="stat"><b id="statFree">0</b><span>فريلانس</span></div>
+      <div class="stat"><b id="statNew">0</b><span>مضاف اليوم</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <nav class="tabs" role="tablist">
+    <button class="tab" role="tab" aria-selected="true" data-panel="jobs">الوظائف</button>
+    <button class="tab" role="tab" aria-selected="false" data-panel="freelance">الفريلانس</button>
+    <button class="tab" role="tab" aria-selected="false" data-panel="archive">الأرشيف</button>
+  </nav>
+
+  <section class="panel active" id="panel-jobs">
+    <div class="filters">
+      <label class="f full">بحث بالكلمة
+        <input type="search" id="qJobs" placeholder="اسم الوظيفة، الشركة، مدينة، كلمة في الوصف…">
+      </label>
+      <label class="f">المجال<select id="fField"></select></label>
+      <label class="f">المدينة<select id="fCity"></select></label>
+      <label class="f">نوع الدوام<select id="fType"></select></label>
+      <label class="f">المصدر<select id="fSource"></select></label>
+      <label class="f">نطاق الراتب<select id="fSalary">
+        <option value="">الكل</option>
+        <option value="15">15 ألف أو أكثر (معلن/تقديري)</option>
+        <option value="25">25 ألف أو أكثر</option>
+        <option value="40">40 ألف أو أكثر</option>
+        <option value="stated">الراتب معلن في الإعلان فقط</option>
+        <option value="none">غير مذكور</option>
+      </select></label>
+      <label class="f">تاريخ النشر<select id="fDate">
+        <option value="">الكل</option>
+        <option value="1">آخر 24 ساعة</option>
+        <option value="7">آخر 7 أيام</option>
+        <option value="30">آخر 30 يوم</option>
+      </select></label>
+      <label class="f">الترتيب<select id="sortJobs">
+        <option value="priority">الأولوية (جزئي ← أعلى راتب ← الأحدث)</option>
+        <option value="new">الأحدث نشرًا</option>
+        <option value="salary">الأعلى راتبًا</option>
+        <option value="near">الأقرب جغرافيًا</option>
+      </select></label>
+      <label class="f">مدينة الأساس للأقرب<select id="fBase"></select></label>
+      <div class="full row">
+        <label class="check"><input type="checkbox" id="onlyFav"> المفضلة فقط</label>
+        <label class="check"><input type="checkbox" id="onlyStated"> راتب معلن فقط</label>
+        <button class="btn" id="resetJobs">إعادة تعيين</button>
+      </div>
+    </div>
+    <div class="count" id="countJobs"></div>
+    <div class="grid" id="gridJobs"></div>
+  </section>
+
+  <section class="panel" id="panel-freelance">
+    <div class="filters">
+      <label class="f full">بحث بالكلمة
+        <input type="search" id="qFree" placeholder="مشروع، مهارة، عميل…">
+      </label>
+      <label class="f">المجال<select id="fFieldF"></select></label>
+      <label class="f">اللغة/السوق<select id="fLangF">
+        <option value="">الكل</option>
+        <option value="ar">عربي (الخليج/مصر)</option>
+        <option value="en">أجنبي</option>
+      </select></label>
+      <label class="f">المصدر<select id="fSourceF"></select></label>
+      <label class="f">الترتيب<select id="sortF">
+        <option value="priority">الأولوية (سيو ← الأحدث)</option>
+        <option value="new">الأحدث نشرًا</option>
+        <option value="budget">الأعلى ميزانية</option>
+      </select></label>
+      <div class="full row">
+        <label class="check"><input type="checkbox" id="onlyFavF"> المفضلة فقط</label>
+        <button class="btn" id="resetF">إعادة تعيين</button>
+      </div>
+    </div>
+    <div class="count" id="countF"></div>
+    <div class="grid" id="gridF"></div>
+  </section>
+
+  <section class="panel" id="panel-archive">
+    <div class="count">كل تقرير يومي محفوظ كما نُشر. افتح أي يوم لعرض نسخته.</div>
+    <div class="archive-list" id="archiveList"></div>
+  </section>
+
+  <footer class="foot">
+    <p><b>طريقة العمل:</b> كل رابط هنا اتفتح واتأكد إنه شغّال يوم النشر. الراتب ونوع الدوام منقولين من الإعلان نفسه؛ ولو الرقم جاي من تقدير الموقع مكتوب «تقدير الموقع» جنبه، ولو مش معلن مكتوب «غير مذكور» من غير تخمين.</p>
+    <p><b>المصادر:</b> Wuzzuf، Bayt، Jobstore، Naqrajobs، Egyjob، LinkedIn، صفحات التوظيف الرسمية للشركات — وطلبات الفريلانسر من مستقل وFreelancer.com.</p>
+    <p>آخر تحديث: <span id="updated">—</span> · الصفحة تتحدث تلقائيًا كل يوم.</p>
+  </footer>
+</div>
+
+<script>
+const FIELD_AR={seo:'سيو SEO',graphic:'تصميم جرافيك',marketing:'تسويق إلكتروني',webdesign:'تصميم مواقع',driver:'سائق'};
+const TYPE_AR={full:'دوام كامل',part:'دوام جزئي',contract:'تعاقد',freelance:'فريلانس'};
+const CITIES={ 'القاهرة':[30.0444,31.2357],'الجيزة':[30.0131,31.2089],'مدينة نصر':[30.0511,31.3656],'المعادي':[29.9602,31.2569],
+ 'القاهرة الجديدة':[30.0088,31.4913],'التجمع الخامس':[30.0050,31.4913],'مصر الجديدة':[30.0906,31.3346],'مدينة العبور':[30.2192,31.4647],
+ 'الزمالك':[30.0606,31.2197],'الدقي':[30.0380,31.2119],'شبرا':[30.1090,31.2450],'الشيخ زايد':[30.0263,30.9714],'6 أكتوبر':[29.9285,30.9188],
+ 'الإسكندرية':[31.2001,29.9187],'دمنهور':[31.0340,30.4700],'المنصورة':[31.0409,31.3785],'طنطا':[30.7865,31.0004],'أسوان':[24.0889,32.8998],
+ 'الخليج':[25.2048,55.2708],'السعودية':[24.7136,46.6753]};
+const BASE_CITIES={'القاهرة':'القاهرة','الجيزة':'الجيزة','الإسكندرية':'الإسكندرية','دمنهور':'دمنهور','مدينة نصر':'مدينة نصر','القاهرة الجديدة':'القاهرة الجديدة','المعادي':'المعادي'};
+
+let DATA={date:'',generated_at:'',jobs:[],freelance:[]};
+let ARCH=[];let snap=null;
+
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=n=>n==null?'':Number(n).toLocaleString('en-US');
+const favKey=id=>'jobradar:fav:'+id;
+const isFav=id=>localStorage.getItem(favKey(id))==='1';
+const toggleFav=id=>{localStorage.getItem(favKey(id))==='1'?localStorage.removeItem(favKey(id)):localStorage.setItem(favKey(id),'1')};
+const daysAgo=d=>{if(!d)return null;const t=new Date(d+'T00:00:00');if(isNaN(t))return null;return Math.floor((Date.now()-t.getTime())/86400000)};
+const dist=a=>{const b=CITIES[$('#fBase').value]||CITIES['القاهرة'];if(!a||!CITIES[a])return 99999;const [x1,y1]=CITIES[a];return Math.hypot(x1-b[0],y1-b[1])};
+const salaryValue=j=>j.salary&&(j.salary.max||j.salary.min)?(j.salary.max||j.salary.min):null;
+
+function salaryText(j){
+  const s=j.salary||{};
+  if(!s.min&&!s.max)return 'غير مذكور';
+  const cur=s.currency||'EGP';
+  const unit=cur==='EGP'?'ج.م':'$';
+  let t=(s.min&&s.max&&s.min!==s.max)?(fmt(s.min)+' – '+fmt(s.max)+' '+unit):(fmt(s.max||s.min)+' '+unit);
+  if(s.note)t+=' '+s.note;
+  return t;
+}
+function salaryNote(j){
+  const s=j.salary||{};
+  if(!s.min&&!s.max)return '';
+  if(s.source==='estimate')return 'تقدير الموقع';
+  if(s.source==='ad')return 'من الإعلان';
+  return '';
+}
+
+function cardJob(j){
+  const badges=[];
+  badges.push('<span class="b">'+esc(FIELD_AR[j.field]||j.field)+'</span>');
+  if(j.work_type)badges.push('<span class="b '+(j.work_type==='part'?'part':'')+'">'+esc(TYPE_AR[j.work_type]||j.work_type)+'</span>');
+  if(j.remote)badges.push('<span class="b remote">عن بُعد</span>');
+  if(j.status==='closed')badges.push('<span class="b closed">مقفول</span>');
+  if((j.salary||{}).source==='estimate')badges.push('<span class="b est">راتب تقديري</span>');
+  if(j.below_filter)badges.push('<span class="b below">تحت حد 15 ألف</span>');
+  const st=salaryText(j),sn=salaryNote(j);
+  const d=daysAgo(j.posted);
+  return '<article class="card" data-id="'+esc(j.id)+'">'
+   +'<button class="fav '+(isFav(j.id)?'on':'')+'" data-fav="'+esc(j.id)+'" title="حفظ في المفضلة">'+(isFav(j.id)?'★':'☆')+'</button>'
+   +'<h3>'+esc(j.title)+'</h3>'
+   +'<div class="co">'+esc(j.company||'')+'</div>'
+   +'<div class="badges">'+badges.join('')+'</div>'
+   +'<div class="salary">'+esc(st)+(sn?' <small>('+esc(sn)+')</small>':'')+'</div>'
+   +'<div class="meta"><span>📍 '+esc(j.city||'—')+'</span><span>🗂 '+esc(j.source||'')+'</span><span>🗓 '+(j.posted?('نُشر '+esc(j.posted)+(d!=null&&d>=0?' ('+(d===0?'اليوم':d+' يوم')+')':'')):esc(j.posted_text||'تاريخ غير مذكور'))+'</span></div>'
+   +'<p class="summary">'+esc(j.summary||'')+'</p>'
+   +'<div class="actions"><a class="btn primary" href="'+esc(j.url)+'" target="_blank" rel="noopener noreferrer">افتح الإعلان</a><span class="meta"><span>اتحقق: '+esc(j.verified_at||'')+'</span></span></div>'
+   +'</article>';
+}
+function cardFree(f){
+  const badges=['<span class="b">'+esc(FIELD_AR[f.field]||f.field||'')+'</span>'];
+  badges.push('<span class="b '+(f.lang==='ar'?'':'remote')+'">'+(f.lang==='ar'?'عربي':'أجنبي')+'</span>');
+  if(f.status==='closed')badges.push('<span class="b closed">مقفول</span>');
+  return '<article class="card" data-id="'+esc(f.id)+'">'
+   +'<button class="fav '+(isFav(f.id)?'on':'')+'" data-fav="'+esc(f.id)+'" title="حفظ في المفضلة">'+(isFav(f.id)?'★':'☆')+'</button>'
+   +'<h3>'+esc(f.title)+'</h3>'
+   +'<div class="badges">'+badges.join('')+'</div>'
+   +'<div class="salary">'+esc(f.budget_text||'الميزانية غير معلنة')+'</div>'
+   +'<div class="meta"><span>🗂 '+esc(f.source||'')+'</span><span>🗓 '+esc(f.posted_text||(f.posted||'غير مذكور'))+'</span></div>'
+   +'<p class="summary">'+esc(f.summary||'')+'</p>'
+   +'<div class="actions"><a class="btn primary" href="'+esc(f.url)+'" target="_blank" rel="noopener noreferrer">افتح المشروع</a><span class="meta"><span>اتحقق: '+esc(f.verified_at||'')+'</span></span></div>'
+   +'</article>';
+}
+
+function fillSelect(sel,items,keepFirst){
+  const el=$(sel);const cur=el.value;el.innerHTML=keepFirst?el.querySelector('option').outerHTML:'';
+  items.forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=(FIELD_AR[v]||v);el.appendChild(o)});
+  el.value=cur;
+}
+function initFilters(){
+  const jobs=snap?snap.jobs:DATA.jobs, free=snap?snap.freelance:DATA.freelance;
+  const fields=[...new Set(jobs.map(j=>j.field))];
+  fillSelect('#fField',fields,true);
+  fillSelect('#fFieldF',[...new Set(free.map(f=>f.field))],true);
+  const cities=[...new Set(jobs.map(j=>j.city).filter(Boolean))];
+  fillSelect('#fCity',cities,true);
+  const types=[...new Set(jobs.map(j=>j.work_type).filter(Boolean))];
+  const el=$('#fType');el.innerHTML='<option value="">الكل</option>';
+  types.forEach(t=>{const o=document.createElement('option');o.value=t;o.textContent=TYPE_AR[t]||t;el.appendChild(o)});
+  fillSelect('#fSource',[...new Set(jobs.map(j=>j.source).filter(Boolean))],true);
+  fillSelect('#fSourceF',[...new Set(free.map(f=>f.source).filter(Boolean))],true);
+  const b=$('#fBase');b.innerHTML='';
+  Object.keys(BASE_CITIES).forEach(c=>{const o=document.createElement('option');o.value=c;o.textContent=c;b.appendChild(o)});
+  b.value='القاهرة';
+}
+
+function renderJobs(){
+  const jobs=snap?snap.jobs:DATA.jobs;
+  const q=$('#qJobs').value.trim().toLowerCase();
+  const fF=$('#fField').value,fC=$('#fCity').value,fT=$('#fType').value,fS=$('#fSource').value,fSal=$('#fSalary').value,fD=$('#fDate').value;
+  const onlyFav=$('#onlyFav').checked,onlyStated=$('#onlyStated').checked;
+  let list=jobs.filter(j=>{
+    if(q){const hay=[j.title,j.company,j.city,j.summary,j.source,(j.tags||[]).join(' ')].join(' ').toLowerCase();if(!hay.includes(q))return false}
+    if(fF&&j.field!==fF)return false;
+    if(fC&&j.city!==fC)return false;
+    if(fT&&j.work_type!==fT)return false;
+    if(fS&&j.source!==fS)return false;
+    if(onlyFav&&!isFav(j.id))return false;
+    if(onlyStated&&(j.salary||{}).source!=='ad')return false;
+    if(fSal==='none'){if(salaryValue(j)!=null)return false}
+    else if(fSal==='stated'){if((j.salary||{}).source!=='ad')return false}
+    else if(fSal){if(!(salaryValue(j)>=Number(fSal)))return false}
+    if(fD){const d=daysAgo(j.posted);if(d==null||d>Number(fD))return false}
+    return true;
+  });
+  const sort=$('#sortJobs').value;
+  if(sort==='new')list.sort((a,b)=>String(b.posted||'').localeCompare(String(a.posted||''))||(b.added||'').localeCompare(a.added||''));
+  else if(sort==='salary')list.sort((a,b)=>(salaryValue(b)||0)-(salaryValue(a)||0));
+  else if(sort==='near')list.sort((a,b)=>dist(a.city)-dist(b.city));
+  else list.sort((a,b)=>{
+    const pa=(a.work_type==='part'?1:0),pb=(b.work_type==='part'?1:0);
+    if(pa!==pb)return pb-pa;
+    const sa=salaryValue(a)||0,sb=salaryValue(b)||0;
+    if(sa!==sb)return sb-sa;
+    return String(b.posted||'').localeCompare(String(a.posted||''));
+  });
+  $('#gridJobs').innerHTML=list.length?list.map(cardJob).join(''):'<div class="empty">مفيش نتائج مطابقة للفلاتر الحالية. جرّب توسيع البحث.</div>';
+  $('#countJobs').textContent='الظاهر: '+list.length+' من '+jobs.length+' وظيفة'+(snap?(' — لقطة يوم '+snap.date):'');
+  bindFavs(renderJobs);
+}
+function renderFree(){
+  const free=snap?snap.freelance:DATA.freelance;
+  const q=$('#qFree').value.trim().toLowerCase();
+  const fF=$('#fFieldF').value,fL=$('#fLangF').value,fS=$('#fSourceF').value,onlyFav=$('#onlyFavF').checked;
+  let list=free.filter(f=>{
+    if(q){const hay=[f.title,f.summary,f.source,(f.tags||[]).join(' ')].join(' ').toLowerCase();if(!hay.includes(q))return false}
+    if(fF&&f.field!==fF)return false;
+    if(fL&&f.lang!==fL)return false;
+    if(fS&&f.source!==fS)return false;
+    if(onlyFav&&!isFav(f.id))return false;
+    return true;
+  });
+  const sort=$('#sortF').value;
+  if(sort==='new')list.sort((a,b)=>String(b.posted||'').localeCompare(String(a.posted||'')));
+  else if(sort==='budget')list.sort((a,b)=>(b.budget_value||0)-(a.budget_value||0));
+  else list.sort((a,b)=>{const pa=(a.field==='seo'?1:0),pb=(b.field==='seo'?1:0);if(pa!==pb)return pb-pa;return String(b.posted||'').localeCompare(String(a.posted||''))});
+  $('#gridF').innerHTML=list.length?list.map(cardFree).join(''):'<div class="empty">مفيش مشاريع مطابقة.</div>';
+  $('#countF').textContent='الظاهر: '+list.length+' من '+free.length+' مشروع';
+  bindFavs(renderFree);
+}
+function bindFavs(rerender){
+  document.querySelectorAll('[data-fav]').forEach(b=>b.onclick=()=>{toggleFav(b.dataset.fav);rerender()});
+}
+
+function setStats(){
+  const jobs=snap?snap.jobs:DATA.jobs,free=snap?snap.freelance:DATA.freelance;
+  $('#statJobs').textContent=jobs.length;
+  $('#statPart').textContent=jobs.filter(j=>j.work_type==='part').length;
+  $('#statFree').textContent=free.length;
+  $('#statNew').textContent=jobs.filter(j=>j.added===(snap?snap.date:DATA.date)).length;
+  $('#datePill').textContent=snap?('لقطة '+snap.date):(DATA.date||'—');
+  $('#updated').textContent=DATA.generated_at||'—';
+}
+
+async function loadArchive(){
+  try{const r=await fetch('data/archive/index.json',{cache:'no-store'});const j=await r.json();ARCH=j.snapshots||[]}catch(e){ARCH=[]}
+  $('#archiveList').innerHTML=ARCH.length?ARCH.map(s=>'<div class="archive-item"><div><b>'+esc(s.date)+'</b><div class="meta"><span>'+s.jobs+' وظيفة</span><span>'+s.freelance+' مشروع فريلانس</span></div></div><button class="btn" data-snap="'+esc(s.file)+'">افتح اللقطة</button></div>').join(''):'<div class="empty">الأرشيف لسه فاضي.</div>';
+  document.querySelectorAll('[data-snap]').forEach(b=>b.onclick=async()=>{
+    const r=await fetch(b.dataset.snap,{cache:'no-store'});snap=await r.json();
+    document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.panel==='jobs'));
+    document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('active',p.id==='panel-jobs'));
+    setStats();initFilters();renderJobs();
+  });
+}
+
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{
+  document.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-selected',x===t));
+  document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('active',p.id==='panel-'+t.dataset.panel));
+  if(t.dataset.panel==='archive')loadArchive();
+});
+['#qJobs','#fField','#fCity','#fType','#fSource','#fSalary','#fDate','#sortJobs','#fBase','#onlyFav','#onlyStated'].forEach(s=>{
+  const el=$(s);el.addEventListener(el.tagName==='SELECT'?'change':'input',renderJobs);
+});
+['#qFree','#fFieldF','#fLangF','#fSourceF','#sortF','#onlyFavF'].forEach(s=>{
+  const el=$(s);el.addEventListener(el.tagName==='SELECT'?'change':'input',renderFree);
+});
+$('#resetJobs').onclick=()=>{['#qJobs','#fField','#fCity','#fType','#fSource','#fSalary','#fDate','#onlyFav','#onlyStated'].forEach(s=>{const el=$(s);el.type==='checkbox'?el.checked=false:el.value=''});$('#sortJobs').value='priority';renderJobs()};
+$('#resetF').onclick=()=>{['#qFree','#fFieldF','#fLangF','#fSourceF','#onlyFavF'].forEach(s=>{const el=$(s);el.type==='checkbox'?el.checked=false:el.value=''});$('#sortF').value='priority';renderFree()};
+
+(async function(){
+  try{
+    const r=await fetch('data/report.json',{cache:'no-store'});DATA=await r.json();
+  }catch(e){document.querySelector('.wrap').insertAdjacentHTML('afterbegin','<div class="empty">تعذّر تحميل بيانات التقرير.</div>')}
+  setStats();initFilters();renderJobs();renderFree();
+})();
+</script>
+</body>
+</html>
