@@ -57,6 +57,12 @@ input[type=search]:focus,select:focus,input[type=date]:focus{outline:2px solid v
 .b.est{background:var(--warn-soft);color:var(--warn)}
 .b.below{background:var(--bad-soft);color:var(--bad)}
 .b.closed{background:#eceff4;color:#6b7280}
+.b.kw{background:#f3eefe;color:#5b3fb8}
+.synbox{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:6px 14px;margin-bottom:14px}
+.synbox summary{cursor:pointer;font-weight:700;padding:8px 0}
+.synbox table{width:100%;border-collapse:collapse;font-size:.85rem;margin-bottom:10px}
+.synbox td{border-top:1px solid var(--line);padding:8px 6px;vertical-align:top}
+.synbox td:first-child{font-weight:700;white-space:nowrap;width:140px}
 .salary{font-weight:700;font-size:.95rem}
 .salary small{font-weight:600;color:var(--muted);font-size:.78rem}
 .meta{display:flex;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:.8rem}
@@ -112,6 +118,7 @@ footer.foot p{margin:6px 0}
         <option value="stated">الراتب معلن في الإعلان فقط</option>
         <option value="none">غير مذكور</option>
       </select></label>
+      <label class="f">الكلمة المفتاحية اللي جابت الوظيفة<select id="fKeyword"></select></label>
       <label class="f">تاريخ النشر<select id="fDate">
         <option value="">الكل</option>
         <option value="1">آخر 24 ساعة</option>
@@ -166,6 +173,11 @@ footer.foot p{margin:6px 0}
     <div class="archive-list" id="archiveList"></div>
   </section>
 
+  <details class="synbox">
+    <summary>جدول المرادفات المستخدم في البحث (عربي وإنجليزي وعامي مصري)</summary>
+    <table id="synTable"></table>
+    <p class="meta">المرادفات توسّع البحث فقط؛ الفلتر لا يتوسّع — الوظيفة لازم تكون فعلًا في المجال. الوظائف من مستوى أعلى (مدير/Head) تُعلَّم بأنها مستوى أعلى.</p>
+  </details>
   <footer class="foot">
     <p><b>طريقة العمل:</b> كل رابط هنا اتفتح واتأكد إنه شغّال يوم النشر. الراتب ونوع الدوام منقولين من الإعلان نفسه؛ ولو الرقم جاي من تقدير الموقع مكتوب «تقدير الموقع» جنبه، ولو مش معلن مكتوب «غير مذكور» من غير تخمين.</p>
     <p><b>المصادر:</b> Wuzzuf، Bayt، Jobstore، Naqrajobs، Egyjob، LinkedIn، صفحات التوظيف الرسمية للشركات — وطلبات الفريلانسر من مستقل وFreelancer.com.</p>
@@ -175,6 +187,14 @@ footer.foot p{margin:6px 0}
 
 <script>
 const FIELD_AR={seo:'سيو SEO',graphic:'تصميم جرافيك',marketing:'تسويق إلكتروني',webdesign:'تصميم مواقع',driver:'سائق'};
+const SYNONYMS={
+ seo:['seo specialist','خبير سيو','أخصائي تحسين محركات البحث','seo manager','seo executive','content seo','technical seo','link builder','منشئ محتوى سيو','سيو','seo','aeo'],
+ graphic:['graphic designer','مصمم جرافيك','مصمم دعاية وإعلان','مصمم هوية بصرية','visual designer','brand designer','مصمم سوشيال ميديا','مصمم مطبوعات','موشن جرافيك','motion graphics'],
+ marketing:['digital marketing specialist','مسوق إلكتروني','مسوق رقمي','أخصائي تسويق إلكتروني','performance marketer','media buyer','مسؤول تسويق','growth marketer','مسوق أداء','google ads','تسويق'],
+ webdesign:['web designer','مصمم مواقع','ui/ux designer','مصمم واجهات','مصمم تجربة مستخدم','frontend designer','مصمم متاجر إلكترونية','تصميم مواقع','ui ux'],
+ driver:['driver','سائق','سائق خاص','سائق توصيل','delivery driver','light driver','سائق سيارة','سائق أوبر','سائق كريم','مندوب توصيل','سيارة للإيجار','سيارة بسائق','car with driver','rent a car','إيجار سيارة','ليموزين','سائق بسيارته']
+};
+const SYN_TABLE=[['تصميم جرافيك','Graphic Designer، مصمم جرافيك، مصمم دعاية وإعلان، مصمم هوية بصرية، Visual Designer، Brand Designer، مصمم سوشيال ميديا، مصمم مطبوعات'],['تسويق إلكتروني','Digital Marketing Specialist، مسوق إلكتروني، مسوق رقمي، أخصائي تسويق إلكتروني، Performance Marketer، Media Buyer، مسؤول تسويق، Growth Marketer، مسوق أداء'],['سيو SEO','SEO Specialist، خبير سيو، أخصائي تحسين محركات البحث، SEO Manager، SEO Executive، Content SEO، Technical SEO، Link Builder، منشئ محتوى سيو'],['تصميم مواقع','Web Designer، مصمم مواقع، UI/UX Designer، مصمم واجهات، مصمم تجربة مستخدم، Frontend Designer، مصمم متاجر إلكترونية'],['سائق','Driver، سائق، سائق خاص، سائق توصيل، Delivery Driver، Light Driver، سائق سيارة، سائق أوبر/كريم، مندوب توصيل'],['سيارة','سيارة للإيجار، سيارة بسائق، Car with driver، Rent a car، إيجار سيارة، ليموزين']];
 const TYPE_AR={full:'دوام كامل',part:'دوام جزئي',contract:'تعاقد',freelance:'فريلانس'};
 const CITIES={ 'القاهرة':[30.0444,31.2357],'الجيزة':[30.0131,31.2089],'مدينة نصر':[30.0511,31.3656],'المعادي':[29.9602,31.2569],
  'القاهرة الجديدة':[30.0088,31.4913],'التجمع الخامس':[30.0050,31.4913],'مصر الجديدة':[30.0906,31.3346],'مدينة العبور':[30.2192,31.4647],
@@ -216,6 +236,7 @@ function salaryNote(j){
 function cardJob(j){
   const badges=[];
   badges.push('<span class="b">'+esc(FIELD_AR[j.field]||j.field)+'</span>');
+  if(j.keyword)badges.push('<span class="b kw">🔑 '+esc(j.keyword)+'</span>');
   if(j.work_type)badges.push('<span class="b '+(j.work_type==='part'?'part':'')+'">'+esc(TYPE_AR[j.work_type]||j.work_type)+'</span>');
   if(j.remote)badges.push('<span class="b remote">عن بُعد</span>');
   if(j.status==='closed')badges.push('<span class="b closed">مقفول</span>');
@@ -265,6 +286,7 @@ function initFilters(){
   const el=$('#fType');el.innerHTML='<option value="">الكل</option>';
   types.forEach(t=>{const o=document.createElement('option');o.value=t;o.textContent=TYPE_AR[t]||t;el.appendChild(o)});
   fillSelect('#fSource',[...new Set(jobs.map(j=>j.source).filter(Boolean))],true);
+  fillSelect('#fKeyword',[...new Set(jobs.map(j=>j.keyword).filter(Boolean))],true);
   fillSelect('#fSourceF',[...new Set(free.map(f=>f.source).filter(Boolean))],true);
   const b=$('#fBase');b.innerHTML='';
   Object.keys(BASE_CITIES).forEach(c=>{const o=document.createElement('option');o.value=c;o.textContent=c;b.appendChild(o)});
@@ -275,9 +297,10 @@ function renderJobs(){
   const jobs=snap?snap.jobs:DATA.jobs;
   const q=$('#qJobs').value.trim().toLowerCase();
   const fF=$('#fField').value,fC=$('#fCity').value,fT=$('#fType').value,fS=$('#fSource').value,fSal=$('#fSalary').value,fD=$('#fDate').value;
-  const onlyFav=$('#onlyFav').checked,onlyStated=$('#onlyStated').checked;
+  const onlyFav=$('#onlyFav').checked,onlyStated=$('#onlyStated').checked,kw=$('#fKeyword').value;
   let list=jobs.filter(j=>{
-    if(q){const hay=[j.title,j.company,j.city,j.summary,j.source,(j.tags||[]).join(' ')].join(' ').toLowerCase();if(!hay.includes(q))return false}
+    if(q){const hay=[j.title,j.company,j.city,j.summary,j.source,j.keyword,(j.tags||[]).join(' '),(SYNONYMS[j.field]||[]).join(' ')].join(' ').toLowerCase();if(!hay.includes(q))return false}
+    if(kw&&j.keyword!==kw)return false;
     if(fF&&j.field!==fF)return false;
     if(fC&&j.city!==fC)return false;
     if(fT&&j.work_type!==fT)return false;
@@ -355,19 +378,20 @@ document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{
   document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('active',p.id==='panel-'+t.dataset.panel));
   if(t.dataset.panel==='archive')loadArchive();
 });
-['#qJobs','#fField','#fCity','#fType','#fSource','#fSalary','#fDate','#sortJobs','#fBase','#onlyFav','#onlyStated'].forEach(s=>{
+['#qJobs','#fField','#fCity','#fType','#fSource','#fKeyword','#fSalary','#fDate','#sortJobs','#fBase','#onlyFav','#onlyStated'].forEach(s=>{
   const el=$(s);el.addEventListener(el.tagName==='SELECT'?'change':'input',renderJobs);
 });
 ['#qFree','#fFieldF','#fLangF','#fSourceF','#sortF','#onlyFavF'].forEach(s=>{
   const el=$(s);el.addEventListener(el.tagName==='SELECT'?'change':'input',renderFree);
 });
-$('#resetJobs').onclick=()=>{['#qJobs','#fField','#fCity','#fType','#fSource','#fSalary','#fDate','#onlyFav','#onlyStated'].forEach(s=>{const el=$(s);el.type==='checkbox'?el.checked=false:el.value=''});$('#sortJobs').value='priority';renderJobs()};
+$('#resetJobs').onclick=()=>{['#qJobs','#fField','#fCity','#fType','#fSource','#fKeyword','#fSalary','#fDate','#onlyFav','#onlyStated'].forEach(s=>{const el=$(s);el.type==='checkbox'?el.checked=false:el.value=''});$('#sortJobs').value='priority';renderJobs()};
 $('#resetF').onclick=()=>{['#qFree','#fFieldF','#fLangF','#fSourceF','#onlyFavF'].forEach(s=>{const el=$(s);el.type==='checkbox'?el.checked=false:el.value=''});$('#sortF').value='priority';renderFree()};
 
 (async function(){
   try{
     const r=await fetch('data/report.json',{cache:'no-store'});DATA=await r.json();
   }catch(e){document.querySelector('.wrap').insertAdjacentHTML('afterbegin','<div class="empty">تعذّر تحميل بيانات التقرير.</div>')}
+  document.getElementById('synTable').innerHTML=SYN_TABLE.map(r=>'<tr><td>'+esc(r[0])+'</td><td>'+esc(r[1])+'</td></tr>').join('');
   setStats();initFilters();renderJobs();renderFree();
 })();
 </script>
