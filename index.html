@@ -363,10 +363,10 @@ function setStats(){
 }
 
 async function loadArchive(){
-  try{const r=await fetch('data/archive/index.json',{cache:'no-store'});const j=await r.json();ARCH=j.snapshots||[]}catch(e){ARCH=[]}
+  try{const r=await fetch('data/archive/index.json?v='+Date.now(),{cache:'no-store'});const j=await r.json();ARCH=j.snapshots||[]}catch(e){ARCH=[]}
   $('#archiveList').innerHTML=ARCH.length?ARCH.map(s=>'<div class="archive-item"><div><b>'+esc(s.date)+'</b><div class="meta"><span>'+s.jobs+' وظيفة</span><span>'+s.freelance+' مشروع فريلانس</span></div></div><button class="btn" data-snap="'+esc(s.file)+'">افتح اللقطة</button></div>').join(''):'<div class="empty">الأرشيف لسه فاضي.</div>';
   document.querySelectorAll('[data-snap]').forEach(b=>b.onclick=async()=>{
-    const r=await fetch(b.dataset.snap,{cache:'no-store'});snap=await r.json();
+    const r=await fetch(b.dataset.snap+'?v='+Date.now(),{cache:'no-store'});snap=await r.json();
     document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.panel==='jobs'));
     document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('active',p.id==='panel-jobs'));
     setStats();initFilters();renderJobs();
@@ -389,7 +389,7 @@ $('#resetF').onclick=()=>{['#qFree','#fFieldF','#fLangF','#fSourceF','#onlyFavF'
 
 (async function(){
   try{
-    const r=await fetch('data/report.json',{cache:'no-store'});DATA=await r.json();
+    const r=await fetch('data/report.json?v='+Date.now(),{cache:'no-store'});DATA=await r.json();
   }catch(e){document.querySelector('.wrap').insertAdjacentHTML('afterbegin','<div class="empty">تعذّر تحميل بيانات التقرير.</div>')}
   document.getElementById('synTable').innerHTML=SYN_TABLE.map(r=>'<tr><td>'+esc(r[0])+'</td><td>'+esc(r[1])+'</td></tr>').join('');
   setStats();initFilters();renderJobs();renderFree();
