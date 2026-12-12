@@ -271,9 +271,10 @@ function cardFree(f){
 }
 
 function fillSelect(sel,items,keepFirst){
-  const el=$(sel);const cur=el.value;el.innerHTML=keepFirst?el.querySelector('option').outerHTML:'';
+  const el=$(sel);const cur=el.value;
+  el.innerHTML=keepFirst?'<option value="">الكل</option>':'';
   items.forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=(FIELD_AR[v]||v);el.appendChild(o)});
-  el.value=cur;
+  el.value=cur||'';
 }
 function initFilters(){
   const jobs=snap?snap.jobs:DATA.jobs, free=snap?snap.freelance:DATA.freelance;
@@ -392,7 +393,8 @@ $('#resetF').onclick=()=>{['#qFree','#fFieldF','#fLangF','#fSourceF','#onlyFavF'
     const r=await fetch('data/report.json?v='+Date.now(),{cache:'no-store'});DATA=await r.json();
   }catch(e){document.querySelector('.wrap').insertAdjacentHTML('afterbegin','<div class="empty">تعذّر تحميل بيانات التقرير.</div>')}
   document.getElementById('synTable').innerHTML=SYN_TABLE.map(r=>'<tr><td>'+esc(r[0])+'</td><td>'+esc(r[1])+'</td></tr>').join('');
-  setStats();initFilters();renderJobs();renderFree();
+  setStats();
+  try{initFilters();renderJobs();renderFree()}catch(e){console.error('init failed',e);renderJobs();renderFree()}
 })();
 </script>
 </body>
