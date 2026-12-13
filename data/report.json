@@ -1,6 +1,6 @@
 {
- "date": "2026-12-12",
- "generated_at": "2026-12-12T10:45:00+02:00",
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T08:50:00+02:00",
  "jobs": [
   {
    "id": "mediboost-senior-seo",
@@ -147,7 +147,7 @@
    },
    "posted": null,
    "posted_text": "تاريخ النشر غير مذكور على Jobstore",
-   "source": "Jobstore",
+   "source": "Jobstore + Built In",
    "url": "https://www.jobstore.com/eg/job/l30356345/senior-seo-specialist-job",
    "summary": "متجر أثاث وديكور إلكتروني كبير. الوظيفة بدوام كامل في القاهرة. الرقم المعروض (٢٥–٤٥ ألف) تقدير من Jobstore نفسه وليس معلنًا من الشركة، فاتأكد منه في المقابلة.",
    "tags": [
@@ -159,7 +159,13 @@
    "status": "open",
    "below_filter": false,
    "keyword": "SEO Specialist",
-   "level": "senior"
+   "level": "senior",
+   "also": [
+    {
+     "source": "Built In",
+     "url": "https://builtin.com/job/senior-seo-specialist/11745734"
+    }
+   ]
   },
   {
    "id": "etisal-ecommerce-seo",
@@ -281,7 +287,7 @@
    ],
    "added": "2026-12-12",
    "verified_at": "2026-12-12",
-   "status": "open",
+   "status": "archived",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
    "level": null
@@ -397,9 +403,9 @@
    },
    "posted": "2026-12-11",
    "posted_text": "نُشر قبل يوم",
-   "source": "Wuzzuf",
+   "source": "Wuzzuf + NeoJeen",
    "url": "https://wuzzuf.net/jobs/p/onnzunvcpwu3-google-ads-specialist-cairo-egypt",
-   "summary": "دوام جزئي ٢٠ ساعة أسبوعيًا عن بُعد، والراتب المعلن ١٠–١٥ ألف شهريًا مع إمكانية عمولة، وميزانية الإعلانات على الشركة. أقل من حد الـ١٥ ألف شهريًا، لكنه يعادل ضعف الرقم لو اتحول لدوام كامل.",
+   "summary": "دوام جزئي ٢٠ ساعة أسبوعيًا عن بُعد، والراتب المعلن ١٠–١٥ ألف شهريًا مع إمكانية عمولة، وميزانية الإعلانات على الشركة. أقل من حد الـ١٥ ألف شهريًا، لكنه يعادل ضعف الرقم لو اتحول لدوام كامل. (نفس الإعلان موجود على NeoJeen كمان — اتدمج في سطر واحد.)",
    "tags": [
     "جوجل ادز",
     "جزئي",
@@ -410,7 +416,13 @@
    "status": "open",
    "below_filter": true,
    "keyword": "Media Buyer",
-   "level": null
+   "level": null,
+   "also": [
+    {
+     "source": "NeoJeen",
+     "url": "https://neojeen.com/ar/jobs/103291"
+    }
+   ]
   },
   {
    "id": "tribe-x-senior-graphic",
@@ -687,7 +699,7 @@
    ],
    "added": "2026-12-12",
    "verified_at": "2026-12-12",
-   "status": "open",
+   "status": "archived",
    "below_filter": true,
    "keyword": "سائق خاص",
    "level": null
@@ -717,7 +729,7 @@
    ],
    "added": "2026-12-12",
    "verified_at": "2026-12-12",
-   "status": "open",
+   "status": "archived",
    "below_filter": true,
    "keyword": "سائق خاص",
    "level": null
@@ -1029,9 +1041,384 @@
    ],
    "added": "2026-12-12",
    "verified_at": "2026-12-12",
-   "status": "open",
+   "status": "archived",
    "below_filter": true,
    "keyword": "سائق بسيارته",
+   "level": null
+  },
+  {
+   "id": "breadfast-senior-graphic",
+   "title": "Senior Graphic Designer — Advertising",
+   "company": "Breadfast",
+   "field": "graphic",
+   "city": "القاهرة",
+   "work_type": "full",
+   "remote": false,
+   "salary": {
+    "min": null,
+    "max": null,
+    "currency": "EGP",
+    "source": "none",
+    "note": ""
+   },
+   "posted": null,
+   "posted_text": "تاريخ النشر غير مذكور",
+   "source": "4DX Ventures Job Board",
+   "url": "https://careers.4dxventures.com/companies/breadfast/jobs/102211846-senior-graphic-designer-advertising",
+   "summary": "مصمم جرافيك سينيور للإعلانات في Breadfast (توصيل سوبرماركت)، شغل مع فرق تجارية بمواعيد تسليم سريعة. الراتب غير معلن في الإعلان.",
+   "tags": [
+    "جرافيك",
+    "إعلانات",
+    "Breadfast"
+   ],
+   "added": "2026-12-13",
+   "verified_at": "2026-12-13",
+   "status": "open",
+   "below_filter": false,
+   "keyword": "Graphic Designer",
+   "level": "senior"
+  },
+  {
+   "id": "oppo-ecommerce-graphic",
+   "title": "E-commerce Graphic Designer",
+   "company": "OPPO Egypt",
+   "field": "graphic",
+   "city": "وسط القاهرة",
+   "work_type": "full",
+   "remote": false,
+   "salary": {
+    "min": null,
+    "max": null,
+    "currency": "EGP",
+    "source": "none",
+    "note": ""
+   },
+   "posted": "2026-12-13",
+   "posted_text": "نُشر النهاردة (قبل 18 ساعة)",
+   "source": "NeoJeen",
+   "url": "https://neojeen.com/ar/jobs/112951",
+   "summary": "مصمم جرافيك لمتجر OPPO الإلكتروني، دوام كامل في وسط القاهرة. الراتب غير مذكور في الإعلان (الموقع بيذكر متوسط سوق تقديري ٨–٢٥ ألف، وده مش رقم الشركة).",
+   "tags": [
+    "جرافيك",
+    "تجارة إلكترونية",
+    "OPPO"
+   ],
+   "added": "2026-12-13",
+   "verified_at": "2026-12-13",
+   "status": "open",
+   "below_filter": false,
+   "keyword": "Graphic Designer",
+   "level": null
+  },
+  {
+   "id": "cequens-senior-graphic",
+   "title": "Senior Graphic Designer",
+   "company": "CEQUENS",
+   "field": "graphic",
+   "city": "القاهرة",
+   "work_type": "full",
+   "remote": false,
+   "salary": {
+    "min": null,
+    "max": null,
+    "currency": "EGP",
+    "source": "none",
+    "note": ""
+   },
+   "posted": "2026-12-04",
+   "posted_text": "نُشر 4 ديسمبر 2026",
+   "source": "د.جوب",
+   "url": "https://www.drjobpro.com/ar/egypt/jobs/senior-graphic-designer-cairo-cequens-MX9M9NTP27CKYJU",
+   "summary": "مصمم جرافيك سينيور في شركة اتصالات سحابية (CPaaS)، دوام كامل في القاهرة. صاحب العمل لم يعلن الراتب.",
+   "tags": [
+    "جرافيك",
+    "تكنولوجيا"
+   ],
+   "added": "2026-12-13",
+   "verified_at": "2026-12-13",
+   "status": "open",
+   "below_filter": false,
+   "keyword": "Graphic Designer",
+   "level": "senior"
+  },
+  {
+   "id": "cultark-senior-media-buyer",
+   "title": "Senior Media Buyer",
+   "company": "CultArk",
+   "field": "marketing",
+   "city": "القاهرة",
+   "work_type": "full",
+   "remote": false,
+   "salary": {
+    "min": null,
+    "max": null,
+    "currency": "EGP",
+    "source": "none",
+    "note": ""
+   },
+   "posted": "2026-12-08",
+   "posted_text": "نُشر 8 ديسمبر 2026",
+   "source": "Alion",
+   "url": "https://alion.io/job/cultark-senior-media-buyer",
+   "summary": "ميديا باير سينيور، عمل من المكتب في القاهرة، ومطلوب عربي وإنجليزي. الراتب غير معلن.",
+   "tags": [
+    "ميديا باير",
+    "تسويق أداء"
+   ],
+   "added": "2026-12-13",
+   "verified_at": "2026-12-13",
+   "status": "open",
+   "below_filter": false,
+   "keyword": "Media Buyer",
+   "level": "senior"
+  },
+  {
+   "id": "hooh-media-buyer",
+   "title": "Digital Marketing Specialist — Media Buyer",
+   "company": "hooh creative agency",
+   "field": "marketing",
+   "city": "القاهرة",
+   "work_type": "full",
+   "remote": false,
+   "salary": {
+    "min": null,
+    "max": null,
+    "currency": "EGP",
+    "source": "none",
+    "note": ""
+   },
+   "posted": "2026-12-08",
+   "posted_text": "نُشر 8 ديسمبر 2026",
+   "source": "Alion",
+   "url": "https://alion.io/job/hooh-creative-agency-digital-marketing-specialist-media-buyer",
+   "summary": "ميديا باير + تسويق رقمي في وكالة إبداعية، دوام كامل من المكتب في القاهرة. مكتوب «راتب تنافسي» من غير رقم.",
+   "tags": [
+    "ميديا باير",
+    "وكالة"
+   ],
+   "added": "2026-12-13",
+   "verified_at": "2026-12-13",
+   "status": "open",
+   "below_filter": false,
+   "keyword": "Media Buyer",
+   "level": null
+  },
+  {
+   "id": "pavago-seo-aeo",
+   "title": "SEO & AEO Specialist",
+   "company": "Pavago",
+   "field": "seo",
+   "city": "عن بُعد (مصر)",
+   "work_type": "full",
+   "remote": true,
+   "salary": {
+    "min": null,
+    "max": null,
+    "currency": "EGP",
+    "source": "none",
+    "note": ""
+   },
+   "posted": null,
+   "posted_text": "تاريخ النشر غير مذكور",
+   "source": "Workable",
+   "url": "https://jobs.workable.com/view/beAemM9pvoUimYnNucarrd/remote-seo-%26-aeo-specialist-in-egypt-at-pavago",
+   "summary": "وظيفة سيو وAEO بدوام كامل عن بُعد من مصر لشركة توظيف خارجية. الراتب غير معلن (مكتوب «أجر تنافسي»).",
+   "tags": [
+    "سيو",
+    "AEO",
+    "remote"
+   ],
+   "added": "2026-12-13",
+   "verified_at": "2026-12-13",
+   "status": "open",
+   "below_filter": false,
+   "keyword": "SEO Specialist",
+   "level": null
+  },
+  {
+   "id": "scale-army-seo-aeo",
+   "title": "SEO / AEO Specialist",
+   "company": "Scale Army",
+   "field": "seo",
+   "city": "عن بُعد (مصر)",
+   "work_type": "full",
+   "remote": true,
+   "salary": {
+    "min": null,
+    "max": null,
+    "currency": "EGP",
+    "source": "none",
+    "note": ""
+   },
+   "posted": null,
+   "posted_text": "تاريخ النشر غير مذكور",
+   "source": "Ashby",
+   "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/b79ade4d-3db9-4b35-ba61-d5b6e24a1f70",
+   "summary": "سيو وAEO، عمل عن بُعد بالكامل بمواعيد ٩ص–٥م بتوقيت الساحل الشرقي الأمريكي. الراتب غير معلن.",
+   "tags": [
+    "سيو",
+    "AEO",
+    "remote"
+   ],
+   "added": "2026-12-13",
+   "verified_at": "2026-12-13",
+   "status": "open",
+   "below_filter": false,
+   "keyword": "SEO Specialist",
+   "level": null
+  },
+  {
+   "id": "openrate-performance-marketing",
+   "title": "Performance Marketing Specialist",
+   "company": "Open Rate",
+   "field": "marketing",
+   "city": "عن بُعد (مصر)",
+   "work_type": "full",
+   "remote": true,
+   "salary": {
+    "min": null,
+    "max": null,
+    "currency": "EGP",
+    "source": "none",
+    "note": ""
+   },
+   "posted": "2026-12-13",
+   "posted_text": "نُشر النهاردة (قبل 6 ساعات)",
+   "source": "mediabuyer.jobs",
+   "url": "https://mediabuyer.jobs/jobs/performance-marketing-specialist-open-rate-09851820",
+   "summary": "تسويق أداء في وكالة، دوام كامل عن بُعد لمصر فقط، ومستوى متوسط الخبرة. الراتب غير معلن.",
+   "tags": [
+    "تسويق أداء",
+    "remote"
+   ],
+   "added": "2026-12-13",
+   "verified_at": "2026-12-13",
+   "status": "open",
+   "below_filter": false,
+   "keyword": "Performance Marketer",
+   "level": null
+  },
+  {
+   "id": "qnbeyond-uiux",
+   "title": "UI/UX Designer",
+   "company": "qnbeyond plus",
+   "field": "webdesign",
+   "city": "القاهرة",
+   "work_type": "full",
+   "remote": false,
+   "salary": {
+    "min": null,
+    "max": null,
+    "currency": "EGP",
+    "source": "none",
+    "note": ""
+   },
+   "posted": "2026-12-04",
+   "posted_text": "نُشر 4 ديسمبر 2026",
+   "source": "Alion",
+   "url": "https://alion.io/job/qnbeyond-plus-uiux-designer",
+   "summary": "مصمم واجهات وتجربة مستخدم، عمل من المكتب في القاهرة. الراتب غير معلن.",
+   "tags": [
+    "UI/UX"
+   ],
+   "added": "2026-12-13",
+   "verified_at": "2026-12-13",
+   "status": "open",
+   "below_filter": false,
+   "keyword": "UI/UX Designer",
+   "level": null
+  },
+  {
+   "id": "naqrajobs-driver-employees",
+   "title": "سائق نقل موظفين",
+   "company": "شركة غير معلنة (وظيفتك بنقرة)",
+   "field": "driver",
+   "city": "الجيزة",
+   "work_type": "full",
+   "remote": false,
+   "salary": {
+    "min": null,
+    "max": null,
+    "currency": "EGP",
+    "source": "none",
+    "note": "الراتب يتحدد حسب درجة الرخصة المهنية"
+   },
+   "posted": "2026-12-12",
+   "posted_text": "نُشر 12 ديسمبر 2026",
+   "source": "وظيفتك بنقرة",
+   "url": "https://naqrajobs.com/jobs/eg/eg-giza/private-corporate-driver/246982/",
+   "summary": "سائق نقل موظفين في الجيزة، منشور أمس. الإعلان بيقول الراتب يتحدد على درجة الرخصة، من غير رقم — اسأل عنه في أول اتصال.",
+   "tags": [
+    "سائق",
+    "نقل موظفين"
+   ],
+   "added": "2026-12-13",
+   "verified_at": "2026-12-13",
+   "status": "open",
+   "below_filter": false,
+   "keyword": "سائق خاص",
+   "level": null
+  },
+  {
+   "id": "businesooq-driver-cash",
+   "title": "سائق نقل أموال / مندوب",
+   "company": "شركة غير معلنة (BusineSooq)",
+   "field": "driver",
+   "city": "القاهرة",
+   "work_type": "full",
+   "remote": false,
+   "salary": {
+    "min": 10000,
+    "max": 10000,
+    "currency": "EGP",
+    "source": "ad",
+    "note": "7,000 أساسي + 3,000 حوافز"
+   },
+   "posted": "2026-12-12",
+   "posted_text": "نُشر 12 ديسمبر 2026",
+   "source": "BusineSooq",
+   "url": "https://businesooq.com/ad-details/saeq-aw-mndwb-2",
+   "summary": "سائق نقل أموال برخصة أولى/ثانية/ثالثة، السن 30–45. الراتب المعلن 7,000 + 3,000 حوافز = 10,000 جنيه، والساعات الإضافية مدفوعة. أقل من حد الـ15 ألف.",
+   "tags": [
+    "سائق",
+    "نقل أموال"
+   ],
+   "added": "2026-12-13",
+   "verified_at": "2026-12-13",
+   "status": "open",
+   "below_filter": true,
+   "keyword": "Driver",
+   "level": null
+  },
+  {
+   "id": "egyjob-driver-tanour",
+   "title": "سائق توزيع (تنور الشام)",
+   "company": "تنور الشام",
+   "field": "driver",
+   "city": "الهرم، الجيزة",
+   "work_type": "full",
+   "remote": false,
+   "salary": {
+    "min": 10000,
+    "max": 12000,
+    "currency": "EGP",
+    "source": "ad",
+    "note": ""
+   },
+   "posted": null,
+   "posted_text": "تاريخ النشر غير مذكور",
+   "source": "Egyjob",
+   "url": "https://egyjob.net/eg-jobs-dec26-driver/",
+   "summary": "سائق توزيع في الهرم، الراتب المعلن 10,000–12,000 جنيه، ومن غير شرط خبرة. أقل من حد الـ15 ألف.",
+   "tags": [
+    "سائق",
+    "توزيع"
+   ],
+   "added": "2026-12-13",
+   "verified_at": "2026-12-13",
+   "status": "open",
+   "below_filter": true,
+   "keyword": "سائق توصيل",
    "level": null
   }
  ],
@@ -1501,6 +1888,73 @@
    ],
    "added": "2026-12-12",
    "verified_at": "2026-12-12",
+   "status": "open",
+   "keyword": "SEO Specialist",
+   "level": null
+  },
+  {
+   "id": "mostaql-1298709",
+   "title": "أخصائي SEO لتحسين ظهور متجر عبايات على سلة في جوجل",
+   "field": "seo",
+   "lang": "ar",
+   "budget_text": "500 دولار",
+   "budget_value": 500,
+   "posted": "2026-12-13",
+   "posted_text": "نُشر النهاردة (قبل 10 ساعات)",
+   "source": "مستقل",
+   "url": "https://mostaql.com/project/1298709-%D8%A3%D8%AE%D8%B5%D8%A7%D8%A6%D9%8A-seo-%D9%84%D8%AA%D8%AD%D8%B3%D9%8A%D9%86-%D8%B8%D9%87%D9%88%D8%B1-%D9%85%D8%AA%D8%AC%D8%B1-%D8%B9%D8%A8%D8%A7%D9%8A%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%B3%D9%84%D8%A9-%D9%81%D9%8A-%D8%AC%D9%88%D8%AC%D9%84",
+   "summary": "متجر عبايات على منصة سلة محتاج أخصائي سيو يظبط ظهوره في جوجل. ميزانية معلنة ٥٠٠ دولار، ومنشور النهاردة.",
+   "tags": [
+    "سيو",
+    "سلة",
+    "عبايات"
+   ],
+   "added": "2026-12-13",
+   "verified_at": "2026-12-13",
+   "status": "open",
+   "keyword": "خبير سيو",
+   "level": null
+  },
+  {
+   "id": "mostaql-1298573",
+   "title": "حل مشاكل إعلانات جوجل ميرشنت وسياسات التضليل",
+   "field": "seo",
+   "lang": "ar",
+   "budget_text": "250 دولار",
+   "budget_value": 250,
+   "posted": "2026-12-12",
+   "posted_text": "نُشر أمس",
+   "source": "مستقل",
+   "url": "https://mostaql.com/project/1298573-%D9%85%D8%B7%D9%84%D9%88%D8%A8-%D8%AE%D8%A8%D9%8A%D8%B1-%D9%81%D9%8A-%D8%AD%D9%84-%D9%85%D8%B4%D8%A7%D9%83%D9%84-%D8%A7%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA-%D8%AC%D9%88%D8%AC%D9%84-%D9%85%D9%8A%D8%B1%D8%B4%D9%86%D8%AA-%D9%88%D8%B3%D9%8A%D8%A7%D8%B3%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B6%D9%84%D9%8A%D9%84-%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF%D8%A7",
+   "summary": "عميل عنده متاجر مكمّلات غذائية مسجلة رسميًا وGoogle Merchant بيرفضها من غير سبب واضح. ميزانية ٢٥٠ دولار.",
+   "tags": [
+    "سيو",
+    "جوجل ميرشنت"
+   ],
+   "added": "2026-12-13",
+   "verified_at": "2026-12-13",
+   "status": "open",
+   "keyword": "خبير سيو",
+   "level": null
+  },
+  {
+   "id": "freelancer-houston-hvac",
+   "title": "Houston Cooler, Freezer & HVAC Website",
+   "field": "webdesign",
+   "lang": "en",
+   "budget_text": "250–750 دولار كندي",
+   "budget_value": 750,
+   "posted": null,
+   "posted_text": "من قائمة مشاريع Freelancer الحالية",
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/houston-cooler-freezer-hvac-website",
+   "summary": "موقع لشركة تبريد وتكييف في هيوستن، الميزانية المعلنة ٢٥٠–٧٥٠ دولار كندي و١٨ عرض مقدم.",
+   "tags": [
+    "تصميم مواقع",
+    "HVAC"
+   ],
+   "added": "2026-12-13",
+   "verified_at": "2026-12-13",
    "status": "open",
    "keyword": "SEO Specialist",
    "level": null
