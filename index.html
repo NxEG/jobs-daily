@@ -135,6 +135,7 @@ footer.foot p{margin:6px 0}
       <div class="full row">
         <label class="check"><input type="checkbox" id="onlyFav"> المفضلة فقط</label>
         <label class="check"><input type="checkbox" id="onlyStated"> راتب معلن فقط</label>
+        <label class="check"><input type="checkbox" id="showArch"> إظهار المؤرشف</label>
         <button class="btn" id="resetJobs">إعادة تعيين</button>
       </div>
     </div>
@@ -240,6 +241,7 @@ function cardJob(j){
   if(j.work_type)badges.push('<span class="b '+(j.work_type==='part'?'part':'')+'">'+esc(TYPE_AR[j.work_type]||j.work_type)+'</span>');
   if(j.remote)badges.push('<span class="b remote">عن بُعد</span>');
   if(j.status==='closed')badges.push('<span class="b closed">مقفول</span>');
+  if(j.status==='archived')badges.push('<span class="b closed">مؤرشف</span>');
   if((j.salary||{}).source==='estimate')badges.push('<span class="b est">راتب تقديري</span>');
   if(j.below_filter)badges.push('<span class="b below">تحت حد 15 ألف</span>');
   const st=salaryText(j),sn=salaryNote(j);
@@ -252,6 +254,7 @@ function cardJob(j){
    +'<div class="salary">'+esc(st)+(sn?' <small>('+esc(sn)+')</small>':'')+'</div>'
    +'<div class="meta"><span>📍 '+esc(j.city||'—')+'</span><span>🗂 '+esc(j.source||'')+'</span><span>🗓 '+(j.posted?('نُشر '+esc(j.posted)+(d!=null&&d>=0?' ('+(d===0?'اليوم':d+' يوم')+')':'')):esc(j.posted_text||'تاريخ غير مذكور'))+'</span></div>'
    +'<p class="summary">'+esc(j.summary||'')+'</p>'
+   +((j.also&&j.also.length)?('<div class="meta">'+j.also.map(a=>'<span>مصدر تاني: <a href="'+esc(a.url)+'" target="_blank" rel="noopener noreferrer">'+esc(a.source)+'</a></span>').join('')+'</div>'):'')
    +'<div class="actions"><a class="btn primary" href="'+esc(j.url)+'" target="_blank" rel="noopener noreferrer">افتح الإعلان</a><span class="meta"><span>اتحقق: '+esc(j.verified_at||'')+'</span></span></div>'
    +'</article>';
 }
@@ -307,6 +310,7 @@ function renderJobs(){
     if(fT&&j.work_type!==fT)return false;
     if(fS&&j.source!==fS)return false;
     if(onlyFav&&!isFav(j.id))return false;
+    if(j.status==='archived'&&!$('#showArch').checked)return false;
     if(onlyStated&&(j.salary||{}).source!=='ad')return false;
     if(fSal==='none'){if(salaryValue(j)!=null)return false}
     else if(fSal==='stated'){if((j.salary||{}).source!=='ad')return false}
@@ -379,13 +383,13 @@ document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{
   document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('active',p.id==='panel-'+t.dataset.panel));
   if(t.dataset.panel==='archive')loadArchive();
 });
-['#qJobs','#fField','#fCity','#fType','#fSource','#fKeyword','#fSalary','#fDate','#sortJobs','#fBase','#onlyFav','#onlyStated'].forEach(s=>{
+['#qJobs','#fField','#fCity','#fType','#fSource','#fKeyword','#fSalary','#fDate','#sortJobs','#fBase','#onlyFav','#onlyStated','#showArch'].forEach(s=>{
   const el=$(s);el.addEventListener(el.tagName==='SELECT'?'change':'input',renderJobs);
 });
 ['#qFree','#fFieldF','#fLangF','#fSourceF','#sortF','#onlyFavF'].forEach(s=>{
   const el=$(s);el.addEventListener(el.tagName==='SELECT'?'change':'input',renderFree);
 });
-$('#resetJobs').onclick=()=>{['#qJobs','#fField','#fCity','#fType','#fSource','#fKeyword','#fSalary','#fDate','#onlyFav','#onlyStated'].forEach(s=>{const el=$(s);el.type==='checkbox'?el.checked=false:el.value=''});$('#sortJobs').value='priority';renderJobs()};
+$('#resetJobs').onclick=()=>{['#qJobs','#fField','#fCity','#fType','#fSource','#fKeyword','#fSalary','#fDate','#onlyFav','#onlyStated','#showArch'].forEach(s=>{const el=$(s);el.type==='checkbox'?el.checked=false:el.value=''});$('#sortJobs').value='priority';renderJobs()};
 $('#resetF').onclick=()=>{['#qFree','#fFieldF','#fLangF','#fSourceF','#onlyFavF'].forEach(s=>{const el=$(s);el.type==='checkbox'?el.checked=false:el.value=''});$('#sortF').value='priority';renderFree()};
 
 (async function(){
