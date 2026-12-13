@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "generated_at": "2026-12-13T08:50:00+02:00",
+ "generated_at": "2026-12-13T09:05:00+02:00",
  "jobs": [
   {
    "id": "mediboost-senior-seo",
@@ -33,7 +33,9 @@
    "status": "open",
    "below_filter": false,
    "keyword": "SEO Specialist",
-   "level": null
+   "level": null,
+   "apply_ok": true,
+   "apply_note": "صفحة الشركة فيها قسم How To Apply ونموذج تقديم مفتوح."
   },
   {
    "id": "mediboost-google-ads",
@@ -44,11 +46,11 @@
    "work_type": "full",
    "remote": true,
    "salary": {
-    "min": 87500,
+    "min": null,
     "max": 87500,
     "currency": "EGP",
     "source": "ad",
-    "note": "حتى"
+    "note": "حتى (بدون حد أدنى معلن)"
    },
    "posted": "2026-11-06",
    "posted_text": "نُشر 6 نوفمبر 2026",
@@ -65,7 +67,9 @@
    "status": "open",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
-   "level": null
+   "level": null,
+   "apply_ok": true,
+   "apply_note": "صفحة الشركة فيها نموذج تقديم."
   },
   {
    "id": "octopuspro-seo",
@@ -515,7 +519,9 @@
    "status": "open",
    "below_filter": false,
    "keyword": "مصمم جرافيك / Motion",
-   "level": null
+   "level": null,
+   "apply_ok": true,
+   "apply_note": "الإعلان لايف على وفّف والتقديم من الصفحة بحساب وفّف."
   },
   {
    "id": "qureos-senior-uiux",
@@ -1420,6 +1426,106 @@
    "below_filter": true,
    "keyword": "سائق توصيل",
    "level": null
+  },
+  {
+   "tags": [
+    "جرافيك",
+    "طباعة",
+    "remote"
+   ],
+   "added": "2026-12-13",
+   "verified_at": "2026-12-13",
+   "status": "open",
+   "below_filter": false,
+   "level": "senior",
+   "posted": null,
+   "apply_ok": false,
+   "apply_note": "الصفحة بتعرض الإعلان كامل بالراتب، لكن زر أو طريقة التقديم مش ظاهرة فيها.",
+   "id": "mauriprint-senior-graphic",
+   "title": "Senior Graphic Designer — Print-Focused (Remote)",
+   "company": "MauriPrint",
+   "field": "graphic",
+   "city": "عن بُعد",
+   "work_type": "full",
+   "remote": true,
+   "salary": {
+    "min": 20000,
+    "max": 30000,
+    "currency": "EGP",
+    "source": "ad",
+    "note": ""
+   },
+   "posted_text": "تاريخ النشر غير مذكور على صفحة الوظيفة",
+   "source": "STJ Egypt",
+   "url": "https://www.stjegypt.com/public/job/n/116021_%D9%85%D8%B5%D9%85%D9%85-%D8%AC%D8%B1%D8%A7%D9%81%D9%8A%D9%83-%D8%A3%D9%88%D9%84-%E2%80%93-%D8%AA%D8%B1%D9%83%D9%8A%D8%B2-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9-Senior-Graphic-Designer-%E2%80%93-Print-Focused",
+   "summary": "شركة طباعة B2B أمريكية (لويفيل، كنتاكي) بتدور على مصمم جرافيك سينيور للطباعة عن بُعد: ملفات جاهزة للمطبعة، CMYK، bleed، ومراجعة شغل العملاء. الراتب معلن في الإعلان 20–30 ألف جنيه شهريًا.",
+   "keyword": "Graphic Designer"
+  },
+  {
+   "tags": [
+    "جرافيك",
+    "remote"
+   ],
+   "added": "2026-12-13",
+   "verified_at": "2026-12-13",
+   "status": "open",
+   "below_filter": false,
+   "level": null,
+   "posted": null,
+   "apply_ok": true,
+   "apply_note": "آخر موعد 10 يناير 2027، والتقديم من الصفحة بحساب أو بدون تسجيل.",
+   "id": "wzzff-remote-graphic",
+   "title": "مصمم جرافيك (عن بُعد)",
+   "company": "شركة كبرى (إعلان على وظف دوت كوم)",
+   "field": "graphic",
+   "city": "عن بُعد (القاهرة)",
+   "work_type": "full",
+   "remote": true,
+   "salary": {
+    "min": 20000,
+    "max": null,
+    "currency": "EGP",
+    "source": "ad",
+    "note": "يبدأ من"
+   },
+   "posted_text": "آخر موعد للتقديم 10 يناير 2027",
+   "source": "وظف دوت كوم",
+   "url": "https://www.wzzff.com/job/2114319-q",
+   "summary": "مصمم جرافيك عن بُعد لشركة كبرى، بكالوريوس وخبرة 3–5 سنوات. الراتب المعلن يبدأ من 20 ألف جنيه، ونوع الدوام بيتحدد حسب الشركة.",
+   "keyword": "Graphic Designer"
+  },
+  {
+   "tags": [
+    "سيو",
+    "remote"
+   ],
+   "added": "2026-12-13",
+   "verified_at": "2026-12-13",
+   "status": "open",
+   "below_filter": false,
+   "level": null,
+   "posted": "2026-10-19",
+   "apply_ok": false,
+   "apply_note": "رابط التقديم فورم مختصر ما فتحش للتأكد، والإعلان من 19 أكتوبر — محتاج تأكيد إنه لسه مفتوح.",
+   "id": "linkedin-seo-20k",
+   "title": "SEO Specialist (خبرة 2–4 سنوات)",
+   "company": "شركة غير معلنة (إعلان على لينكدإن)",
+   "field": "seo",
+   "city": "عن بُعد (مصر)",
+   "work_type": "full",
+   "remote": true,
+   "salary": {
+    "min": 20000,
+    "max": 20000,
+    "currency": "EGP",
+    "source": "ad",
+    "note": "+ مكافأة أداء 10–20 ألف"
+   },
+   "posted_text": "نُشر 19 أكتوبر 2026",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7517910040544980992",
+   "summary": "إعلان على لينكدإن لوظيفة سيو بخبرة 2–4 سنوات: راتب 20,000 جنيه شهريًا + مكافأة أداء 10–20 ألف حسب الأهداف. التقديم عبر فورم مختصر في البوست.",
+   "keyword": "SEO Specialist"
   }
  ],
  "freelance": [
