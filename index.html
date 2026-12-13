@@ -83,7 +83,7 @@ footer.foot p{margin:6px 0}
   <div class="top-inner">
     <div>
       <h1>رادار الوظائف <span class="pill" id="datePill">—</span></h1>
-      <p class="sub">وظائف مصر في: تصميم جرافيك، تسويق إلكتروني، سيو، تصميم مواقع، سائقين — وتبويب مستقل لطلبات الفريلانسر العربية والأجنبية بأولوية للسيو.</p>
+      <p class="sub">الوظائف المعروضة افتراضيًا هي المطابقة فقط: راتب شهري معلن من الإعلان نفسه وحدّه الأدنى 15,000 جنيه على الأقل — والدوام الجزئي أولوية في الترتيب. غير المطابق متاح من مفتاح «عرض غير المطابق». وتبويب مستقل لطلبات الفريلانسر بأولوية للسيو.</p>
     </div>
     <div class="stats">
       <div class="stat"><b id="statJobs">0</b><span>وظيفة</span></div>
@@ -134,7 +134,7 @@ footer.foot p{margin:6px 0}
       <label class="f">مدينة الأساس للأقرب<select id="fBase"></select></label>
       <div class="full row">
         <label class="check"><input type="checkbox" id="onlyFav"> المفضلة فقط</label>
-        <label class="check"><input type="checkbox" id="onlyStated"> راتب معلن فقط</label>
+        <label class="check"><input type="checkbox" id="showNonMatch"> عرض غير المطابق (راتب أقل من 15 ألف أو غير معلن أو تقديري)</label>
         <label class="check"><input type="checkbox" id="showArch"> إظهار المؤرشف</label>
         <button class="btn" id="resetJobs">إعادة تعيين</button>
       </div>
@@ -210,6 +210,8 @@ let ARCH=[];let snap=null;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt=n=>n==null?'':Number(n).toLocaleString('en-US');
+const FLOOR=15000;
+const isMatch=j=>{const s=j.salary||{};return s.source==='ad'&&typeof s.min==='number'&&s.min>=FLOOR;};
 const favKey=id=>'jobradar:fav:'+id;
 const isFav=id=>localStorage.getItem(favKey(id))==='1';
 const toggleFav=id=>{localStorage.getItem(favKey(id))==='1'?localStorage.removeItem(favKey(id)):localStorage.setItem(favKey(id),'1')};
@@ -243,7 +245,10 @@ function cardJob(j){
   if(j.status==='closed')badges.push('<span class="b closed">مقفول</span>');
   if(j.status==='archived')badges.push('<span class="b closed">مؤرشف</span>');
   if((j.salary||{}).source==='estimate')badges.push('<span class="b est">راتب تقديري</span>');
-  if(j.below_filter)badges.push('<span class="b below">تحت حد 15 ألف</span>');
+  if(j.apply_ok===false)badges.push('<span class="b below">التقديم غير متحقق</span>');
+  if(j.below_filter||(j.salary||{}).source==='ad'){ if(!isMatch(j))badges.push('<span class="b below">غير مطابق لشرط الراتب</span>'); }
+  else if((j.salary||{}).source==='estimate')badges.push('<span class="b below">راتب تقديري — غير مطابق</span>');
+  else badges.push('<span class="b below">راتب غير معلن — غير مطابق</span>');
   const st=salaryText(j),sn=salaryNote(j);
   const d=daysAgo(j.posted);
   return '<article class="card" data-id="'+esc(j.id)+'">'
@@ -301,7 +306,7 @@ function renderJobs(){
   const jobs=snap?snap.jobs:DATA.jobs;
   const q=$('#qJobs').value.trim().toLowerCase();
   const fF=$('#fField').value,fC=$('#fCity').value,fT=$('#fType').value,fS=$('#fSource').value,fSal=$('#fSalary').value,fD=$('#fDate').value;
-  const onlyFav=$('#onlyFav').checked,onlyStated=$('#onlyStated').checked,kw=$('#fKeyword').value;
+  const onlyFav=$('#onlyFav').checked,showNM=$('#showNonMatch').checked,kw=$('#fKeyword').value;
   let list=jobs.filter(j=>{
     if(q){const hay=[j.title,j.company,j.city,j.summary,j.source,j.keyword,(j.tags||[]).join(' '),(SYNONYMS[j.field]||[]).join(' ')].join(' ').toLowerCase();if(!hay.includes(q))return false}
     if(kw&&j.keyword!==kw)return false;
@@ -311,7 +316,7 @@ function renderJobs(){
     if(fS&&j.source!==fS)return false;
     if(onlyFav&&!isFav(j.id))return false;
     if(j.status==='archived'&&!$('#showArch').checked)return false;
-    if(onlyStated&&(j.salary||{}).source!=='ad')return false;
+    if(!showNM&&!isMatch(j))return false;
     if(fSal==='none'){if(salaryValue(j)!=null)return false}
     else if(fSal==='stated'){if((j.salary||{}).source!=='ad')return false}
     else if(fSal){if(!(salaryValue(j)>=Number(fSal)))return false}
@@ -330,7 +335,8 @@ function renderJobs(){
     return String(b.posted||'').localeCompare(String(a.posted||''));
   });
   $('#gridJobs').innerHTML=list.length?list.map(cardJob).join(''):'<div class="empty">مفيش نتائج مطابقة للفلاتر الحالية. جرّب توسيع البحث.</div>';
-  $('#countJobs').textContent='الظاهر: '+list.length+' من '+jobs.length+' وظيفة'+(snap?(' — لقطة يوم '+snap.date):'');
+  const totalM=jobs.filter(j=>isMatch(j)&&j.status!=='archived').length;
+  $('#countJobs').textContent=(showNM?('عرض موسّع (يشمل غير المطابق): '+list.length+' من '+jobs.length):('المطابق لشرط الراتب: '+list.length+' وظيفة'))+(snap?(' — لقطة يوم '+snap.date):'')+((showNM&&!snap)?(' · إجمالي المطابق في القاعدة: '+totalM):'');
   bindFavs(renderJobs);
 }
 function renderFree(){
@@ -359,10 +365,11 @@ function bindFavs(rerender){
 
 function setStats(){
   const jobs=snap?snap.jobs:DATA.jobs,free=snap?snap.freelance:DATA.freelance;
-  $('#statJobs').textContent=jobs.length;
-  $('#statPart').textContent=jobs.filter(j=>j.work_type==='part').length;
+  const m=jobs.filter(j=>isMatch(j)&&j.status!=='archived');
+  $('#statJobs').textContent=m.length;
+  $('#statPart').textContent=m.filter(j=>j.work_type==='part').length;
   $('#statFree').textContent=free.length;
-  $('#statNew').textContent=jobs.filter(j=>j.added===(snap?snap.date:DATA.date)).length;
+  $('#statNew').textContent=m.filter(j=>j.added===(snap?snap.date:DATA.date)).length;
   $('#datePill').textContent=snap?('لقطة '+snap.date):(DATA.date||'—');
   $('#updated').textContent=DATA.generated_at||'—';
 }
@@ -383,13 +390,13 @@ document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{
   document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('active',p.id==='panel-'+t.dataset.panel));
   if(t.dataset.panel==='archive')loadArchive();
 });
-['#qJobs','#fField','#fCity','#fType','#fSource','#fKeyword','#fSalary','#fDate','#sortJobs','#fBase','#onlyFav','#onlyStated','#showArch'].forEach(s=>{
+['#qJobs','#fField','#fCity','#fType','#fSource','#fKeyword','#fSalary','#fDate','#sortJobs','#fBase','#onlyFav','#showNonMatch','#showArch'].forEach(s=>{
   const el=$(s);el.addEventListener(el.tagName==='SELECT'?'change':'input',renderJobs);
 });
 ['#qFree','#fFieldF','#fLangF','#fSourceF','#sortF','#onlyFavF'].forEach(s=>{
   const el=$(s);el.addEventListener(el.tagName==='SELECT'?'change':'input',renderFree);
 });
-$('#resetJobs').onclick=()=>{['#qJobs','#fField','#fCity','#fType','#fSource','#fKeyword','#fSalary','#fDate','#onlyFav','#onlyStated','#showArch'].forEach(s=>{const el=$(s);el.type==='checkbox'?el.checked=false:el.value=''});$('#sortJobs').value='priority';renderJobs()};
+$('#resetJobs').onclick=()=>{['#qJobs','#fField','#fCity','#fType','#fSource','#fKeyword','#fSalary','#fDate','#onlyFav','#showNonMatch','#showArch'].forEach(s=>{const el=$(s);el.type==='checkbox'?el.checked=false:el.value=''});$('#sortJobs').value='priority';renderJobs()};
 $('#resetF').onclick=()=>{['#qFree','#fFieldF','#fLangF','#fSourceF','#onlyFavF'].forEach(s=>{const el=$(s);el.type==='checkbox'?el.checked=false:el.value=''});$('#sortF').value='priority';renderFree()};
 
 (async function(){
