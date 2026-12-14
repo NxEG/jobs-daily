@@ -1,6 +1,6 @@
 {
- "date": "2026-12-13",
- "generated_at": "2026-12-13T09:05:00+02:00",
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T09:15:00+02:00",
  "jobs": [
   {
    "id": "mediboost-senior-seo",
@@ -29,7 +29,7 @@
     "عيادات"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "SEO Specialist",
@@ -63,7 +63,7 @@
     "تسويق"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
@@ -97,7 +97,7 @@
     "محتوى"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "SEO Specialist",
@@ -128,7 +128,7 @@
     "remote"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "SEO Specialist",
@@ -159,7 +159,7 @@
     "تجارة إلكترونية"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "SEO Specialist",
@@ -196,7 +196,7 @@
     "تجارة إلكترونية"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "SEO Specialist",
@@ -228,7 +228,7 @@
     "IT"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "SEO Specialist",
@@ -259,7 +259,7 @@
     "AI"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "Performance Marketer",
@@ -290,7 +290,7 @@
     "تجزئة"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-14",
    "status": "archived",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
@@ -321,7 +321,7 @@
     "تعليم"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "Performance Marketer",
@@ -351,7 +351,7 @@
     "تسويق"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
@@ -384,7 +384,7 @@
     "remote"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "مسؤول سوشيال ميديا",
@@ -416,7 +416,7 @@
     "remote"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": true,
    "keyword": "Media Buyer",
@@ -454,10 +454,11 @@
    ],
    "added": "2026-12-12",
    "verified_at": "2026-12-12",
-   "status": "open",
+   "status": "closed",
    "below_filter": false,
    "keyword": "Graphic Designer",
-   "level": "senior"
+   "level": "senior",
+   "apply_note": "الرابط رجع 404 النهاردة (14 ديسمبر) — الإعلان اتشال من Jobstore."
   },
   {
    "id": "epm-senior-graphic",
@@ -484,7 +485,7 @@
     "سينيور"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "Graphic Designer",
@@ -515,7 +516,7 @@
     "remote"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "مصمم جرافيك / Motion",
@@ -548,7 +549,7 @@
     "تصميم مواقع"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "UI/UX Designer",
@@ -580,7 +581,7 @@
     "remote"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "UI/UX Designer",
@@ -612,7 +613,7 @@
     "remote"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "مصمم مواقع",
@@ -642,7 +643,7 @@
     "سائق"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "Driver",
@@ -673,7 +674,7 @@
     "منظمات"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "Driver",
@@ -704,7 +705,7 @@
     "سكن"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-14",
    "status": "archived",
    "below_filter": true,
    "keyword": "سائق خاص",
@@ -734,7 +735,7 @@
     "سائق"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-14",
    "status": "archived",
    "below_filter": true,
    "keyword": "سائق خاص",
@@ -765,7 +766,7 @@
     "تسويق أداء"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "Media Buyer",
@@ -796,7 +797,7 @@
     "منتجات"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "UI/UX Designer",
@@ -827,7 +828,7 @@
     "AI"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "UI/UX Designer",
@@ -858,7 +859,7 @@
     "SaaS"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "UI/UX Designer",
@@ -889,7 +890,7 @@
     "شركات كبرى"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "UI/UX Designer",
@@ -921,7 +922,7 @@
     "remote"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "UI/UX Designer",
@@ -952,7 +953,7 @@
     "براندينج"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "مصمم هوية بصرية",
@@ -984,7 +985,7 @@
     "سيارة للإيجار"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "سائق ليموزين / سيارة للإيجار",
@@ -1015,7 +1016,7 @@
     "سيدان"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "Driver",
@@ -1046,7 +1047,7 @@
     "سيارة خاصة"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-14",
    "status": "archived",
    "below_filter": true,
    "keyword": "سائق بسيارته",
@@ -1078,7 +1079,7 @@
     "Breadfast"
    ],
    "added": "2026-12-13",
-   "verified_at": "2026-12-13",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "Graphic Designer",
@@ -1110,7 +1111,7 @@
     "OPPO"
    ],
    "added": "2026-12-13",
-   "verified_at": "2026-12-13",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "Graphic Designer",
@@ -1141,7 +1142,7 @@
     "تكنولوجيا"
    ],
    "added": "2026-12-13",
-   "verified_at": "2026-12-13",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "Graphic Designer",
@@ -1172,7 +1173,7 @@
     "تسويق أداء"
    ],
    "added": "2026-12-13",
-   "verified_at": "2026-12-13",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "Media Buyer",
@@ -1203,7 +1204,7 @@
     "وكالة"
    ],
    "added": "2026-12-13",
-   "verified_at": "2026-12-13",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "Media Buyer",
@@ -1235,7 +1236,7 @@
     "remote"
    ],
    "added": "2026-12-13",
-   "verified_at": "2026-12-13",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "SEO Specialist",
@@ -1267,7 +1268,7 @@
     "remote"
    ],
    "added": "2026-12-13",
-   "verified_at": "2026-12-13",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "SEO Specialist",
@@ -1298,7 +1299,7 @@
     "remote"
    ],
    "added": "2026-12-13",
-   "verified_at": "2026-12-13",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "Performance Marketer",
@@ -1328,7 +1329,7 @@
     "UI/UX"
    ],
    "added": "2026-12-13",
-   "verified_at": "2026-12-13",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "UI/UX Designer",
@@ -1359,7 +1360,7 @@
     "نقل موظفين"
    ],
    "added": "2026-12-13",
-   "verified_at": "2026-12-13",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "keyword": "سائق خاص",
@@ -1390,7 +1391,7 @@
     "نقل أموال"
    ],
    "added": "2026-12-13",
-   "verified_at": "2026-12-13",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": true,
    "keyword": "Driver",
@@ -1421,7 +1422,7 @@
     "توزيع"
    ],
    "added": "2026-12-13",
-   "verified_at": "2026-12-13",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": true,
    "keyword": "سائق توصيل",
@@ -1434,7 +1435,7 @@
     "remote"
    ],
    "added": "2026-12-13",
-   "verified_at": "2026-12-13",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "level": "senior",
@@ -1467,7 +1468,7 @@
     "remote"
    ],
    "added": "2026-12-13",
-   "verified_at": "2026-12-13",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "level": null,
@@ -1500,7 +1501,7 @@
     "remote"
    ],
    "added": "2026-12-13",
-   "verified_at": "2026-12-13",
+   "verified_at": "2026-12-14",
    "status": "open",
    "below_filter": false,
    "level": null,
@@ -1525,6 +1526,106 @@
    "source": "LinkedIn",
    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7517910040544980992",
    "summary": "إعلان على لينكدإن لوظيفة سيو بخبرة 2–4 سنوات: راتب 20,000 جنيه شهريًا + مكافأة أداء 10–20 ألف حسب الأهداف. التقديم عبر فورم مختصر في البوست.",
+   "keyword": "SEO Specialist"
+  },
+  {
+   "tags": [
+    "سيو",
+    "AI"
+   ],
+   "added": "2026-12-14",
+   "verified_at": "2026-12-14",
+   "status": "open",
+   "below_filter": false,
+   "level": "senior",
+   "posted": null,
+   "apply_ok": true,
+   "apply_note": "الإعلان فيه قسم How to Apply ورابط Apply now (التقديم عبر تطبيق الشركة).",
+   "id": "xappee-senior-seo",
+   "title": "Senior SEO Specialist",
+   "company": "Xappee (إعلان عبر STJ Egypt)",
+   "field": "seo",
+   "city": "القاهرة",
+   "work_type": "full",
+   "remote": false,
+   "salary": {
+    "min": 16500,
+    "max": 25000,
+    "currency": "EGP",
+    "source": "ad",
+    "note": "إجمالي (gross)"
+   },
+   "posted_text": "تاريخ النشر غير مذكور على صفحة الوظيفة",
+   "source": "STJ Egypt",
+   "url": "https://www.stjegypt.com/public/index.php/job/n/67711_Senior-SEO-Specialist",
+   "summary": "شركة تقنية بتدور على سيو سينيور يشتغل على تحسين المحتوى وأتمتة الكلمات المفتاحية بالذكاء الاصطناعي والتقارير. الراتب معلن في الإعلان 16,500–25,000 جنيه إجمالي شهريًا حسب الخبرة.",
+   "keyword": "SEO Specialist"
+  },
+  {
+   "tags": [
+    "سائق",
+    "العبور"
+   ],
+   "added": "2026-12-14",
+   "verified_at": "2026-12-14",
+   "status": "open",
+   "below_filter": false,
+   "level": null,
+   "posted": "2026-12-12",
+   "apply_ok": true,
+   "apply_note": "تفاصيل التقدم موجودة على الصفحة، وتاريخ الانتهاء 27 ديسمبر 2026 (لسه مفتوح).",
+   "id": "naqrajobs-driver-qalyubia",
+   "title": "سائق رخصة أولى أو ثانية",
+   "company": "جهة توظيف غير معلنة (وظيفتك بنقرة)",
+   "field": "driver",
+   "city": "العبور، القليوبية",
+   "work_type": "full",
+   "remote": false,
+   "salary": {
+    "min": 15000,
+    "max": 15000,
+    "currency": "EGP",
+    "source": "ad",
+    "note": ""
+   },
+   "posted_text": "نُشر 12 ديسمبر 2026 — آخر موعد 27 ديسمبر 2026",
+   "source": "وظيفتك بنقرة",
+   "url": "https://naqrajobs.com/jobs/eg/eg-qalyubia/private-corporate-driver/248105/",
+   "summary": "سائق برخصة أولى أو ثانية، سفر بين المحافظات، مقر العمل مدينة العبور، والسن حتى 48 سنة. الراتب معلن 15,000 جنيه شهريًا.",
+   "keyword": "سائق خاص"
+  },
+  {
+   "tags": [
+    "سيو",
+    "سينيور",
+    "remote"
+   ],
+   "added": "2026-12-14",
+   "verified_at": "2026-12-14",
+   "status": "open",
+   "below_filter": false,
+   "level": "senior",
+   "posted": "2026-11-05",
+   "apply_ok": false,
+   "apply_note": "التقديم برابط واتساب في البوست — مش متحقق إنه لسه بيستقبل، والإعلان من 5 نوفمبر.",
+   "id": "linkedin-senior-seo-80k",
+   "title": "Senior SEO Specialist (عن بُعد)",
+   "company": "شركة غير معلنة (إعلان على لينكدإن)",
+   "field": "seo",
+   "city": "عن بُعد (مصر)",
+   "work_type": "full",
+   "remote": true,
+   "salary": {
+    "min": 70000,
+    "max": 80000,
+    "currency": "EGP",
+    "source": "ad",
+    "note": ""
+   },
+   "posted_text": "نُشر 5 نوفمبر 2026",
+   "source": "LinkedIn",
+   "url": "https://ae.linkedin.com/posts/amr-obeid-bb74a52ba_remotejobs-seojobs-seniorseo-activity-7524096665457287169-bTPa",
+   "summary": "إعلان سيو سينيور عن بُعد، والراتب مكتوب صريح 70,000–80,000 جنيه شهريًا. التقديم عبر رابط واتساب في البوست.",
    "keyword": "SEO Specialist"
   }
  ],
@@ -2064,6 +2165,50 @@
    "status": "open",
    "keyword": "SEO Specialist",
    "level": null
+  },
+  {
+   "tags": [
+    "سيو",
+    "متجر"
+   ],
+   "added": "2026-12-14",
+   "verified_at": "2026-12-14",
+   "status": "open",
+   "level": null,
+   "posted": "2026-12-14",
+   "keyword": "خبير سيو",
+   "id": "mostaql-1298900",
+   "title": "محتاج خبير سيو لمتجر ناشئ",
+   "field": "seo",
+   "lang": "ar",
+   "budget_text": "100 دولار",
+   "budget_value": 100,
+   "posted_text": "نُشر النهاردة (قبل 38 دقيقة)",
+   "source": "مستقل",
+   "url": "https://mostaql.com/project/1298900-%D9%85%D8%AD%D8%AA%D8%A7%D8%AC-%D8%AE%D8%A8%D9%8A%D8%B1-%D8%B3%D9%8A%D9%88-%D9%84%D9%85%D8%AA%D8%AC%D8%B1-%D9%86%D8%A7%D8%B4%D8%A6",
+   "summary": "صاحب متجر ناشئ بيدور على خبير سيو يبدأ معاه من الأساسيات. ميزانية معلنة 100 دولار — مناسبة كبداية سريعة لبناء تقييم."
+  },
+  {
+   "tags": [
+    "سيو",
+    "روابط"
+   ],
+   "added": "2026-12-14",
+   "verified_at": "2026-12-14",
+   "status": "open",
+   "level": null,
+   "posted": null,
+   "keyword": "SEO Specialist",
+   "id": "freelancer-comment-backlinks",
+   "title": "Targeted Comment Backlink Campaign",
+   "field": "seo",
+   "lang": "en",
+   "budget_text": "250–750 دولار",
+   "budget_value": 750,
+   "posted_text": "من قائمة مشاريع Freelancer الحالية",
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/content-writing/targeted-comment-backlink-campaign",
+   "summary": "حملة باك لينكس بتعليقات مستهدفة، الميزانية المعلنة 250–750 دولار وعرض واحد مقدم بس على المشروع."
   }
  ]
 }
