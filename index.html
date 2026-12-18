@@ -98,6 +98,7 @@ footer.foot p{margin:6px 0}
   <nav class="tabs" role="tablist">
     <button class="tab" role="tab" aria-selected="true" data-panel="jobs">الوظائف</button>
     <button class="tab" role="tab" aria-selected="false" data-panel="freelance">الفريلانس</button>
+    <button class="tab" role="tab" aria-selected="false" data-panel="fx">رواتب بالعملة الأجنبية</button>
     <button class="tab" role="tab" aria-selected="false" data-panel="archive">الأرشيف</button>
   </nav>
 
@@ -167,6 +168,23 @@ footer.foot p{margin:6px 0}
     </div>
     <div class="count" id="countF"></div>
     <div class="grid" id="gridF"></div>
+  </section>
+
+  <section class="panel" id="panel-fx">
+    <div class="count">وظائف رواتبها معلنة بعملة أجنبية (دولار أو غيرها). دي <b>مش</b> داخلة في العداد الأساسي ولا في قائمة أفضل الفرص، لأن الرقم مش بالجنيه من الإعلان. جنب كل وظيفة معادل تقديري بالجنيه بسعر التحويل المسجّل تحت.</div>
+    <div class="filters">
+      <label class="f full">بحث بالكلمة
+        <input type="search" id="qFx" placeholder="اسم الوظيفة أو الشركة…">
+      </label>
+      <label class="f">المجال<select id="fFieldFx"></select></label>
+      <label class="f">نوع الدوام<select id="fTypeFx"></select></label>
+      <label class="f">الترتيب<select id="sortFx">
+        <option value="usd">الأعلى بالدولار</option>
+        <option value="new">الأحدث</option>
+      </select></label>
+    </div>
+    <div class="count" id="countFx"></div>
+    <div class="grid" id="gridFx"></div>
   </section>
 
   <section class="panel" id="panel-archive">
@@ -296,6 +314,10 @@ function initFilters(){
   types.forEach(t=>{const o=document.createElement('option');o.value=t;o.textContent=TYPE_AR[t]||t;el.appendChild(o)});
   fillSelect('#fSource',[...new Set(jobs.map(j=>j.source).filter(Boolean))],true);
   fillSelect('#fKeyword',[...new Set(jobs.map(j=>j.keyword).filter(Boolean))],true);
+  const fxJobs=jobs.filter(j=>j.fx);
+  fillSelect('#fFieldFx',[...new Set(fxJobs.map(j=>j.field))],true);
+  const tEl=$('#fTypeFx');tEl.innerHTML='<option value="">الكل</option>';
+  [...new Set(fxJobs.map(j=>j.work_type).filter(Boolean))].forEach(t=>{const o=document.createElement('option');o.value=t;o.textContent=TYPE_AR[t]||t;tEl.appendChild(o)});
   fillSelect('#fSourceF',[...new Set(free.map(f=>f.source).filter(Boolean))],true);
   const b=$('#fBase');b.innerHTML='';
   Object.keys(BASE_CITIES).forEach(c=>{const o=document.createElement('option');o.value=c;o.textContent=c;b.appendChild(o)});
@@ -308,6 +330,7 @@ function renderJobs(){
   const fF=$('#fField').value,fC=$('#fCity').value,fT=$('#fType').value,fS=$('#fSource').value,fSal=$('#fSalary').value,fD=$('#fDate').value;
   const onlyFav=$('#onlyFav').checked,showNM=$('#showNonMatch').checked,kw=$('#fKeyword').value;
   let list=jobs.filter(j=>{
+    if(j.fx)return false;
     if(q){const hay=[j.title,j.company,j.city,j.summary,j.source,j.keyword,(j.tags||[]).join(' '),(SYNONYMS[j.field]||[]).join(' ')].join(' ').toLowerCase();if(!hay.includes(q))return false}
     if(kw&&j.keyword!==kw)return false;
     if(fF&&j.field!==fF)return false;
@@ -359,6 +382,49 @@ function renderFree(){
   $('#countF').textContent='الظاهر: '+list.length+' من '+free.length+' مشروع';
   bindFavs(renderFree);
 }
+function fxText(j){
+  const s=j.salary||{}, f=(DATA.fx||{});
+  const cur=s.currency||'USD', sym=cur==='USD'?'$':cur;
+  const range=(s.min&&s.max&&s.min!==s.max)?(fmt(s.min)+'–'+fmt(s.max)):fmt(s.max||s.min);
+  let out=range+' '+sym+' / شهر';
+  if(f.usd_egp&&cur==='USD'){
+    const lo=s.min?Math.round(s.min*f.usd_egp):null, hi=s.max?Math.round(s.max*f.usd_egp):lo;
+    out+=' <small>≈ '+(lo?fmt(lo):'?')+(hi&&hi!==lo?('–'+fmt(hi)):'')+' ج.م تقديري (سعر التحويل '+f.usd_egp+' بتاريخ '+f.as_of+')</small>';
+  }
+  return out;
+}
+function cardFx(j){
+  const badges=['<span class="b">'+esc(FIELD_AR[j.field]||j.field)+'</span>'];
+  if(j.work_type)badges.push('<span class="b '+(j.work_type==='part'?'part':'')+'">'+esc(TYPE_AR[j.work_type]||j.work_type)+'</span>');
+  if(j.level==='senior')badges.push('<span class="b">مستوى سينيور</span>');
+  badges.push('<span class="b est">عملة أجنبية</span>');
+  return '<article class="card" data-id="'+esc(j.id)+'">'
+   +'<button class="fav '+(isFav(j.id)?'on':'')+'" data-fav="'+esc(j.id)+'" title="حفظ في المفضلة">'+(isFav(j.id)?'★':'☆')+'</button>'
+   +'<h3>'+esc(j.title)+'</h3>'
+   +'<div class="co">'+esc(j.company||'')+'</div>'
+   +'<div class="badges">'+badges.join('')+'</div>'
+   +'<div class="salary">'+fxText(j)+'</div>'
+   +'<div class="meta"><span>📍 '+esc(j.city||'')+'</span><span>🗂 '+esc(j.source||'')+'</span><span>🗓 '+esc(j.posted_text||'غير مذكور')+'</span></div>'
+   +'<p class="summary">'+esc(j.summary||'')+'</p>'
+   +'<div class="actions"><a class="btn primary" href="'+esc(j.url)+'" target="_blank" rel="noopener noreferrer">افتح الإعلان</a><span class="meta"><span>اتحقق: '+esc(j.verified_at||'')+'</span></span></div>'
+   +'</article>';
+}
+function renderFx(){
+  const fx=(snap?snap.jobs:DATA.jobs).filter(j=>j.fx);
+  const q=$('#qFx').value.trim().toLowerCase();
+  const fF=$('#fFieldFx').value,fT=$('#fTypeFx').value;
+  let list=fx.filter(j=>{
+    if(q){const hay=[j.title,j.company,j.summary].join(' ').toLowerCase();if(!hay.includes(q))return false}
+    if(fF&&j.field!==fF)return false;
+    if(fT&&j.work_type!==fT)return false;
+    return true;
+  });
+  if($('#sortFx').value==='new')list.sort((a,b)=>String(b.added||'').localeCompare(a.added||''));
+  else list.sort((a,b)=>(b.salary?.max||0)-(a.salary?.max||0));
+  $('#gridFx').innerHTML=list.length?list.map(cardFx).join(''):'<div class="empty">مفيش وظائف بعملة أجنبية مطابقة للفلاتر.</div>';
+  $('#countFx').textContent='الظاهر: '+list.length+' من '+fx.length+' وظيفة بعملة أجنبية'+(DATA.fx?(' · سعر التحويل '+DATA.fx.usd_egp+' بتاريخ '+DATA.fx.as_of):'');
+  bindFavs(renderFx);
+}
 function bindFavs(rerender){
   document.querySelectorAll('[data-fav]').forEach(b=>b.onclick=()=>{toggleFav(b.dataset.fav);rerender()});
 }
@@ -393,6 +459,7 @@ document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{
 ['#qJobs','#fField','#fCity','#fType','#fSource','#fKeyword','#fSalary','#fDate','#sortJobs','#fBase','#onlyFav','#showNonMatch','#showArch'].forEach(s=>{
   const el=$(s);el.addEventListener(el.tagName==='SELECT'?'change':'input',renderJobs);
 });
+['#qFx','#fFieldFx','#fTypeFx','#sortFx'].forEach(s=>{const el=$(s);el.addEventListener(el.tagName==='SELECT'?'change':'input',renderFx)});
 ['#qFree','#fFieldF','#fLangF','#fSourceF','#sortF','#onlyFavF'].forEach(s=>{
   const el=$(s);el.addEventListener(el.tagName==='SELECT'?'change':'input',renderFree);
 });
@@ -405,7 +472,7 @@ $('#resetF').onclick=()=>{['#qFree','#fFieldF','#fLangF','#fSourceF','#onlyFavF'
   }catch(e){document.querySelector('.wrap').insertAdjacentHTML('afterbegin','<div class="empty">تعذّر تحميل بيانات التقرير.</div>')}
   document.getElementById('synTable').innerHTML=SYN_TABLE.map(r=>'<tr><td>'+esc(r[0])+'</td><td>'+esc(r[1])+'</td></tr>').join('');
   setStats();
-  try{initFilters();renderJobs();renderFree()}catch(e){console.error('init failed',e);renderJobs();renderFree()}
+  try{initFilters();renderJobs();renderFx();renderFree()}catch(e){console.error('init failed',e);renderJobs();renderFree()}
 })();
 </script>
 </body>
