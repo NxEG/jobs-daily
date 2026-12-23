@@ -141,6 +141,7 @@ footer.foot p{margin:6px 0}
       </div>
     </div>
     <div class="count" id="countJobs"></div>
+    <div class="count" id="nmNote" style="display:none;background:#fff7e6;color:#7a4b00;border:1px solid #f0d9a8">في القسم الموسّع ده أرقام مش من الإعلانات: أي وظيفة مكتوب جنبها «تقدير الموقع» راتبها تقدير من المنصة نفسها مش من صاحب العمل — ودي مش داخلة في عدّاد المطابق ولا في قائمة أفضل الفرص.</div>
     <div class="grid" id="gridJobs"></div>
   </section>
 
@@ -359,6 +360,7 @@ function renderJobs(){
   });
   $('#gridJobs').innerHTML=list.length?list.map(cardJob).join(''):'<div class="empty">مفيش نتائج مطابقة للفلاتر الحالية. جرّب توسيع البحث.</div>';
   const totalM=jobs.filter(j=>isMatch(j)&&j.status!=='archived').length;
+  $('#nmNote').style.display=showNM?'block':'none';
   $('#countJobs').textContent=(showNM?('عرض موسّع (يشمل غير المطابق): '+list.length+' من '+jobs.length):('المطابق لشرط الراتب: '+list.length+' وظيفة'))+(snap?(' — لقطة يوم '+snap.date):'')+((showNM&&!snap)?(' · إجمالي المطابق في القاعدة: '+totalM):'');
   bindFavs(renderJobs);
 }
