@@ -1,6 +1,12 @@
 {
  "snapshots": [
   {
+   "date": "2026-12-26",
+   "file": "data/archive/2026-12-26.json",
+   "jobs": 90,
+   "freelance": 56
+  },
+  {
    "date": "2026-12-25",
    "file": "data/archive/2026-12-25.json",
    "jobs": 89,
