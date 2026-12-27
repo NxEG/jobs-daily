@@ -400,6 +400,7 @@ function cardFx(j){
   if(j.work_type)badges.push('<span class="b '+(j.work_type==='part'?'part':'')+'">'+esc(TYPE_AR[j.work_type]||j.work_type)+'</span>');
   if(j.level==='senior')badges.push('<span class="b">مستوى سينيور</span>');
   badges.push('<span class="b est">عملة أجنبية</span>');
+  if(j.status==='closed')badges.push('<span class="b below">اتقفلت — مش معروضة</span>');
   return '<article class="card" data-id="'+esc(j.id)+'">'
    +'<button class="fav '+(isFav(j.id)?'on':'')+'" data-fav="'+esc(j.id)+'" title="حفظ في المفضلة">'+(isFav(j.id)?'★':'☆')+'</button>'
    +'<h3>'+esc(j.title)+'</h3>'
@@ -412,7 +413,9 @@ function cardFx(j){
    +'</article>';
 }
 function renderFx(){
-  const fx=(snap?snap.jobs:DATA.jobs).filter(j=>j.fx);
+  const showArchFx=$('#showArch').checked;
+  const fxAll=(snap?snap.jobs:DATA.jobs).filter(j=>j.fx);
+  const fx=fxAll.filter(j=>showArchFx||j.status!=='closed');
   const q=$('#qFx').value.trim().toLowerCase();
   const fF=$('#fFieldFx').value,fT=$('#fTypeFx').value;
   let list=fx.filter(j=>{
@@ -424,7 +427,8 @@ function renderFx(){
   if($('#sortFx').value==='new')list.sort((a,b)=>String(b.added||'').localeCompare(a.added||''));
   else list.sort((a,b)=>(b.salary?.max||0)-(a.salary?.max||0));
   $('#gridFx').innerHTML=list.length?list.map(cardFx).join(''):'<div class="empty">مفيش وظائف بعملة أجنبية مطابقة للفلاتر.</div>';
-  $('#countFx').textContent='الظاهر: '+list.length+' من '+fx.length+' وظيفة بعملة أجنبية'+(DATA.fx?(' · سعر التحويل '+DATA.fx.usd_egp+' بتاريخ '+DATA.fx.as_of):'');
+  const closedFx=fxAll.filter(j=>j.status==='closed').length;
+  $('#countFx').textContent='الظاهر: '+list.length+' من '+fx.length+' وظيفة بعملة أجنبية'+(closedFx?(' · '+closedFx+' وظيفة اتقفلت ومخفية (تظهر من «إظهار المؤرشف»)'):'')+(DATA.fx?(' · سعر التحويل '+DATA.fx.usd_egp+' بتاريخ '+DATA.fx.as_of):'');
   bindFavs(renderFx);
 }
 function bindFavs(rerender){
