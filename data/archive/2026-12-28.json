@@ -1269,10 +1269,11 @@
    ],
    "added": "2026-12-13",
    "verified_at": "2026-12-28",
-   "status": "open",
+   "status": "archived",
    "below_filter": false,
    "keyword": "SEO Specialist",
-   "level": null
+   "level": null,
+   "dup_note": "نفس الوظيفة موجودة في تبويب العملة الأجنبية براتب معلن بالدولار — سطر واحد بس عشان مايبقاش تكرار."
   },
   {
    "id": "openrate-performance-marketing",
