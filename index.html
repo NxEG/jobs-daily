@@ -94,6 +94,7 @@ footer.foot p{margin:6px 0}
   </div>
   <div class="wrap" style="padding-top:0">
     <div class="count" id="ptStreak" style="background:#f3f6ff;color:#2b3f7a;border:1px solid #d3ddf7"></div>
+    <div class="count" id="seoGap" style="background:#f6f3ff;color:#3b2b7a;border:1px solid #ded3f7"></div>
   </div>
 </header>
 
@@ -447,6 +448,9 @@ function setStats(){
   $('#statNew').textContent=m.filter(j=>j.added===(snap?snap.date:DATA.date)).length;
   $('#datePill').textContent=snap?('لقطة '+snap.date):(DATA.date||'—');
   const ptNow=m.filter(j=>j.work_type==='part').length,st=DATA.part_time_streak;
+  const seoRows=jobs.filter(j=>j.field==='seo'&&!j.fx&&j.status==='open');
+  const seoNoSal=seoRows.filter(j=>((j.salary||{}).source!=='ad')).length;
+  $('#seoGap').textContent='سيو مستبعد لعدم وجود راتب معلن: '+seoNoSal+' وظيفة (من '+seoRows.length+' وظيفة سيو في التبويب الأساسي، منها '+seoRows.filter(j=>isMatch(j)).length+' مطابقة) — سيو أولوية، فالسكوت عن الراتب مش سبب يخفيهم.';
   $('#ptStreak').textContent=ptNow>0?('دوام جزئي مطابق النهاردة: '+ptNow+' وظيفة'):(st&&st.days>1?('دوام جزئي مطابق: صفر — لليوم الـ'+st.days+' على التوالي (نمط مستمر، مش غياب سهو — مفيش وظيفة جزئي براتب معلن من 15 ألف أو أكتر)') :'دوام جزئي مطابق: صفر');
   $('#updated').textContent=DATA.generated_at||'—';
 }
