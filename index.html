@@ -342,7 +342,7 @@ function renderJobs(){
     if(fT&&j.work_type!==fT)return false;
     if(fS&&j.source!==fS)return false;
     if(onlyFav&&!isFav(j.id))return false;
-    if(j.status==='archived'&&!$('#showArch').checked)return false;
+    if((j.status==='archived'||j.status==='closed')&&!$('#showArch').checked)return false;
     if(!showNM&&!isMatch(j))return false;
     if(fSal==='none'){if(salaryValue(j)!=null)return false}
     else if(fSal==='stated'){if((j.salary||{}).source!=='ad')return false}
