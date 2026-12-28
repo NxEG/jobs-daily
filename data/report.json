@@ -3189,6 +3189,39 @@
    "level": null,
    "apply_ok": true,
    "apply_note": "الإعلان معروض على Qarera وفيه زرار تقديم على صفحة الوظيفة."
+  },
+  {
+   "id": "linkedin-arabiat-marketing-batch",
+   "title": "Arabiat Egypt — 10 وظايف تسويق (دفعة توظيف واحدة)",
+   "company": "Arabiat Egypt",
+   "field": "marketing",
+   "city": "الجيزة",
+   "work_type": "full",
+   "remote": false,
+   "salary": {
+    "min": null,
+    "max": null,
+    "currency": "EGP",
+    "source": "none",
+    "note": "الراتب غير معلن في الإعلان — التقديم على HR@arabiat-eg.com"
+   },
+   "posted": "2026-12-22",
+   "posted_text": "نُشر 22 ديسمبر 2026",
+   "source": "LinkedIn",
+   "url": "https://www.linkedin.com/posts/mai-abd-el-wadoud-10573b205_arabiategypt-werehiring-marketingjobs-activity-7541085685622169601-fqg6",
+   "summary": "دفعة توظيف واحدة فيها 10 أدوار تسويق في الجيزة (حضوري): Digital Marketing Manager/Supervisor (7+ سنين)، Brand Managers (7–10)، Senior Media Buying & SEO Specialist (3–5)، Senior Market Intelligence Analyst (3–5)، Senior Creative Graphic Designer (3–5)، ووظايف جونيور: محتوى، سوشيال، تسويق ميداني، إيفنتس وPR، ومونتاج ريلز. الراتب غير معلن — التقديم بإرسال السيرة والبورتفوليو على HR@arabiat-eg.com مع اسم الوظيفة في عنوان الرسالة.",
+   "tags": [
+    "تسويق",
+    "سيو",
+    "جرافيك"
+   ],
+   "added": "2026-12-28",
+   "verified_at": "2026-12-28",
+   "status": "open",
+   "below_filter": false,
+   "level": null,
+   "apply_ok": true,
+   "apply_note": "التقديم بإيميل HR@arabiat-eg.com مع اسم الوظيفة في العنوان — زي ما مكتوب في البوست."
   }
  ],
  "freelance": [
@@ -4499,5 +4532,9 @@
   "as_of": "2026-12-28",
   "source": "open.er-api.com",
   "note": "سعر مرجعي بتاريخ 28 ديسمبر 2026 — المعادل بالجنيه تقديري فقط"
+ },
+ "part_time_streak": {
+  "days": 17,
+  "as_of": "2026-12-28"
  }
 }
