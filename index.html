@@ -432,13 +432,14 @@ function renderFx(){
   else list.sort((a,b)=>(b.salary?.max||0)-(a.salary?.max||0));
   $('#gridFx').innerHTML=list.length?list.map(cardFx).join(''):'<div class="empty">مفيش وظائف بعملة أجنبية مطابقة للفلاتر.</div>';
   const closedFx=fxAll.filter(j=>j.status==='closed').length;
-  $('#countFx').textContent='الظاهر: '+list.length+' من '+fx.length+' وظيفة بعملة أجنبية'+(closedFx?(' · '+closedFx+' وظيفة اتقفلت ومخفية (تظهر من «إظهار المؤرشف»)'):'')+(DATA.fx?(' · سعر التحويل '+DATA.fx.usd_egp+' بتاريخ '+DATA.fx.as_of):'');
+  $('#countFx').textContent='الظاهر: '+list.length+' من '+fx.length+' وظيفة بعملة أجنبية'+(closedFx?(' · '+arN(closedFx,'وظيفة','وظائف')+' اتقفلت ومخفية (تظهر من «إظهار المؤرشف»)'):'')+(DATA.fx?(' · سعر التحويل '+DATA.fx.usd_egp+' بتاريخ '+DATA.fx.as_of):'');
   bindFavs(renderFx);
 }
 function bindFavs(rerender){
   document.querySelectorAll('[data-fav]').forEach(b=>b.onclick=()=>{toggleFav(b.dataset.fav);rerender()});
 }
 
+function arN(n,sing,plur){const k=Number(n);if(k===1)return 'واحد '+sing;if(k===2)return sing+'ين';if(k>=3&&k<=10)return k+' '+plur;return k+' '+sing;}
 function setStats(){
   const jobs=snap?snap.jobs:DATA.jobs,free=snap?snap.freelance:DATA.freelance;
   const m=jobs.filter(j=>isMatch(j)&&j.status!=='archived');
@@ -450,7 +451,7 @@ function setStats(){
   const ptNow=m.filter(j=>j.work_type==='part').length,st=DATA.part_time_streak;
   const seoRows=jobs.filter(j=>j.field==='seo'&&!j.fx&&j.status==='open');
   const seoNoSal=seoRows.filter(j=>((j.salary||{}).source!=='ad')).length;
-  $('#seoGap').textContent='سيو مستبعد لعدم وجود راتب معلن: '+seoNoSal+' وظيفة (من '+seoRows.length+' وظيفة سيو في التبويب الأساسي، منها '+seoRows.filter(j=>isMatch(j)).length+' مطابقة) — سيو أولوية، فالسكوت عن الراتب مش سبب يخفيهم.';
+  $('#seoGap').textContent='سيو مستبعد لعدم وجود راتب معلن: '+arN(seoNoSal,'وظيفة','وظائف')+' (من '+arN(seoRows.length,'وظيفة','وظائف')+' سيو في التبويب الأساسي، منها '+seoRows.filter(j=>isMatch(j)).length+' مطابقة) — سيو أولوية، فالسكوت عن الراتب مش سبب يخفيهم.';
   $('#ptStreak').textContent=ptNow>0?('دوام جزئي مطابق النهاردة: '+ptNow+' وظيفة'):(st&&st.days>1?('دوام جزئي مطابق: صفر — لليوم الـ'+st.days+' على التوالي (نمط مستمر، مش غياب سهو — مفيش وظيفة جزئي براتب معلن من 15 ألف أو أكتر)') :'دوام جزئي مطابق: صفر');
   $('#updated').textContent=DATA.generated_at||'—';
 }
