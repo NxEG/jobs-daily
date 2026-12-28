@@ -439,7 +439,8 @@ function bindFavs(rerender){
   document.querySelectorAll('[data-fav]').forEach(b=>b.onclick=()=>{toggleFav(b.dataset.fav);rerender()});
 }
 
-function arN(n,sing,plur){const k=Number(n);if(k===1)return 'واحد '+sing;if(k===2)return sing+'ين';if(k>=3&&k<=10)return k+' '+plur;return k+' '+sing;}
+function arN(n,sing,plur){const k=Number(n);if(k===1)return sing+' واحدة';if(k===2)return plur+'ين';if(k>=3&&k<=10)return k+' '+plur;return k+' '+sing;}
+// الدالة بتطلع صيغة النصب (بعد الفعل أو العدد): «وظيفة واحدة» · «وظيفتين» · «6 وظائف» · «12 وظيفة». لو استُخدمت مبتدأً، المثنى بيبقى «وظيفتان».
 function setStats(){
   const jobs=snap?snap.jobs:DATA.jobs,free=snap?snap.freelance:DATA.freelance;
   const m=jobs.filter(j=>isMatch(j)&&j.status!=='archived');
