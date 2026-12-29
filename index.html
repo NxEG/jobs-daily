@@ -88,7 +88,7 @@ footer.foot p{margin:6px 0}
     </div>
     <div class="stats">
       <div class="stat"><b id="statJobs">0</b><span>وظيفة</span></div>
-      <div class="stat" id="statPartBox" role="button" tabindex="0" style="cursor:pointer" title="افتح تبويب دوام جزئى"><b id="statPart">0</b><span id="statPartLbl">دوام جزئي</span></div>
+      <div class="stat" id="statPartBox" role="button" tabindex="0" style="cursor:pointer" title="افتح تبويب دوام جزئى"><b id="statPart">0</b><span id="statPartLbl">دوام جزئي مطابق</span><span id="statPartAll" style="display:block;font-size:.7rem;color:var(--muted);margin-top:2px">من 9 إجمالًا</span></div>
       <div class="stat"><b id="statFree">0</b><span>فريلانس</span></div>
       <div class="stat"><b id="statNew">0</b><span>مضاف اليوم</span></div>
     </div>
@@ -506,8 +506,9 @@ function setStats(){
   $('#statJobs').textContent=m.length;
   const partAll=jobs.filter(j=>j.work_type==='part'&&j.status==='open').length;
   const partMatch=m.filter(j=>j.work_type==='part').length;
-  $('#statPart').textContent=partMatch+' · '+partAll;
-  $('#statPartLbl').textContent='دوام جزئي: مطابق · الكل';
+  $('#statPart').textContent=partMatch;
+  $('#statPartAll').textContent='من '+partAll+' إجمالًا';
+  $('#statPartBox').title='افتح تبويب دوام جزئى: '+partAll+' وظيفة جزئي مسجّلة';
   $('#statFree').textContent=free.length;
   $('#statNew').textContent=m.filter(j=>j.added===(snap?snap.date:DATA.date)).length;
   $('#datePill').textContent=snap?('لقطة '+snap.date):(DATA.date||'—');
