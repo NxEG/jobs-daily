@@ -257,6 +257,8 @@ let ARCH=[];let snap=null;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // نطاقات الأرقام بتتقلب بصريًا في نص عربي (RTL). بنعزلها LTR عشان تتعرض من الأقل للأعلى زي ما هي مكتوبة.
+// قاعدة الصفحة: أي رقم لاتيني أو تاريخ ISO بيتعرض في نص عربي لازم يمرّ على bidi() في الـrenderer نفسه.
+// العزل بيستخدم unicode-bidi:isolate-override (مش dir="ltr" لوحده). التمريرة العامة (__isolate) شبكة أمان بس.
 const bidi=s=>String(s??'').replace(/(\d{4}-\d{2}-\d{2})|([\d\u0660-\u0669][\d,\.\u0660-\u0669]*\s*[–\-:\|]\s*[\d\u0660-\u0669][\d,\.\u0660-\u0669]*)/g,m=>'\u2066'+m+'\u2069');
 const fmt=n=>n==null?'':Number(n).toLocaleString('en-US');
 const FLOOR=15000;
@@ -309,7 +311,7 @@ function cardJob(j){
    +'<div class="meta"><span>📍 '+esc(j.city||'—')+'</span><span>🗂 '+esc(j.source||'')+'</span><span>🗓 '+(j.posted?('نُشر '+bidi(esc(j.posted))+(d!=null&&d>=0?' ('+(d===0?'اليوم':d+' يوم')+')':'')):esc(j.posted_text||'تاريخ غير مذكور'))+'</span></div>'
    +'<p class="summary">'+bidi(esc(j.summary||''))+'</p>'
    +((j.also&&j.also.length)?('<div class="meta">'+j.also.map(a=>'<span>مصدر تاني: <a href="'+esc(a.url)+'" target="_blank" rel="noopener noreferrer">'+esc(a.source)+'</a></span>').join('')+'</div>'):'')
-   +'<div class="actions"><a class="btn primary" href="'+esc(j.url)+'" target="_blank" rel="noopener noreferrer">افتح الإعلان</a><span class="meta"><span>اتحقق: '+esc(j.verified_at||'')+'</span></span></div>'
+   +'<div class="actions"><a class="btn primary" href="'+esc(j.url)+'" target="_blank" rel="noopener noreferrer">افتح الإعلان</a><span class="meta"><span>اتحقق: '+bidi(esc(j.verified_at||''))+'</span></span></div>'
    +'</article>';
 }
 function cardFree(f){
@@ -320,10 +322,10 @@ function cardFree(f){
    +'<button class="fav '+(isFav(f.id)?'on':'')+'" data-fav="'+esc(f.id)+'" title="حفظ في المفضلة">'+(isFav(f.id)?'★':'☆')+'</button>'
    +'<h3>'+esc(f.title)+'</h3>'
    +'<div class="badges">'+badges.join('')+'</div>'
-   +'<div class="salary">'+esc(f.budget_text||'الميزانية غير معلنة')+'</div>'
-   +'<div class="meta"><span>🗂 '+esc(f.source||'')+'</span><span>🗓 '+esc(f.posted_text||(f.posted||'غير مذكور'))+'</span></div>'
-   +'<p class="summary">'+esc(f.summary||'')+'</p>'
-   +'<div class="actions"><a class="btn primary" href="'+esc(f.url)+'" target="_blank" rel="noopener noreferrer">افتح المشروع</a><span class="meta"><span>اتحقق: '+esc(f.verified_at||'')+'</span></span></div>'
+   +'<div class="salary">'+bidi(esc(f.budget_text||'الميزانية غير معلنة'))+'</div>'
+   +'<div class="meta"><span>🗂 '+esc(f.source||'')+'</span><span>🗓 '+bidi(esc(f.posted_text||(f.posted||'غير مذكور')))+'</span></div>'
+   +'<p class="summary">'+bidi(esc(f.summary||''))+'</p>'
+   +'<div class="actions"><a class="btn primary" href="'+esc(f.url)+'" target="_blank" rel="noopener noreferrer">افتح المشروع</a><span class="meta"><span>اتحقق: '+bidi(esc(f.verified_at||''))+'</span></span></div>'
    +'</article>';
 }
 
@@ -415,7 +417,7 @@ function cardPart(j){
    +'<div class="salary '+salCls+'">'+bidi(esc(sal))+'</div>'
    +'<div class="meta"><span>📍 '+esc(j.city||'')+'</span><span>🗂 '+esc(j.source||'')+'</span><span>🗓 '+esc(j.posted_text||(j.posted?('نُشر '+j.posted):'تاريخ غير مذكور'))+'</span></div>'
    +'<p class="summary">'+bidi(esc(j.summary||''))+'</p>'
-   +'<div class="actions"><a class="btn primary" href="'+esc(j.url)+'" target="_blank" rel="noopener noreferrer">افتح الإعلان</a><span class="meta"><span>اتحقق: '+esc(j.verified_at||'')+'</span></span></div>'
+   +'<div class="actions"><a class="btn primary" href="'+esc(j.url)+'" target="_blank" rel="noopener noreferrer">افتح الإعلان</a><span class="meta"><span>اتحقق: '+bidi(esc(j.verified_at||''))+'</span></span></div>'
    +'</article>';
 }
 function renderPart(){
@@ -478,7 +480,7 @@ function cardFx(j){
    +'<div class="salary">'+bidi(fxText(j))+'</div>'
    +'<div class="meta"><span>📍 '+esc(j.city||'')+'</span><span>🗂 '+esc(j.source||'')+'</span><span>🗓 '+esc(j.posted_text||'غير مذكور')+'</span></div>'
    +'<p class="summary">'+bidi(esc(j.summary||''))+'</p>'
-   +'<div class="actions"><a class="btn primary" href="'+esc(j.url)+'" target="_blank" rel="noopener noreferrer">افتح الإعلان</a><span class="meta"><span>اتحقق: '+esc(j.verified_at||'')+'</span></span></div>'
+   +'<div class="actions"><a class="btn primary" href="'+esc(j.url)+'" target="_blank" rel="noopener noreferrer">افتح الإعلان</a><span class="meta"><span>اتحقق: '+bidi(esc(j.verified_at||''))+'</span></span></div>'
    +'</article>';
 }
 function renderFx(){
@@ -497,7 +499,7 @@ function renderFx(){
   else list.sort((a,b)=>(b.salary?.max||0)-(a.salary?.max||0));
   $('#gridFx').innerHTML=list.length?list.map(cardFx).join(''):'<div class="empty">مفيش وظائف بعملة أجنبية مطابقة للفلاتر.</div>';
   const closedFx=fxAll.filter(j=>j.status==='closed').length;
-  $('#countFx').textContent='الظاهر: '+list.length+' من '+fx.length+' وظيفة بعملة أجنبية'+(closedFx?(' · '+arN(closedFx,'وظيفة','وظائف')+' اتقفلت ومخفية (تظهر من «إظهار المؤرشف»)'):'')+(DATA.fx?(' · سعر التحويل '+DATA.fx.usd_egp+' بتاريخ '+DATA.fx.as_of):'');
+  $('#countFx').textContent='الظاهر: '+list.length+' من '+fx.length+' وظيفة بعملة أجنبية'+(closedFx?(' · '+arN(closedFx,'وظيفة','وظائف')+' اتقفلت ومخفية (تظهر من «إظهار المؤرشف»)'):'')+(DATA.fx?(' · سعر التحويل '+bidi(DATA.fx.usd_egp)+' بتاريخ '+bidi(DATA.fx.as_of)):'');
   bindFavs(renderFx);
 }
 function bindFavs(rerender){
