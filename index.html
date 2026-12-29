@@ -88,7 +88,7 @@ footer.foot p{margin:6px 0}
     </div>
     <div class="stats">
       <div class="stat"><b id="statJobs">0</b><span>وظيفة</span></div>
-      <div class="stat"><b id="statPart">0</b><span>دوام جزئي</span></div>
+      <div class="stat" id="statPartBox" role="button" tabindex="0" style="cursor:pointer" title="افتح تبويب دوام جزئى"><b id="statPart">0</b><span id="statPartLbl">دوام جزئي</span></div>
       <div class="stat"><b id="statFree">0</b><span>فريلانس</span></div>
       <div class="stat"><b id="statNew">0</b><span>مضاف اليوم</span></div>
     </div>
@@ -250,6 +250,8 @@ let ARCH=[];let snap=null;
 
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// نطاقات الأرقام بتتقلب بصريًا في نص عربي (RTL). بنعزلها LTR عشان تتعرض من الأقل للأعلى زي ما هي مكتوبة.
+const bidi=s=>String(s??'').replace(/(\d[\d,\.]*\s*[–\-]\s*\d[\d,\.]*)/g,'\u2066$1\u2069');
 const fmt=n=>n==null?'':Number(n).toLocaleString('en-US');
 const FLOOR=15000;
 const isMatch=j=>{const s=j.salary||{};return s.source==='ad'&&typeof s.min==='number'&&s.min>=FLOOR;};
@@ -299,7 +301,7 @@ function cardJob(j){
    +'<div class="badges">'+badges.join('')+'</div>'
    +'<div class="salary">'+esc(st)+(sn?' <small>('+esc(sn)+')</small>':'')+'</div>'
    +'<div class="meta"><span>📍 '+esc(j.city||'—')+'</span><span>🗂 '+esc(j.source||'')+'</span><span>🗓 '+(j.posted?('نُشر '+esc(j.posted)+(d!=null&&d>=0?' ('+(d===0?'اليوم':d+' يوم')+')':'')):esc(j.posted_text||'تاريخ غير مذكور'))+'</span></div>'
-   +'<p class="summary">'+esc(j.summary||'')+'</p>'
+   +'<p class="summary">'+bidi(esc(j.summary||''))+'</p>'
    +((j.also&&j.also.length)?('<div class="meta">'+j.also.map(a=>'<span>مصدر تاني: <a href="'+esc(a.url)+'" target="_blank" rel="noopener noreferrer">'+esc(a.source)+'</a></span>').join('')+'</div>'):'')
    +'<div class="actions"><a class="btn primary" href="'+esc(j.url)+'" target="_blank" rel="noopener noreferrer">افتح الإعلان</a><span class="meta"><span>اتحقق: '+esc(j.verified_at||'')+'</span></span></div>'
    +'</article>';
@@ -404,9 +406,9 @@ function cardPart(j){
    +'<h3>'+esc(j.title)+'</h3>'
    +'<div class="co">'+esc(j.company||'')+'</div>'
    +'<div class="badges">'+badges.join('')+'</div>'
-   +'<div class="salary '+salCls+'">'+esc(sal)+'</div>'
+   +'<div class="salary '+salCls+'">'+bidi(esc(sal))+'</div>'
    +'<div class="meta"><span>📍 '+esc(j.city||'')+'</span><span>🗂 '+esc(j.source||'')+'</span><span>🗓 '+esc(j.posted_text||(j.posted?('نُشر '+j.posted):'تاريخ غير مذكور'))+'</span></div>'
-   +'<p class="summary">'+esc(j.summary||'')+'</p>'
+   +'<p class="summary">'+bidi(esc(j.summary||''))+'</p>'
    +'<div class="actions"><a class="btn primary" href="'+esc(j.url)+'" target="_blank" rel="noopener noreferrer">افتح الإعلان</a><span class="meta"><span>اتحقق: '+esc(j.verified_at||'')+'</span></span></div>'
    +'</article>';
 }
@@ -467,9 +469,9 @@ function cardFx(j){
    +'<h3>'+esc(j.title)+'</h3>'
    +'<div class="co">'+esc(j.company||'')+'</div>'
    +'<div class="badges">'+badges.join('')+'</div>'
-   +'<div class="salary">'+fxText(j)+'</div>'
+   +'<div class="salary">'+bidi(fxText(j))+'</div>'
    +'<div class="meta"><span>📍 '+esc(j.city||'')+'</span><span>🗂 '+esc(j.source||'')+'</span><span>🗓 '+esc(j.posted_text||'غير مذكور')+'</span></div>'
-   +'<p class="summary">'+esc(j.summary||'')+'</p>'
+   +'<p class="summary">'+bidi(esc(j.summary||''))+'</p>'
    +'<div class="actions"><a class="btn primary" href="'+esc(j.url)+'" target="_blank" rel="noopener noreferrer">افتح الإعلان</a><span class="meta"><span>اتحقق: '+esc(j.verified_at||'')+'</span></span></div>'
    +'</article>';
 }
@@ -502,7 +504,10 @@ function setStats(){
   const jobs=snap?snap.jobs:DATA.jobs,free=snap?snap.freelance:DATA.freelance;
   const m=jobs.filter(j=>isMatch(j)&&j.status!=='archived');
   $('#statJobs').textContent=m.length;
-  $('#statPart').textContent=m.filter(j=>j.work_type==='part').length;
+  const partAll=jobs.filter(j=>j.work_type==='part'&&j.status==='open').length;
+  const partMatch=m.filter(j=>j.work_type==='part').length;
+  $('#statPart').textContent=partMatch+' · '+partAll;
+  $('#statPartLbl').textContent='دوام جزئي: مطابق · الكل';
   $('#statFree').textContent=free.length;
   $('#statNew').textContent=m.filter(j=>j.added===(snap?snap.date:DATA.date)).length;
   $('#datePill').textContent=snap?('لقطة '+snap.date):(DATA.date||'—');
@@ -531,11 +536,14 @@ async function loadArchive(){
   });
 }
 
+function openTab(name){const t=[...document.querySelectorAll('.tab')].find(x=>x.dataset.panel===name);if(t)t.onclick();}
 document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{
   document.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-selected',x===t));
   document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('active',p.id==='panel-'+t.dataset.panel));
   if(t.dataset.panel==='archive')loadArchive();
 });
+const pb=document.querySelector('#statPartBox');
+if(pb){pb.onclick=()=>openTab('part');pb.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openTab('part')}}}
 ['#qJobs','#fField','#fCity','#fType','#fSource','#fKeyword','#fSalary','#fDate','#sortJobs','#fBase','#onlyFav','#showNonMatch','#showArch'].forEach(s=>{
   const el=$(s);el.addEventListener(el.tagName==='SELECT'?'change':'input',renderJobs);
 });
