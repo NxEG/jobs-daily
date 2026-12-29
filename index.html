@@ -64,6 +64,7 @@ input[type=search]:focus,select:focus,input[type=date]:focus{outline:2px solid v
 .synbox td{border-top:1px solid var(--line);padding:8px 6px;vertical-align:top}
 .synbox td:first-child{font-weight:700;white-space:nowrap;width:140px}
 .salary{font-weight:700;font-size:.95rem}
+.salary.sal-none{color:var(--muted);font-weight:600}
 .salary small{font-weight:600;color:var(--muted);font-size:.78rem}
 .meta{display:flex;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:.8rem}
 .summary{margin:0;font-size:.9rem;color:#26303f}
@@ -103,6 +104,7 @@ footer.foot p{margin:6px 0}
     <button class="tab" role="tab" aria-selected="true" data-panel="jobs">الوظائف</button>
     <button class="tab" role="tab" aria-selected="false" data-panel="freelance">الفريلانس</button>
     <button class="tab" role="tab" aria-selected="false" data-panel="fx">رواتب بالعملة الأجنبية</button>
+    <button class="tab" role="tab" aria-selected="false" data-panel="part">دوام جزئى</button>
     <button class="tab" role="tab" aria-selected="false" data-panel="archive">الأرشيف</button>
   </nav>
 
@@ -190,6 +192,22 @@ footer.foot p{margin:6px 0}
     </div>
     <div class="count" id="countFx"></div>
     <div class="grid" id="gridFx"></div>
+  </section>
+
+  <section class="panel" id="panel-part">
+    <div class="count">الدوام الجزئى معروض كله هنا — <b>من غير فلتر راتب خالص</b>. أغلبهم راتبهم تحت 15 ألف أو مش معلن، وده حال السوق مش فلتر مننا. الرقم اللي مكتوب هو اللي في الإعلان، و«غير مذكور» معناها إن الإعلان ما ذكرش رقم.</div>
+    <div class="filters">
+      <label class="f full">بحث بالكلمة
+        <input type="search" id="qPart" placeholder="اسم الوظيفة أو الشركة…">
+      </label>
+      <label class="f">المجال<select id="fFieldPart"></select></label>
+      <label class="f">الترتيب<select id="sortPart">
+        <option value="new">الأحدث نشرًا</option>
+        <option value="salary">الأعلى راتبًا (المعلن بس)</option>
+      </select></label>
+    </div>
+    <div class="count" id="countPart"></div>
+    <div class="grid" id="gridPart"></div>
   </section>
 
   <section class="panel" id="panel-archive">
@@ -321,6 +339,7 @@ function initFilters(){
   fillSelect('#fKeyword',[...new Set(jobs.map(j=>j.keyword).filter(Boolean))],true);
   const fxJobs=jobs.filter(j=>j.fx);
   fillSelect('#fFieldFx',[...new Set(fxJobs.map(j=>j.field))],true);
+  fillSelect('#fFieldPart',[...new Set(jobs.filter(j=>j.work_type==='part').map(j=>j.field))],false);
   const tEl=$('#fTypeFx');tEl.innerHTML='<option value="">الكل</option>';
   [...new Set(fxJobs.map(j=>j.work_type).filter(Boolean))].forEach(t=>{const o=document.createElement('option');o.value=t;o.textContent=TYPE_AR[t]||t;tEl.appendChild(o)});
   fillSelect('#fSourceF',[...new Set(free.map(f=>f.source).filter(Boolean))],true);
@@ -367,6 +386,44 @@ function renderJobs(){
   $('#nmNote').style.display=showNM?'block':'none';
   $('#countJobs').textContent=(showNM?('عرض موسّع (يشمل غير المطابق): '+list.length+' من '+jobs.length):('المطابق لشرط الراتب: '+list.length+' وظيفة'))+(snap?(' — لقطة يوم '+snap.date):'')+((showNM&&!snap)?(' · إجمالي المطابق في القاعدة: '+totalM):'');
   bindFavs(renderJobs);
+}
+function partSalaryText(j){
+  const s=j.salary||{};
+  if(s.source!=='ad'||(s.min==null&&s.max==null))return 'غير مذكور';
+  const cur=s.currency||'EGP';
+  const range=(s.min&&s.max&&s.min!==s.max)?(fmt(s.min)+'–'+fmt(s.max)):fmt(s.max||s.min);
+  return range+(cur==='EGP'?' ج.م / شهر':' '+cur+' / شهر');
+}
+function cardPart(j){
+  const badges=['<span class="b">'+esc(FIELD_AR[j.field]||j.field)+'</span>','<span class="b part">دوام جزئي</span>'];
+  if(j.remote)badges.push('<span class="b">عن بُعد</span>');
+  const sal=partSalaryText(j);
+  const salCls=(sal==='غير مذكور')?'sal-none':'';
+  return '<article class="card" data-id="'+esc(j.id)+'">'
+   +'<button class="fav '+(isFav(j.id)?'on':'')+'" data-fav="'+esc(j.id)+'" title="حفظ في المفضلة">'+(isFav(j.id)?'★':'☆')+'</button>'
+   +'<h3>'+esc(j.title)+'</h3>'
+   +'<div class="co">'+esc(j.company||'')+'</div>'
+   +'<div class="badges">'+badges.join('')+'</div>'
+   +'<div class="salary '+salCls+'">'+esc(sal)+'</div>'
+   +'<div class="meta"><span>📍 '+esc(j.city||'')+'</span><span>🗂 '+esc(j.source||'')+'</span><span>🗓 '+esc(j.posted_text||(j.posted?('نُشر '+j.posted):'تاريخ غير مذكور'))+'</span></div>'
+   +'<p class="summary">'+esc(j.summary||'')+'</p>'
+   +'<div class="actions"><a class="btn primary" href="'+esc(j.url)+'" target="_blank" rel="noopener noreferrer">افتح الإعلان</a><span class="meta"><span>اتحقق: '+esc(j.verified_at||'')+'</span></span></div>'
+   +'</article>';
+}
+function renderPart(){
+  const jobs=(snap?snap.jobs:DATA.jobs).filter(j=>j.work_type==='part'&&j.status==='open');
+  const q=$('#qPart').value.trim().toLowerCase(),fF=$('#fFieldPart').value;
+  let list=jobs.filter(j=>{
+    if(q){const hay=[j.title,j.company,j.city,j.summary,j.source].join(' ').toLowerCase();if(!hay.includes(q))return false}
+    if(fF&&j.field!==fF)return false;
+    return true;
+  });
+  if($('#sortPart').value==='salary')list.sort((a,b)=>(salaryValue(b)||0)-(salaryValue(a)||0));
+  else list.sort((a,b)=>String(b.posted||b.added||'').localeCompare(String(a.posted||a.added||'')));
+  $('#gridPart').innerHTML=list.length?list.map(cardPart).join(''):'<div class="empty">مفيش وظايف دوام جزئي مسجّلة لحد الآن.</div>';
+  const withNum=jobs.filter(j=>(j.salary||{}).source==='ad').length;
+  $('#countPart').textContent='كل الوظايف الجزئي: '+arN(jobs.length,'وظيفة','وظائف')+' · منها '+arN(withNum,'وظيفة','وظائف')+' براتب معلن في الإعلان، والباقي «غير مذكور» · الترتيب بالأحدث مش بالأولوية';
+  bindFavs(renderPart);
 }
 function renderFree(){
   const free=snap?snap.freelance:DATA.freelance;
@@ -483,6 +540,7 @@ document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{
   const el=$(s);el.addEventListener(el.tagName==='SELECT'?'change':'input',renderJobs);
 });
 ['#qFx','#fFieldFx','#fTypeFx','#sortFx'].forEach(s=>{const el=$(s);el.addEventListener(el.tagName==='SELECT'?'change':'input',renderFx)});
+['#qPart','#fFieldPart','#sortPart'].forEach(s=>{const el=$(s);el.addEventListener(el.tagName==='SELECT'?'change':'input',renderPart)});
 ['#qFree','#fFieldF','#fLangF','#fSourceF','#sortF','#onlyFavF'].forEach(s=>{
   const el=$(s);el.addEventListener(el.tagName==='SELECT'?'change':'input',renderFree);
 });
@@ -495,7 +553,7 @@ $('#resetF').onclick=()=>{['#qFree','#fFieldF','#fLangF','#fSourceF','#onlyFavF'
   }catch(e){document.querySelector('.wrap').insertAdjacentHTML('afterbegin','<div class="empty">تعذّر تحميل بيانات التقرير.</div>')}
   document.getElementById('synTable').innerHTML=SYN_TABLE.map(r=>'<tr><td>'+esc(r[0])+'</td><td>'+esc(r[1])+'</td></tr>').join('');
   setStats();
-  try{initFilters();renderJobs();renderFx();renderFree()}catch(e){console.error('init failed',e);renderJobs();renderFree()}
+  try{initFilters();renderJobs();renderFx();renderFree();renderPart()}catch(e){console.error('init failed',e);renderJobs();renderFree()}
 })();
 </script>
 </body>
