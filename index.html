@@ -578,7 +578,7 @@ $('#resetF').onclick=()=>{['#qFree','#fFieldF','#fLangF','#fSourceF','#onlyFavF'
 // node the template renders, including the ones added on filter and paging.
 const __ISO_RE = /(\d{4}-\d{2}-\d{2})|([\d\u0660-\u0669][\d,\.\u0660-\u0669]*\s*[–\-:\|]\s*[\d\u0660-\u0669][\d,\.\u0660-\u0669]*)/;
 function __isolate(root){
-  const SKIP = {SCRIPT:1, STYLE:1, NOSCRIPT:1, TEXTAREA:1, SPAN:1};
+  const SKIP = {SCRIPT:1, STYLE:1, NOSCRIPT:1, TEXTAREA:1};
   const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null);
   const jobs = []; let n;
   while ((n = w.nextNode())) {
