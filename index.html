@@ -257,7 +257,7 @@ let ARCH=[];let snap=null;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // نطاقات الأرقام بتتقلب بصريًا في نص عربي (RTL). بنعزلها LTR عشان تتعرض من الأقل للأعلى زي ما هي مكتوبة.
-const bidi=s=>String(s??'').replace(/(\d[\d,\.]*\s*[–\-]\s*\d[\d,\.]*)/g,'\u2066$1\u2069');
+const bidi=s=>String(s??'').replace(/(\d{4}-\d{2}-\d{2})|([\d\u0660-\u0669][\d,\.\u0660-\u0669]*\s*[–\-:\|]\s*[\d\u0660-\u0669][\d,\.\u0660-\u0669]*)/g,m=>'\u2066'+m+'\u2069');
 const fmt=n=>n==null?'':Number(n).toLocaleString('en-US');
 const FLOOR=15000;
 const isMatch=j=>{const s=j.salary||{};return s.source==='ad'&&typeof s.min==='number'&&s.min>=FLOOR;};
