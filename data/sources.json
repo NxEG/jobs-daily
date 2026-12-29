@@ -1,0 +1,132 @@
+{
+ "updated": "2026-12-29",
+ "note": "حالة كل مصدر بعد الفحص اليومي — عشان الجولة الجاية ما تعيدش فحص مصدر مش بييدي رقم من صاحب العمل.",
+ "sources": [
+  {
+   "name": "Wuzzuf",
+   "url": "https://wuzzuf.net",
+   "status": "salary_field",
+   "note": "خانة الراتب موجودة بس أغلبها فاضية."
+  },
+  {
+   "name": "NeoJeen",
+   "url": "https://neojeen.com",
+   "status": "salary_field",
+   "note": "بيعرض نطاق راتب للوظايف اللي صاحبها كتب رقم؛ التقديم بزرار Apply Now وبيحتاج حساب."
+  },
+  {
+   "name": "Forasna",
+   "url": "https://forasna.com",
+   "status": "salary_field",
+   "note": "بيعرض الراتب لو مكتوب؛ أغلب إعلانات السواقة من غير رقم."
+  },
+  {
+   "name": "Naqrajobs",
+   "url": "https://naqrajobs.com",
+   "status": "salary_field",
+   "note": "خانة «الراتب المتوقع» تقدير موقع — بنستخدم الأساسي المعلن بس."
+  },
+  {
+   "name": "wzzff",
+   "url": "https://www.wzzff.com",
+   "status": "salary_field",
+   "note": "بيعرض الراتب في قايمة الوظايف."
+  },
+  {
+   "name": "Wathaif",
+   "url": "https://wathaif.com",
+   "status": "salary_field",
+   "note": "بيعرض الراتب لو مذكور، وكثير منه «اتصل للسعر»."
+  },
+  {
+   "name": "Egyjob",
+   "url": "https://egyjob.net",
+   "status": "salary_field",
+   "note": "كثير من إعلاناته «حتى X ألف» — بنستبعد اللي من غير حد أدنى."
+  },
+  {
+   "name": "Jobstore",
+   "url": "https://www.jobstore.com/eg",
+   "status": "estimate_only",
+   "note": "أرقامه «تقدير الموقع» مش راتب صاحب العمل — ما بيدخلش المطابق."
+  },
+  {
+   "name": "shoghlmasr",
+   "url": "https://shoghlmasr.com",
+   "status": "titles_only",
+   "note": "القايمة بتعرض «الراتب المتوقع» والإعلان نفسه بيقول «الراتب يحدد بالمقابلة» — عناوين بس."
+  },
+  {
+   "name": "LinkedIn posts",
+   "url": "https://www.linkedin.com",
+   "status": "salary_in_post",
+   "note": "الرقم من نص البوست؛ «يصل إلى» أو «competitive» ما بتدخلش."
+  },
+  {
+   "name": "Ashby / Scale Army",
+   "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers",
+   "status": "direct_board",
+   "note": "API بيرجع الراتب لكل وظيفة، بالدولار ⇒ تبويب العملة الأجنبية. آخر عائد في مجالاتنا: 6 وظايف 27 ديسمبر + 1 في 29 ديسمبر."
+  },
+  {
+   "name": "Weekday",
+   "url": "https://jobs.weekday.works",
+   "status": "direct_board",
+   "note": "بيعرض نطاق الراتب مباشرة."
+  },
+  {
+   "name": "job.bo",
+   "url": "https://www.job.bo",
+   "status": "titles_only",
+   "note": "بيعرض نص الإعلان من غير الراتب — بنروح للمصدر الأصلي."
+  },
+  {
+   "name": "Qarera",
+   "url": "https://www.qarera.com",
+   "status": "salary_field",
+   "note": "بيعرض الراتب لو مكتوب في الإعلان."
+  },
+  {
+   "name": "Breezy (Mediboost)",
+   "url": "https://mediboost.breezy.hr",
+   "status": "direct_board",
+   "note": "الراتب في الصفحة + نموذج تقديم مباشر."
+  },
+  {
+   "name": "Workable",
+   "url": "https://apply.workable.com",
+   "status": "direct_board",
+   "note": "API بيرجع الوصف؛ الراتب لو مكتوب في الوصف بس."
+  },
+  {
+   "name": "mediabuyer.jobs",
+   "url": "https://mediabuyer.jobs",
+   "status": "salary_field",
+   "note": "بيعرض الراتب؛ إعلاناته بتتقفل بسرعة."
+  },
+  {
+   "name": "Alion",
+   "url": "https://alion.io",
+   "status": "titles_only",
+   "note": "نطاقات كثير منها تحت الحد — عناوين."
+  },
+  {
+   "name": "Built In",
+   "url": "https://builtin.com",
+   "status": "titles_only",
+   "note": "نادرًا ما بيذكر رقم."
+  },
+  {
+   "name": "Mostaql",
+   "url": "https://mostaql.com",
+   "status": "freelance",
+   "note": "ميزانية المشروع معلنة في صفحته."
+  },
+  {
+   "name": "Freelancer.com",
+   "url": "https://www.freelancer.com",
+   "status": "freelance",
+   "note": "ميزانية المشروع معلنة + متوسط العروض."
+  }
+ ]
+}
