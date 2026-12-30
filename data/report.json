@@ -1398,7 +1398,9 @@
    "status": "open",
    "below_filter": true,
    "keyword": "Driver",
-   "level": null
+   "level": null,
+   "apply_ok": false,
+   "apply_note": "الموقع نفسه مش راد النهاردة (connection timed out) — مش متأكد إن الإعلان اتشال ولا الموقع واقع، فمعلّم كده بدل ما أعلنه مقفول."
   },
   {
    "id": "egyjob-driver-tanour",
