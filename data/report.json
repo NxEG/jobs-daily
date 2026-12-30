@@ -1,6 +1,6 @@
 {
- "date": "2026-12-29",
- "generated_at": "2026-12-29T08:35:00+02:00",
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T08:55:00+02:00",
  "jobs": [
   {
    "id": "mediboost-senior-seo",
@@ -986,7 +986,7 @@
     "سيارة للإيجار"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "keyword": "سائق ليموزين / سيارة للإيجار",
@@ -1017,7 +1017,7 @@
     "سيدان"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "keyword": "Driver",
@@ -1143,7 +1143,7 @@
     "تكنولوجيا"
    ],
    "added": "2026-12-13",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "keyword": "Graphic Designer",
@@ -1174,7 +1174,7 @@
     "تسويق أداء"
    ],
    "added": "2026-12-13",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "keyword": "Media Buyer",
@@ -1205,7 +1205,7 @@
     "وكالة"
    ],
    "added": "2026-12-13",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "keyword": "Media Buyer",
@@ -1237,7 +1237,7 @@
     "remote"
    ],
    "added": "2026-12-13",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "keyword": "SEO Specialist",
@@ -1332,7 +1332,7 @@
     "UI/UX"
    ],
    "added": "2026-12-13",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "keyword": "UI/UX Designer",
@@ -1363,7 +1363,7 @@
     "نقل موظفين"
    ],
    "added": "2026-12-13",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "keyword": "سائق خاص",
@@ -1425,7 +1425,7 @@
     "توزيع"
    ],
    "added": "2026-12-13",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": true,
    "keyword": "سائق توصيل",
@@ -1438,7 +1438,7 @@
     "remote"
    ],
    "added": "2026-12-13",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "level": "senior",
@@ -1504,7 +1504,7 @@
     "remote"
    ],
    "added": "2026-12-13",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "level": null,
@@ -1537,7 +1537,7 @@
     "AI"
    ],
    "added": "2026-12-14",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "level": "senior",
@@ -1570,7 +1570,7 @@
     "العبور"
    ],
    "added": "2026-12-14",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "level": null,
@@ -1604,7 +1604,7 @@
     "remote"
    ],
    "added": "2026-12-14",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "level": "senior",
@@ -1781,7 +1781,7 @@
     "remote"
    ],
    "added": "2026-12-16",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "level": "senior",
@@ -1867,7 +1867,7 @@
     "remote"
    ],
    "added": "2026-12-18",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "keyword": "SEO Specialist",
@@ -1936,7 +1936,7 @@
     "نمو"
    ],
    "added": "2026-12-18",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
@@ -2005,7 +2005,7 @@
     "إدارة"
    ],
    "added": "2026-12-18",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
@@ -2016,7 +2016,7 @@
   },
   {
    "id": "ashby-marketing-generalist-luxury",
-   "title": "Marketing Generalist (Luxury Brands/Goods)",
+   "title": "Marketing Manager (Luxury Brands/Goods)",
    "company": "Scale Army (عن بُعد لمصر)",
    "field": "marketing",
    "city": "عن بُعد (مصر)",
@@ -2033,13 +2033,13 @@
    "posted_text": "من لوحة وظائف الشركة (Ashby) — النهاردة",
    "source": "Ashby / Scale Army",
    "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/b6674144-583e-4d2c-ab06-751053585933",
-   "summary": "تسويق عام للعلامات الفاخرة، عن بُعد لمصر، 2,500–3,300 دولار شهريًا معلن.",
+   "summary": "مدير تسويق لعلامات فاخرة عن بُعد من مصر، والراتب معلن بالدولار في لوحة الشركة: 2,500–3,300 دولار شهريًا. اللوحة غيّرت اسم الوظيفة من «Marketing Generalist» لـ«Marketing Manager» — نفس الوظيفة، الإعلان محدّث.",
    "tags": [
     "تسويق",
     "فاخر"
    ],
    "added": "2026-12-18",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
@@ -2143,7 +2143,7 @@
     "أتمتة"
    ],
    "added": "2026-12-18",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
@@ -2177,7 +2177,7 @@
     "نمو"
    ],
    "added": "2026-12-18",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
@@ -2210,7 +2210,7 @@
     "تسويق"
    ],
    "added": "2026-12-18",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
@@ -2244,7 +2244,7 @@
     "B2B"
    ],
    "added": "2026-12-18",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
@@ -2343,13 +2343,13 @@
    "posted_text": "من لوحة وظائف الشركة (Ashby) — النهاردة",
    "source": "Ashby / Scale Army",
    "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/04b2eda3-2e8a-4652-ac88-480c47717122",
-   "summary": "تسويق نمو لمتاجر مباشرة للمستهلك **بدوام جزئي**، عن بُعد لمصر، 1,000–1,500 دولار شهريًا معلن.",
+   "summary": "تسويق نمو لمتاجر DTC بدوام جزئي وعن بُعد من مصر، والراتب معلن بالدولار: 1,000–1,500 دولار شهريًا. الوظيفة محدّثة على اللوحة بشرط إنجليزي/إسباني.",
    "tags": [
     "تسويق",
     "جزئي"
    ],
    "added": "2026-12-18",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
@@ -2383,7 +2383,7 @@
     "تجارة إلكترونية"
    ],
    "added": "2026-12-18",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "keyword": "Graphic Designer",
@@ -2416,7 +2416,7 @@
     "UI/UX"
    ],
    "added": "2026-12-18",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "keyword": "Graphic Designer",
@@ -2449,7 +2449,7 @@
     "جرافيك"
    ],
    "added": "2026-12-18",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "keyword": "Graphic Designer",
@@ -2483,7 +2483,7 @@
     "عافية"
    ],
    "added": "2026-12-18",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "keyword": "Graphic Designer",
@@ -2517,7 +2517,7 @@
     "فيديو"
    ],
    "added": "2026-12-18",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
@@ -2532,7 +2532,7 @@
     "إدارة"
    ],
    "added": "2026-12-19",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "level": "senior",
@@ -2565,7 +2565,7 @@
     "سوشيال"
    ],
    "added": "2026-12-19",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "level": null,
@@ -2828,7 +2828,7 @@
     "ووردبريس"
    ],
    "added": "2026-12-22",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "level": null,
@@ -2881,7 +2881,7 @@
     "عبوات"
    ],
    "added": "2026-12-23",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "level": null,
@@ -2914,7 +2914,7 @@
     "إدارة حسابات"
    ],
    "added": "2026-12-24",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "level": "senior",
@@ -2979,7 +2979,7 @@
     "دولار"
    ],
    "added": "2026-12-27",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
@@ -3013,7 +3013,7 @@
     "دولار"
    ],
    "added": "2026-12-27",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
@@ -3047,7 +3047,7 @@
     "دولار"
    ],
    "added": "2026-12-27",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
@@ -3081,7 +3081,7 @@
     "دولار"
    ],
    "added": "2026-12-27",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
@@ -3115,7 +3115,7 @@
     "دولار"
    ],
    "added": "2026-12-27",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
@@ -3149,7 +3149,7 @@
     "دولار"
    ],
    "added": "2026-12-27",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
@@ -3185,7 +3185,7 @@
     "remote"
    ],
    "added": "2026-12-27",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "level": null,
@@ -3218,7 +3218,7 @@
     "جرافيك"
    ],
    "added": "2026-12-28",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "level": null,
@@ -3251,7 +3251,7 @@
     "سوشيال"
    ],
    "added": "2026-12-29",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
@@ -3354,7 +3354,7 @@
    ],
    "keyword": "Graphic Designer",
    "added": "2026-12-29",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "level": null,
@@ -3421,7 +3421,7 @@
    ],
    "keyword": "Graphic Designer",
    "added": "2026-12-29",
-   "verified_at": "2026-12-29",
+   "verified_at": "2026-12-30",
    "status": "open",
    "below_filter": false,
    "level": null,
@@ -3463,6 +3463,423 @@
    "apply_ok": true,
    "apply_note": "",
    "part_tab": true
+  },
+  {
+   "id": "ashby-seo-aeo-manager",
+   "title": "SEO & AEO Manager",
+   "company": "Scale Army (عن بُعد لمصر)",
+   "field": "seo",
+   "city": "عن بُعد (مصر)",
+   "work_type": "full",
+   "remote": true,
+   "salary": {
+    "min": 1600,
+    "max": 2200,
+    "currency": "USD",
+    "source": "ad",
+    "note": ""
+   },
+   "posted": null,
+   "posted_text": "من لوحة وظائف الشركة (Ashby) — النهاردة",
+   "source": "Ashby / Scale Army",
+   "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/a6bd34b0-a73c-45bf-a712-c2e4f2bdb67c",
+   "summary": "مدير سيو وAEO عن بُعد لمصر، والراتب معلن في لوحة الشركة: 1,600–2,200 دولار شهريًا. الوظيفة اتنشرت أمس على اللوحة — غير وظيفة «SEO / AEO Specialist» اللي عندنا، دي مستوى إدارة.",
+   "tags": [
+    "سيو",
+    "AEO",
+    "remote",
+    "manager"
+   ],
+   "added": "2026-12-30",
+   "verified_at": "2026-12-30",
+   "status": "open",
+   "below_filter": false,
+   "keyword": "SEO & AEO Manager",
+   "level": null,
+   "apply_ok": true,
+   "apply_note": "صفحة الوظيفة على Ashby فيها نموذج تقديم مباشر.",
+   "fx": true
+  },
+  {
+   "id": "ashby-email-sms",
+   "title": "Email & SMS Marketing Specialist",
+   "company": "Scale Army (عن بُعد لمصر)",
+   "field": "marketing",
+   "city": "عن بُعد (مصر)",
+   "work_type": "full",
+   "remote": true,
+   "salary": {
+    "min": 1600,
+    "max": 2200,
+    "currency": "USD",
+    "source": "ad",
+    "note": ""
+   },
+   "posted": null,
+   "posted_text": "من لوحة وظائف الشركة (Ashby) — النهاردة",
+   "source": "Ashby / Scale Army",
+   "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/c76fa1fd-51c4-44c7-8727-e941881fdf9a",
+   "summary": "تسويق بالإيميل والرسائل عن بُعد لمصر، والراتب معلن بالدولار: 1,600–2,200 دولار شهريًا. اتنشرت أمس على اللوحة.",
+   "tags": [
+    "email",
+    "SMS",
+    "marketing",
+    "remote"
+   ],
+   "added": "2026-12-30",
+   "verified_at": "2026-12-30",
+   "status": "open",
+   "below_filter": false,
+   "keyword": "Email & SMS Marketing Specialist",
+   "level": null,
+   "apply_ok": true,
+   "apply_note": "صفحة الوظيفة على Ashby فيها نموذج تقديم مباشر.",
+   "fx": true
+  },
+  {
+   "id": "ashby-affiliate-manager",
+   "title": "Affiliate Marketing Manager",
+   "company": "Scale Army (عن بُعد لمصر)",
+   "field": "marketing",
+   "city": "عن بُعد (مصر)",
+   "work_type": "full",
+   "remote": true,
+   "salary": {
+    "min": 1400,
+    "max": 1800,
+    "currency": "USD",
+    "source": "ad",
+    "note": ""
+   },
+   "posted": null,
+   "posted_text": "من لوحة وظائف الشركة (Ashby) — النهاردة",
+   "source": "Ashby / Scale Army",
+   "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/4426e96e-201c-421b-9a42-d8f28027e01e",
+   "summary": "إدارة تسويق بالعمولة (Affiliate) عن بُعد لمصر، والراتب معلن بالدولار: 1,400–1,800 دولار شهريًا. اتنشرت أمس على اللوحة.",
+   "tags": [
+    "affiliate",
+    "marketing",
+    "remote"
+   ],
+   "added": "2026-12-30",
+   "verified_at": "2026-12-30",
+   "status": "open",
+   "below_filter": false,
+   "keyword": "Affiliate Marketing Manager",
+   "level": null,
+   "apply_ok": true,
+   "apply_note": "صفحة الوظيفة على Ashby فيها نموذج تقديم مباشر.",
+   "fx": true
+  },
+  {
+   "id": "ashby-senior-web-dev",
+   "title": "Senior Web Developer",
+   "company": "Scale Army (عن بُعد لمصر)",
+   "field": "web",
+   "city": "عن بُعد (مصر)",
+   "work_type": "full",
+   "remote": true,
+   "salary": {
+    "min": 2900,
+    "max": 3500,
+    "currency": "USD",
+    "source": "ad",
+    "note": ""
+   },
+   "posted": null,
+   "posted_text": "من لوحة وظائف الشركة (Ashby) — النهاردة",
+   "source": "Ashby / Scale Army",
+   "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/fd35fcf9-8658-4394-94b0-beac551ec9ec",
+   "summary": "مطوّر ويب سينيور عن بُعد لمصر، والراتب معلن بالدولار: 2,900–3,500 دولار شهريًا. دي وظيفة تطوير مش تصميم — حطّيتها في تبويب العملة الأجنبية لأنها من عائلة الويب، ومعلّم عليها إنها تطوير.",
+   "tags": [
+    "web",
+    "developer",
+    "remote"
+   ],
+   "added": "2026-12-30",
+   "verified_at": "2026-12-30",
+   "status": "open",
+   "below_filter": false,
+   "keyword": "Senior Web Developer",
+   "level": null,
+   "apply_ok": true,
+   "apply_note": "صفحة الوظيفة على Ashby فيها نموذج تقديم مباشر.",
+   "fx": true
+  },
+  {
+   "id": "wuzzuf-zinoxmaster-graphic",
+   "title": "Graphic Designer",
+   "company": "Zinox&Master",
+   "field": "graphic",
+   "city": "العبور، القاهرة",
+   "work_type": "full",
+   "remote": false,
+   "salary": {
+    "min": 22000,
+    "max": 25000,
+    "currency": "EGP",
+    "source": "ad",
+    "note": ""
+   },
+   "posted": "2026-12-22",
+   "posted_text": "نُشر قبل 8 أيام على Wuzzuf",
+   "source": "Wuzzuf",
+   "url": "https://wuzzuf.net/jobs/p/mjbqscxmabrh-graphic-designer-zinoxmaster-cairo-egypt",
+   "summary": "مصمم جرافيك بدوام كامل في مدينة العبور، والراتب معلن في الإعلان نفسه: 22,000–25,000 جنيه شهريًا. الرقم ده فوق حد الـ15 ألف ومش تقدير موقع — قرأته من خانة «Salary» في الإعلان.",
+   "tags": [
+    "جرافيك",
+    "Illustrator",
+    "Photoshop",
+    "full-time"
+   ],
+   "added": "2026-12-30",
+   "verified_at": "2026-12-30",
+   "status": "open",
+   "below_filter": false,
+   "keyword": "Graphic Designer",
+   "level": null,
+   "apply_ok": true,
+   "apply_note": "زرار «Apply For Job» على Wuzzuf بيفتح التقديم."
+  },
+  {
+   "id": "wuzzuf-graphic-pt-dokki",
+   "title": "Graphic Designer - Part Time",
+   "company": "شركة معلنة بدون اسم (Confidential)",
+   "field": "graphic",
+   "city": "الدقي، الجيزة",
+   "work_type": "part",
+   "remote": true,
+   "salary": {
+    "min": 10000,
+    "max": 12000,
+    "currency": "EGP",
+    "source": "ad",
+    "note": ""
+   },
+   "posted": "2026-12-25",
+   "posted_text": "نُشر قبل 5 أيام على Wuzzuf",
+   "source": "Wuzzuf",
+   "url": "https://wuzzuf.net/jobs/p/qolf449n8bjl-graphic-designer-part-time-giza-egypt",
+   "summary": "دوام جزئي وعن بُعد بالكامل، والراتب معلن: 10,000–12,000 جنيه شهريًا — أقل من حد الـ15 ألف، فمسجّل هنا في تبويب الدوام الجزئي مش في المطابق.",
+   "tags": [
+    "جرافيك",
+    "part-time",
+    "remote",
+    "below-floor"
+   ],
+   "added": "2026-12-30",
+   "verified_at": "2026-12-30",
+   "status": "open",
+   "below_filter": true,
+   "keyword": "Graphic Designer - Part Time",
+   "level": null,
+   "apply_ok": true,
+   "apply_note": "التقديم من نفس صفحة الإعلان على Wuzzuf.",
+   "part_time": true
+  },
+  {
+   "id": "wuzzuf-orouba-graphic-pt",
+   "title": "Graphic Designer",
+   "company": "Orouba coffee",
+   "field": "graphic",
+   "city": "الدقي، الجيزة",
+   "work_type": "part",
+   "remote": false,
+   "salary": {
+    "min": null,
+    "max": null,
+    "currency": "EGP",
+    "source": "none",
+    "note": ""
+   },
+   "posted": "2026-12-16",
+   "posted_text": "نُشر قبل 14 يوم على Wuzzuf",
+   "source": "Wuzzuf",
+   "url": "https://wuzzuf.net/jobs/p/1sczvihv2yvt-graphic-designer-orouba-coffee-giza-egypt",
+   "summary": "مصمم جرافيك دوام جزئي في شركة قهوة بالدقي. الإعلان مكتوب فيه «Confidential» بدل الراتب — يعني مفيش رقم معلن، فمش مطابق.",
+   "tags": [
+    "جرافيك",
+    "part-time"
+   ],
+   "added": "2026-12-30",
+   "verified_at": "2026-12-30",
+   "status": "open",
+   "below_filter": true,
+   "keyword": "Graphic Designer",
+   "level": null,
+   "apply_ok": true,
+   "apply_note": "التقديم من صفحة الإعلان على Wuzzuf.",
+   "part_time": true
+  },
+  {
+   "id": "wuzzuf-presentation-designer-pt",
+   "title": "مصمم جرافيك: عروض تقديمية وسوشال ميديا",
+   "company": "شركة معلنة بدون اسم (Confidential)",
+   "field": "graphic",
+   "city": "القاهرة",
+   "work_type": "part",
+   "remote": false,
+   "salary": {
+    "min": null,
+    "max": null,
+    "currency": "EGP",
+    "source": "none",
+    "note": ""
+   },
+   "posted": "2026-12-28",
+   "posted_text": "نُشر قبل يومين على Wuzzuf",
+   "source": "Wuzzuf",
+   "url": "https://wuzzuf.net/jobs/p/8hwa8bx8ncwp-msmm-grafyk-aarod-tkdymy-ososhal-mydya-cairo-egypt",
+   "summary": "مصمم عروض تقديمية وسوشال ميديا، دوام جزئي. الراتب «Confidential» — مفيش رقم، فمسجّل في تبويب الدوام الجزئي.",
+   "tags": [
+    "جرافيك",
+    "presentations",
+    "part-time"
+   ],
+   "added": "2026-12-30",
+   "verified_at": "2026-12-30",
+   "status": "open",
+   "below_filter": true,
+   "keyword": "مصمم جرافيك: عروض تقديمية وسوشال ميديا",
+   "level": null,
+   "apply_ok": true,
+   "apply_note": "التقديم من صفحة الإعلان على Wuzzuf.",
+   "part_time": true
+  },
+  {
+   "id": "wuzzuf-nanoshield-graphic-pt",
+   "title": "Graphic Designer",
+   "company": "Nano Shield",
+   "field": "graphic",
+   "city": "المعادي، القاهرة",
+   "work_type": "part",
+   "remote": false,
+   "salary": {
+    "min": null,
+    "max": null,
+    "currency": "EGP",
+    "source": "none",
+    "note": ""
+   },
+   "posted": "2026-12-14",
+   "posted_text": "نُشر قبل 16 يوم على Wuzzuf",
+   "source": "Wuzzuf",
+   "url": "https://wuzzuf.net/jobs/p/rxdg74z2ypac-graphic-designer-nano-shield-cairo-egypt",
+   "summary": "مصمم جرافيك دوام جزئي في المعادي. الراتب غير معلن (Confidential).",
+   "tags": [
+    "جرافيك",
+    "part-time"
+   ],
+   "added": "2026-12-30",
+   "verified_at": "2026-12-30",
+   "status": "open",
+   "below_filter": true,
+   "keyword": "Graphic Designer",
+   "level": null,
+   "apply_ok": true,
+   "apply_note": "التقديم من صفحة الإعلان على Wuzzuf.",
+   "part_time": true
+  },
+  {
+   "id": "wuzzuf-injaz-graphic",
+   "title": "Graphic Designer",
+   "company": "Injaz Digital",
+   "field": "graphic",
+   "city": "القاهرة الجديدة",
+   "work_type": "part",
+   "remote": false,
+   "salary": {
+    "min": null,
+    "max": null,
+    "currency": "EGP",
+    "source": "none",
+    "note": ""
+   },
+   "posted": "2026-12-13",
+   "posted_text": "نُشر قبل 17 يوم على Wuzzuf",
+   "source": "Wuzzuf",
+   "url": "https://wuzzuf.net/jobs/p/ipyzvh2y6ut9-graphic-designer-injaz-digital-cairo-egypt",
+   "summary": "مصمم جرافيك في وكالة ديجيتال، والإعلان بيقبل دوام كامل أو جزئي. الراتب غير معلن (Confidential).",
+   "tags": [
+    "جرافيك",
+    "part-time",
+    "agency"
+   ],
+   "added": "2026-12-30",
+   "verified_at": "2026-12-30",
+   "status": "open",
+   "below_filter": true,
+   "keyword": "Graphic Designer",
+   "level": null,
+   "apply_ok": true,
+   "apply_note": "التقديم من صفحة الإعلان على Wuzzuf.",
+   "part_time": true
+  },
+  {
+   "id": "wuzzuf-fotoglobal-seo-geo",
+   "title": "SEO/GEO Specialist",
+   "company": "Foto Global",
+   "field": "seo",
+   "city": "المعادي، القاهرة",
+   "work_type": "full",
+   "remote": false,
+   "salary": {
+    "min": null,
+    "max": null,
+    "currency": "EGP",
+    "source": "none",
+    "note": ""
+   },
+   "posted": "2026-12-10",
+   "posted_text": "نُشر قبل 20 يوم على Wuzzuf",
+   "source": "Wuzzuf",
+   "url": "https://wuzzuf.net/jobs/p/lsyqruppbghr-seogeo-specialist-foto-tech-cairo-egypt",
+   "summary": "سيو + GEO لشركة تصوير في المعادي. الراتب «Confidential» — مفيش رقم معلن، فمش داخل المطابق.",
+   "tags": [
+    "سيو",
+    "GEO"
+   ],
+   "added": "2026-12-30",
+   "verified_at": "2026-12-30",
+   "status": "open",
+   "below_filter": true,
+   "keyword": "SEO/GEO Specialist",
+   "level": null,
+   "apply_ok": true,
+   "apply_note": "التقديم من صفحة الإعلان على Wuzzuf."
+  },
+  {
+   "id": "wuzzuf-realpromotion-seo",
+   "title": "Search Engine Optimization Specialist",
+   "company": "Real promotion digital marketing agency",
+   "field": "seo",
+   "city": "السادس من أكتوبر، الجيزة",
+   "work_type": "full",
+   "remote": false,
+   "salary": {
+    "min": null,
+    "max": null,
+    "currency": "EGP",
+    "source": "none",
+    "note": ""
+   },
+   "posted": "2026-12-16",
+   "posted_text": "نُشر قبل 14 يوم على Wuzzuf",
+   "source": "Wuzzuf",
+   "url": "https://wuzzuf.net/jobs/p/t6xb081f1wzc-search-engine-optimization-specialist-real-promotion-digital-marketing-agency-giza-egypt",
+   "summary": "سيو في وكالة تسويق في 6 أكتوبر. الراتب غير معلن — الإعلان بيركّز على الخبرة 1–3 سنين.",
+   "tags": [
+    "سيو",
+    "agency"
+   ],
+   "added": "2026-12-30",
+   "verified_at": "2026-12-30",
+   "status": "open",
+   "below_filter": true,
+   "keyword": "Search Engine Optimization Specialist",
+   "level": null,
+   "apply_ok": true,
+   "apply_note": "التقديم من صفحة الإعلان على Wuzzuf."
   }
  ],
  "freelance": [
@@ -4788,16 +5205,170 @@
    "level": null,
    "posted": null,
    "keyword": "خبير سيو"
+  },
+  {
+   "id": "mostaql-1301166",
+   "title": "تحسين ترتيب الموقع في نتائج محرك البحث السعودي غوغل من جهاز الموبايل",
+   "field": "seo",
+   "lang": "ar",
+   "budget_text": "1,000 دولار (مدة 120 يوم)",
+   "budget_value": 1000,
+   "posted": "2026-12-28",
+   "posted_text": "نُشر قبل يومين",
+   "source": "مستقل",
+   "url": "https://mostaql.com/project/1301166",
+   "summary": "أعلى ميزانية سيو النهاردة: 1,000 دولار لمشروع سيو موقع سعودي على الموبايل، مدة 120 يوم. 21 عرض مشروع مماثل — يعني منافسة عالية.",
+   "tags": [
+    "سيو",
+    "السعودية",
+    "mobile SEO"
+   ],
+   "added": "2026-12-30",
+   "verified_at": "2026-12-30",
+   "status": "open",
+   "keyword": "تحسين ترتيب الموقع في نتائج محرك البحث السعودي غوغل من جهاز الموبايل",
+   "level": null
+  },
+  {
+   "id": "mostaql-1301534",
+   "title": "Seo وقوقل ماب",
+   "field": "seo",
+   "lang": "ar",
+   "budget_text": "500 دولار (مدة 120 يوم)",
+   "budget_value": 500,
+   "posted": "2026-12-29",
+   "posted_text": "نُشر قبل 19 ساعة",
+   "source": "مستقل",
+   "url": "https://mostaql.com/project/1301534",
+   "summary": "تحسين وصف 400 منتج + 100 باك لينك + 24 مقال + قوقل ماب، بـ500 دولار على 120 يوم. 21 عرض.",
+   "tags": [
+    "سيو",
+    "backlinks",
+    "قوقل ماب"
+   ],
+   "added": "2026-12-30",
+   "verified_at": "2026-12-30",
+   "status": "open",
+   "keyword": "Seo وقوقل ماب",
+   "level": null
+  },
+  {
+   "id": "mostaql-1301457",
+   "title": "خبير SEO متخصص في بناء الروابط الخلفية (Backlinks) والنشر في المواقع الإخبارية الألمانية",
+   "field": "seo",
+   "lang": "ar",
+   "budget_text": "250 دولار (مدة 7 أيام)",
+   "budget_value": 250,
+   "posted": "2026-12-29",
+   "posted_text": "نُشر قبل يوم",
+   "source": "مستقل",
+   "url": "https://mostaql.com/project/1301457",
+   "summary": "باك لينك من مواقع إخبارية ألمانية، 250 دولار على 7 أيام. 4 عروض بس — منافسة أقل من باقي مشاريع النهاردة.",
+   "tags": [
+    "سيو",
+    "backlinks",
+    "ألمانيا"
+   ],
+   "added": "2026-12-30",
+   "verified_at": "2026-12-30",
+   "status": "open",
+   "keyword": "خبير SEO متخصص في بناء الروابط الخلفية (Backlinks) والنشر في المواقع الإخبارية الألمانية",
+   "level": null
+  },
+  {
+   "id": "mostaql-1301252",
+   "title": "خبير SEO وتسويق رقمي لتطوير شركة تشطيبات وإنشاءات في مصر وزيادة العملاء المحتملين",
+   "field": "seo",
+   "lang": "ar",
+   "budget_text": "250 دولار (يتجدد كل 3 أشهر)",
+   "budget_value": 250,
+   "posted": "2026-12-28",
+   "posted_text": "نُشر قبل يومين",
+   "source": "مستقل",
+   "url": "https://mostaql.com/project/1301252",
+   "summary": "سيو وتسويق لشركة تشطيبات في مصر، 250 دولار بتتجدد كل 3 أشهر — عقد مش مشروع لمرة واحدة. 16 عرض.",
+   "tags": [
+    "سيو",
+    "مصر",
+    "عقد متكرر"
+   ],
+   "added": "2026-12-30",
+   "verified_at": "2026-12-30",
+   "status": "open",
+   "keyword": "خبير SEO وتسويق رقمي لتطوير شركة تشطيبات وإنشاءات في مصر وزيادة العملاء المحتملين",
+   "level": null
+  },
+  {
+   "id": "mostaql-1300969",
+   "title": "فحص سيو الموقع وكتابه تقرير شامل",
+   "field": "seo",
+   "lang": "ar",
+   "budget_text": "250 دولار (مدة 3 أيام)",
+   "budget_value": 250,
+   "posted": "2026-12-27",
+   "posted_text": "نُشر قبل 3 أيام",
+   "source": "مستقل",
+   "url": "https://mostaql.com/project/1300969",
+   "summary": "فحص سيو + تقرير شامل في 3 أيام بـ250 دولار. 44 عرض — مزنوق جدًا بالعروض.",
+   "tags": [
+    "سيو",
+    "audit"
+   ],
+   "added": "2026-12-30",
+   "verified_at": "2026-12-30",
+   "status": "open",
+   "keyword": "فحص سيو الموقع وكتابه تقرير شامل",
+   "level": null
+  },
+  {
+   "id": "mostaql-1300971",
+   "title": "تحسين ظهور موقع شركة استشارات سعودية في نتائج بحث جوجل",
+   "field": "seo",
+   "lang": "ar",
+   "budget_text": "250 دولار (مدة 60 يوم)",
+   "budget_value": 250,
+   "posted": "2026-12-26",
+   "posted_text": "نُشر قبل 4 أيام",
+   "source": "مستقل",
+   "url": "https://mostaql.com/project/1300971",
+   "summary": "سيو لشركة استشارات سعودية، 250 دولار على 60 يوم، 13 عرض.",
+   "tags": [
+    "سيو",
+    "السعودية"
+   ],
+   "added": "2026-12-30",
+   "verified_at": "2026-12-30",
+   "status": "open",
+   "keyword": "تحسين ظهور موقع شركة استشارات سعودية في نتائج بحث جوجل",
+   "level": null
+  },
+  {
+   "id": "mostaql-1300131",
+   "title": "مطلوب مختص SEO",
+   "field": "seo",
+   "lang": "ar",
+   "budget_text": "250 دولار (مدة 7 أيام)",
+   "budget_value": 250,
+   "posted": "2026-12-22",
+   "posted_text": "نُشر قبل 8 أيام",
+   "source": "مستقل",
+   "url": "https://mostaql.com/project/1300131",
+   "summary": "مختص سيو لموقع: كلمات مفتاحية + محتوى + ربط بجوجل وخرائط، 250 دولار على 7 أيام. 34 عرض.",
+   "tags": [
+    "سيو"
+   ],
+   "added": "2026-12-30",
+   "verified_at": "2026-12-30",
+   "status": "open",
+   "keyword": "مطلوب مختص SEO",
+   "level": null
   }
  ],
  "fx": {
-  "usd_egp": 53.881803,
-  "as_of": "2026-12-29",
+  "usd_egp": 53.819963,
+  "as_of": "2026-12-30",
   "source": "open.er-api.com",
-  "note": "سعر مرجعي بتاريخ 29 ديسمبر 2026 — المعادل بالجنيه تقديري فقط"
+  "note": "سعر مرجعي بتاريخ 30 ديسمبر 2026 — المعادل بالجنيه تقديري فقط"
  },
- "part_time_streak": {
-  "days": 18,
-  "as_of": "2026-12-29"
- }
+ "part_time_streak": 19
 }
