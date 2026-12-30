@@ -5370,5 +5370,8 @@
   "source": "open.er-api.com",
   "note": "سعر مرجعي بتاريخ 30 ديسمبر 2026 — المعادل بالجنيه تقديري فقط"
  },
- "part_time_streak": 19
+ "part_time_streak": {
+  "days": 19,
+  "as_of": "2026-12-30"
+ }
 }
