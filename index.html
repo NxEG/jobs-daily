@@ -95,12 +95,14 @@ footer.foot p{margin:6px 0}
     <div class="stats">
       <div class="stat"><b id="statJobs">0</b><span>وظيفة</span></div>
       <div class="stat" id="statPartBox" role="button" tabindex="0" style="cursor:pointer" title="افتح تبويب دوام جزئى"><b id="statPart">0</b><span id="statPartLbl">دوام جزئي مطابق</span><span id="statPartAll" style="display:block;font-size:.7rem;color:var(--muted);margin-top:2px">من 9 إجمالًا</span></div>
+      <div class="stat" id="statNoSalBox" role="button" tabindex="0" style="cursor:pointer" title="افتح تبويب الإعلانات اللي راتبها مش معلن"><b id="statNoSal">0</b><span>براتب مش معلن</span><span id="statNoSalAll" style="display:block;font-size:.7rem;color:var(--muted);margin-top:2px">في مجالاتك · جزئي 0</span></div>
       <div class="stat"><b id="statFree">0</b><span>فريلانس</span></div>
       <div class="stat"><b id="statNew">0</b><span>مضاف اليوم</span></div>
     </div>
   </div>
   <div class="wrap" style="padding-top:0">
     <div class="count" id="ptStreak" style="background:#f3f6ff;color:#2b3f7a;border:1px solid #d3ddf7"></div>
+    <div class="count" id="twoNums" style="background:#eef7ee;color:#1f4d2b;border:1px solid #cfe6d4"></div>
     <div class="count" id="seoGap" style="background:#f6f3ff;color:#3b2b7a;border:1px solid #ded3f7"></div>
   </div>
 </header>
@@ -111,6 +113,7 @@ footer.foot p{margin:6px 0}
     <button class="tab" role="tab" aria-selected="false" data-panel="freelance">الفريلانس</button>
     <button class="tab" role="tab" aria-selected="false" data-panel="fx">رواتب بالعملة الأجنبية</button>
     <button class="tab" role="tab" aria-selected="false" data-panel="part">دوام جزئى</button>
+    <button class="tab" role="tab" aria-selected="false" data-panel="nosal">راتب مش معلن</button>
     <button class="tab" role="tab" aria-selected="false" data-panel="archive">الأرشيف</button>
   </nav>
 
@@ -216,6 +219,11 @@ footer.foot p{margin:6px 0}
     <div class="grid" id="gridPart"></div>
   </section>
 
+  <section class="panel" id="panel-nosal">
+    <div class="count" id="noSalNote"></div>
+    <div id="noSalGroups"></div>
+  </section>
+
   <section class="panel" id="panel-archive">
     <div class="count">كل تقرير يومي محفوظ كما نُشر. افتح أي يوم لعرض نسخته.</div>
     <div class="archive-list" id="archiveList"></div>
@@ -229,7 +237,7 @@ footer.foot p{margin:6px 0}
   <footer class="foot">
     <p><b>طريقة العمل:</b> كل رابط هنا اتفتح واتأكد إنه شغّال يوم النشر. الراتب ونوع الدوام منقولين من الإعلان نفسه؛ ولو الرقم جاي من تقدير الموقع مكتوب «تقدير الموقع» جنبه، ولو مش معلن مكتوب «غير مذكور» من غير تخمين.</p>
     <p><b>المصادر: Wuzzuf · NeoJeen · Forasna · Naqrajobs · wzzff · Wathaif · Egyjob · LinkedIn · Qarera · Ashby/Scale Army · Weekday · Breezy · Workable · mediabuyer.jobs — وshoghlmasr عناوين بس (أرقامه تقدير موقع)</b> — وطلبات الفريلانسر من مستقل وFreelancer.com. قايمة حالة كل مصدر (ومين بيدي رقم من صاحب العمل ومين تقدير موقع) في <a href="data/sources.json">data/sources.json</a>.</p>
-    <p>آخر رصد للوظايف: <span id="lastScan">31 ديسمبر 2026</span> · <span id="freshClaim">بتتحدّث لما يتنشر رصد جديد.</span></p>
+    <p>آخر رصد للوظايف: <span id="lastScan">1 يناير 2027</span> · <span id="freshClaim">بتتحدّث لما يتنشر رصد جديد.</span></p>
   </footer>
 </div>
 
@@ -287,8 +295,9 @@ function salaryNote(j){
   return '';
 }
 
-function cardJob(j){
+function cardJob(j,extraBadge){
   const badges=[];
+  if(extraBadge)badges.push('<span class="b below">'+esc(extraBadge)+'</span>');
   badges.push('<span class="b">'+esc(FIELD_AR[j.field]||j.field)+'</span>');
   if(j.keyword)badges.push('<span class="b kw">🔑 '+esc(j.keyword)+'</span>');
   if(j.work_type)badges.push('<span class="b '+(j.work_type==='part'?'part':'')+'">'+esc(TYPE_AR[j.work_type]||j.work_type)+'</span>');
@@ -420,6 +429,34 @@ function cardPart(j){
    +'<div class="actions"><a class="btn primary" href="'+esc(j.url)+'" target="_blank" rel="noopener noreferrer">افتح الإعلان</a><span class="meta"><span>اتحقق: '+bidi(esc(j.verified_at||''))+'</span></span></div>'
    +'</article>';
 }
+const NOSAL_GROUPS=[{k:'seo',t:'سيو',f:['seo']},{k:'marketing',t:'تسويق إلكتروني',f:['marketing']},{k:'design',t:'تصميم (جرافيك وويب)',f:['graphic','design','webdesign','web']},{k:'driver',t:'سواقة',f:['driver']}];
+function noSalLabel(j){const s=j.salary||{};if(s.source==='ad')return 'معلن تحت الحد';if(s.source==='estimate')return 'تقدير موقع';return 'مفيش رقم خالص';}
+function isNoSal(j){
+  if(j.status!=='open')return false;
+  if(((j.salary||{}).currency||'EGP')!=='EGP')return false;
+  if(isMatch(j))return false;
+  return NOSAL_GROUPS.some(g=>g.f.includes(j.field));
+}
+function noSalRows(){return (snap?snap.jobs:DATA.jobs).filter(isNoSal);}
+function renderNoSal(){
+  const rows=noSalRows();
+  const byLabel={};
+  rows.forEach(j=>{const l=noSalLabel(j);byLabel[l]=(byLabel[l]||0)+1});
+  $('#noSalNote').innerHTML='إعلانات في مجالاتك <b>مش مكتوب فيها رقم راتب من صاحب العمل</b> — دي منفصلة تمامًا عن عدّاد «مطابق براتب معلن» ومش داخلة فيه. الجزئي الأول في كل مجموعة. التفصيل: مفيش رقم خالص '+arN(byLabel['مفيش رقم خالص']||0,'وظيفة','وظائف')+' · تقدير موقع '+arN(byLabel['تقدير موقع']||0,'وظيفة','وظائف')+' · معلن تحت الحد '+arN(byLabel['معلن تحت الحد']||0,'وظيفة','وظائف')+'.';
+  $('#noSalGroups').innerHTML=NOSAL_GROUPS.map(g=>{
+    const list=rows.filter(j=>g.f.includes(j.field));
+    if(!list.length)return '';
+    list.sort((a,b)=>{
+      const pa=(a.work_type==='part')?0:1,pb=(b.work_type==='part')?0:1;
+      if(pa!==pb)return pa-pb;
+      return String(b.posted||b.added||'').localeCompare(String(a.posted||a.added||''));
+    });
+    const part=list.filter(j=>j.work_type==='part').length;
+    return '<h2 style="margin:22px 0 10px;font-size:1.05rem">'+esc(g.t)+' — '+arN(list.length,'وظيفة','وظائف')+(part?' · جزئي '+part:'')+'</h2>'
+      +'<div class="grid">'+list.map(j=>cardJob(j,'«'+noSalLabel(j)+'»')).join('')+'</div>';
+  }).join('')||'<div class="empty">مفيش إعلانات في المسار ده النهاردة.</div>';
+  bindFavs(renderNoSal);
+}
 function renderPart(){
   const jobs=(snap?snap.jobs:DATA.jobs).filter(j=>j.work_type==='part'&&j.status==='open');
   const q=$('#qPart').value.trim().toLowerCase(),fF=$('#fFieldPart').value;
@@ -517,6 +554,11 @@ function setStats(){
   $('#statPart').textContent=partMatch;
   $('#statPartAll').textContent='من '+partAll+' إجمالًا';
   $('#statPartBox').title='افتح تبويب دوام جزئى: '+partAll+' وظيفة جزئي مسجّلة';
+  const ns=noSalRows();
+  $('#statNoSal').textContent=ns.length;
+  $('#statNoSalAll').textContent='في مجالاتك · جزئي '+ns.filter(j=>j.work_type==='part').length;
+  $('#statNoSalBox').title='افتح تبويب الإعلانات اللي راتبها مش معلن: '+ns.length+' إعلان';
+  $('#twoNums').textContent='الرقمين منفصلين ومش متخلطين: «مطابق براتب معلن» = الإعلان فيه رقم شهري ≥ 15,000 جنيه من صاحب العمل نفسه. «براتب مش معلن» = إعلان في مجالاتك بس الرقم مش مكتوب، أو تقدير موقع، أو معلن تحت الحد — بيتعرض كامل عشان تشوف الشركة، ومش داخل عدّاد المطابق.';
   $('#statFree').textContent=free.length;
   $('#statNew').textContent=m.filter(j=>j.added===(snap?snap.date:DATA.date)).length;
   $('#datePill').textContent=snap?('لقطة '+snap.date):(DATA.date||'—');
@@ -541,7 +583,7 @@ async function loadArchive(){
     const r=await fetch(b.dataset.snap+'?v='+Date.now(),{cache:'no-store'});snap=await r.json();
     document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.panel==='jobs'));
     document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('active',p.id==='panel-jobs'));
-    setStats();initFilters();renderJobs();
+    setStats();initFilters();renderJobs();renderNoSal();
   });
 }
 
@@ -551,6 +593,8 @@ document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{
   document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('active',p.id==='panel-'+t.dataset.panel));
   if(t.dataset.panel==='archive')loadArchive();
 });
+const nb=document.querySelector('#statNoSalBox');
+if(nb){nb.onclick=()=>openTab('nosal');nb.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openTab('nosal')}}}
 const pb=document.querySelector('#statPartBox');
 if(pb){pb.onclick=()=>openTab('part');pb.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openTab('part')}}}
 ['#qJobs','#fField','#fCity','#fType','#fSource','#fKeyword','#fSalary','#fDate','#sortJobs','#fBase','#onlyFav','#showNonMatch','#showArch'].forEach(s=>{
@@ -570,7 +614,7 @@ $('#resetF').onclick=()=>{['#qFree','#fFieldF','#fLangF','#fSourceF','#onlyFavF'
   }catch(e){document.querySelector('.wrap').insertAdjacentHTML('afterbegin','<div class="empty">تعذّر تحميل بيانات التقرير.</div>')}
   document.getElementById('synTable').innerHTML=SYN_TABLE.map(r=>'<tr><td>'+esc(r[0])+'</td><td>'+esc(r[1])+'</td></tr>').join('');
   setStats();
-  try{initFilters();renderJobs();renderFx();renderFree();renderPart()}catch(e){console.error('init failed',e);renderJobs();renderFree()}
+  try{initFilters();renderJobs();renderFx();renderFree();renderPart();renderNoSal()}catch(e){console.error('init failed',e);renderJobs();renderFree()}
 })();
 
 // === bidi isolation pass (29 Dec 2026) =====================================
