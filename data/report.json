@@ -1,6 +1,6 @@
 {
- "date": "2026-12-31",
- "generated_at": "2026-12-31T08:45:00+02:00",
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T09:00:00+02:00",
  "jobs": [
   {
    "id": "mediboost-senior-seo",
@@ -97,11 +97,12 @@
     "محتوى"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-29",
-   "status": "open",
+   "verified_at": "2027-01-01",
+   "status": "closed",
    "below_filter": false,
    "keyword": "SEO Specialist",
-   "level": null
+   "level": null,
+   "apply_note": " — الصفحة بتقول إن الإعلان اتقفل، فاتعلّم مقفول بتاريخ 2027-01-01."
   },
   {
    "id": "aloy-seo",
@@ -196,11 +197,12 @@
     "تجارة إلكترونية"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-29",
-   "status": "open",
+   "verified_at": "2027-01-01",
+   "status": "closed",
    "below_filter": false,
    "keyword": "SEO Specialist",
-   "level": null
+   "level": null,
+   "apply_note": " — الصفحة بتقول إن الإعلان اتقفل، فاتعلّم مقفول بتاريخ 2027-01-01."
   },
   {
    "id": "keb-seo-crm",
@@ -228,11 +230,12 @@
     "IT"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-29",
-   "status": "open",
+   "verified_at": "2027-01-01",
+   "status": "closed",
    "below_filter": false,
    "keyword": "SEO Specialist",
-   "level": null
+   "level": null,
+   "apply_note": " — الصفحة بتقول إن الإعلان اتقفل، فاتعلّم مقفول بتاريخ 2027-01-01."
   },
   {
    "id": "cntxt-performance-marketing",
@@ -644,11 +647,12 @@
     "سائق"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-29",
-   "status": "open",
+   "verified_at": "2027-01-01",
+   "status": "closed",
    "below_filter": false,
    "keyword": "Driver",
-   "level": null
+   "level": null,
+   "apply_note": " — الصفحة بتقول إن الإعلان اتقفل، فاتعلّم مقفول بتاريخ 2027-01-01."
   },
   {
    "id": "icrc-driver",
@@ -675,11 +679,12 @@
     "منظمات"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-29",
-   "status": "open",
+   "verified_at": "2027-01-01",
+   "status": "closed",
    "below_filter": false,
    "keyword": "Driver",
-   "level": null
+   "level": null,
+   "apply_note": " — الصفحة بتقول إن الإعلان اتقفل، فاتعلّم مقفول بتاريخ 2027-01-01."
   },
   {
    "id": "naqrajobs-driver-giza",
@@ -1174,11 +1179,12 @@
     "تسويق أداء"
    ],
    "added": "2026-12-13",
-   "verified_at": "2026-12-31",
-   "status": "open",
+   "verified_at": "2027-01-01",
+   "status": "closed",
    "below_filter": false,
    "keyword": "Media Buyer",
-   "level": "senior"
+   "level": "senior",
+   "apply_note": " — الصفحة بتقول إن الإعلان اتقفل، فاتعلّم مقفول بتاريخ 2027-01-01."
   },
   {
    "id": "hooh-media-buyer",
@@ -1205,11 +1211,12 @@
     "وكالة"
    ],
    "added": "2026-12-13",
-   "verified_at": "2026-12-31",
-   "status": "open",
+   "verified_at": "2027-01-01",
+   "status": "closed",
    "below_filter": false,
    "keyword": "Media Buyer",
-   "level": null
+   "level": null,
+   "apply_note": " — الصفحة بتقول إن الإعلان اتقفل، فاتعلّم مقفول بتاريخ 2027-01-01."
   },
   {
    "id": "pavago-seo-aeo",
@@ -1332,11 +1339,12 @@
     "UI/UX"
    ],
    "added": "2026-12-13",
-   "verified_at": "2026-12-31",
-   "status": "open",
+   "verified_at": "2027-01-01",
+   "status": "closed",
    "below_filter": false,
    "keyword": "UI/UX Designer",
-   "level": null
+   "level": null,
+   "apply_note": " — الصفحة بتقول إن الإعلان اتقفل، فاتعلّم مقفول بتاريخ 2027-01-01."
   },
   {
    "id": "naqrajobs-driver-employees",
@@ -1363,11 +1371,12 @@
     "نقل موظفين"
    ],
    "added": "2026-12-13",
-   "verified_at": "2026-12-31",
-   "status": "open",
+   "verified_at": "2027-01-01",
+   "status": "closed",
    "below_filter": false,
    "keyword": "سائق خاص",
-   "level": null
+   "level": null,
+   "apply_note": " — الصفحة بتقول إن الإعلان اتقفل، فاتعلّم مقفول بتاريخ 2027-01-01."
   },
   {
    "id": "businesooq-driver-cash",
@@ -1394,13 +1403,13 @@
     "نقل أموال"
    ],
    "added": "2026-12-13",
-   "verified_at": "2026-12-29",
-   "status": "open",
+   "verified_at": "2027-01-01",
+   "status": "closed",
    "below_filter": true,
    "keyword": "Driver",
    "level": null,
    "apply_ok": false,
-   "apply_note": "الموقع نفسه مش راد النهاردة (connection timed out) — مش متأكد إن الإعلان اتشال ولا الموقع واقع، فمعلّم كده بدل ما أعلنه مقفول."
+   "apply_note": "الموقع نفسه مش راد النهاردة (connection timed out) — مش متأكد إن الإعلان اتشال ولا الموقع واقع، فمعلّم كده بدل ما أعلنه مقفول. — الصفحة بتقول إن الإعلان اتقفل، فاتعلّم مقفول بتاريخ 2027-01-01."
   },
   {
    "id": "egyjob-driver-tanour",
@@ -5500,16 +5509,38 @@
    "status": "open",
    "keyword": "مطلوب مختص SEO",
    "level": null
+  },
+  {
+   "id": "mostaql-1301906",
+   "title": "مطلوب متخصص SEO لتحسين ظهور متجر إلكتروني في نتائج البحث وزيادة الزيارات والمبيعات",
+   "field": "seo",
+   "lang": "ar",
+   "budget_text": "100 دولار (مدة 7 أيام)",
+   "budget_value": 100,
+   "posted": "2026-12-31",
+   "posted_text": "نُشر قبل 11 ساعة",
+   "source": "مستقل",
+   "url": "https://mostaql.com/project/1301906",
+   "summary": "سيو لمتجر إلكتروني: تحسين الظهور وزيادة الزيارات، 100 دولار على 7 أيام. 21 عرض مشروع مماثل — الميزانية أقل من مشاريع أمس.",
+   "tags": [
+    "سيو",
+    "e-commerce"
+   ],
+   "added": "2027-01-01",
+   "verified_at": "2027-01-01",
+   "status": "open",
+   "keyword": "SEO Specialist",
+   "level": null
   }
  ],
  "fx": {
-  "usd_egp": 53.44689,
-  "as_of": "2026-12-31",
+  "usd_egp": 53.362408,
+  "as_of": "2027-01-01",
   "source": "open.er-api.com",
-  "note": "سعر مرجعي بتاريخ 31 ديسمبر 2026 — المعادل بالجنيه تقديري فقط"
+  "note": "سعر مرجعي بتاريخ 1 يناير 2027 — المعادل بالجنيه تقديري فقط"
  },
  "part_time_streak": {
-  "days": 20,
-  "as_of": "2026-12-31"
+  "days": 21,
+  "as_of": "2027-01-01"
  }
 }
