@@ -1,6 +1,6 @@
 {
- "date": "2027-01-01",
- "generated_at": "2027-01-01T09:00:00+02:00",
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T08:50:00+02:00",
  "jobs": [
   {
    "id": "mediboost-senior-seo",
@@ -991,7 +991,7 @@
     "سيارة للإيجار"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "keyword": "سائق ليموزين / سيارة للإيجار",
@@ -1022,7 +1022,7 @@
     "سيدان"
    ],
    "added": "2026-12-12",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "keyword": "Driver",
@@ -1148,7 +1148,7 @@
     "تكنولوجيا"
    ],
    "added": "2026-12-13",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "keyword": "Graphic Designer",
@@ -1244,7 +1244,7 @@
     "remote"
    ],
    "added": "2026-12-13",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "keyword": "SEO Specialist",
@@ -1436,7 +1436,7 @@
     "توزيع"
    ],
    "added": "2026-12-13",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": true,
    "keyword": "سائق توصيل",
@@ -1449,7 +1449,7 @@
     "remote"
    ],
    "added": "2026-12-13",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "level": "senior",
@@ -1515,7 +1515,7 @@
     "remote"
    ],
    "added": "2026-12-13",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "level": null,
@@ -1548,7 +1548,7 @@
     "AI"
    ],
    "added": "2026-12-14",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "level": "senior",
@@ -1581,7 +1581,7 @@
     "العبور"
    ],
    "added": "2026-12-14",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "level": null,
@@ -1615,7 +1615,7 @@
     "remote"
    ],
    "added": "2026-12-14",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "level": "senior",
@@ -1878,7 +1878,7 @@
     "remote"
    ],
    "added": "2026-12-18",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "keyword": "SEO Specialist",
@@ -1947,7 +1947,7 @@
     "نمو"
    ],
    "added": "2026-12-18",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
@@ -2016,7 +2016,7 @@
     "إدارة"
    ],
    "added": "2026-12-18",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
@@ -2050,7 +2050,7 @@
     "فاخر"
    ],
    "added": "2026-12-18",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
@@ -2154,7 +2154,7 @@
     "أتمتة"
    ],
    "added": "2026-12-18",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
@@ -2188,7 +2188,7 @@
     "نمو"
    ],
    "added": "2026-12-18",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
@@ -2221,7 +2221,7 @@
     "تسويق"
    ],
    "added": "2026-12-18",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
@@ -2255,7 +2255,7 @@
     "B2B"
    ],
    "added": "2026-12-18",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
@@ -2360,7 +2360,7 @@
     "جزئي"
    ],
    "added": "2026-12-18",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
@@ -2394,7 +2394,7 @@
     "تجارة إلكترونية"
    ],
    "added": "2026-12-18",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "keyword": "Graphic Designer",
@@ -2427,7 +2427,7 @@
     "UI/UX"
    ],
    "added": "2026-12-18",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "keyword": "Graphic Designer",
@@ -2460,7 +2460,7 @@
     "جرافيك"
    ],
    "added": "2026-12-18",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "keyword": "Graphic Designer",
@@ -2494,7 +2494,7 @@
     "عافية"
    ],
    "added": "2026-12-18",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "keyword": "Graphic Designer",
@@ -2528,7 +2528,7 @@
     "فيديو"
    ],
    "added": "2026-12-18",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
@@ -2543,7 +2543,7 @@
     "إدارة"
    ],
    "added": "2026-12-19",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "level": "senior",
@@ -2576,7 +2576,7 @@
     "سوشيال"
    ],
    "added": "2026-12-19",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "level": null,
@@ -2839,7 +2839,7 @@
     "ووردبريس"
    ],
    "added": "2026-12-22",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "level": null,
@@ -2892,7 +2892,7 @@
     "عبوات"
    ],
    "added": "2026-12-23",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "level": null,
@@ -2925,7 +2925,7 @@
     "إدارة حسابات"
    ],
    "added": "2026-12-24",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "level": "senior",
@@ -2990,7 +2990,7 @@
     "دولار"
    ],
    "added": "2026-12-27",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
@@ -3024,7 +3024,7 @@
     "دولار"
    ],
    "added": "2026-12-27",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
@@ -3058,7 +3058,7 @@
     "دولار"
    ],
    "added": "2026-12-27",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
@@ -3092,7 +3092,7 @@
     "دولار"
    ],
    "added": "2026-12-27",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
@@ -3126,7 +3126,7 @@
     "دولار"
    ],
    "added": "2026-12-27",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
@@ -3160,7 +3160,7 @@
     "دولار"
    ],
    "added": "2026-12-27",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
@@ -3196,7 +3196,7 @@
     "remote"
    ],
    "added": "2026-12-27",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "level": null,
@@ -3229,7 +3229,7 @@
     "جرافيك"
    ],
    "added": "2026-12-28",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "level": null,
@@ -3262,7 +3262,7 @@
     "سوشيال"
    ],
    "added": "2026-12-29",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "keyword": "Digital Marketing Specialist",
@@ -3365,7 +3365,7 @@
    ],
    "keyword": "Graphic Designer",
    "added": "2026-12-29",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "level": null,
@@ -3432,7 +3432,7 @@
    ],
    "keyword": "Graphic Designer",
    "added": "2026-12-29",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "level": null,
@@ -3502,7 +3502,7 @@
     "manager"
    ],
    "added": "2026-12-30",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "keyword": "SEO & AEO Manager",
@@ -3538,7 +3538,7 @@
     "remote"
    ],
    "added": "2026-12-30",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "keyword": "Email & SMS Marketing Specialist",
@@ -3573,7 +3573,7 @@
     "remote"
    ],
    "added": "2026-12-30",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "keyword": "Affiliate Marketing Manager",
@@ -3608,7 +3608,7 @@
     "remote"
    ],
    "added": "2026-12-30",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "keyword": "Senior Web Developer",
@@ -3918,7 +3918,7 @@
     "remote"
    ],
    "added": "2026-12-31",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "status": "open",
    "below_filter": false,
    "keyword": "Paid Media Specialist",
@@ -4027,6 +4027,144 @@
    "apply_ok": true,
    "apply_note": "التقديم من صفحة الإعلان على Wuzzuf.",
    "part_time": true
+  },
+  {
+   "id": "ashby-tiktok-influencer-pt",
+   "title": "TikTok Influencer Recruiter (دوام جزئي)",
+   "company": "Scale Army (عن بُعد لمصر)",
+   "field": "marketing",
+   "city": "عن بُعد (مصر)",
+   "work_type": "part",
+   "part_time": true,
+   "remote": true,
+   "salary": {
+    "min": 1100,
+    "max": 1300,
+    "currency": "USD",
+    "source": "ad",
+    "note": ""
+   },
+   "posted": null,
+   "posted_text": "من لوحة وظائف الشركة (Ashby) — النهاردة",
+   "source": "Ashby / Scale Army",
+   "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/4fc0b548-0d63-4181-a3bd-5cc724471196",
+   "summary": "توظيف مؤثرين على تيك توك، دوام جزئي وعن بُعد من مصر، والراتب معلن بالدولار: 1,100–1,300 دولار شهريًا. الوظيفة توظيف مش إدارة حملات — سيبتها في تبويب العملة الأجنبية ومعلّم عليها جزئي.",
+   "tags": [
+    "tiktok",
+    "influencers",
+    "part-time",
+    "remote"
+   ],
+   "added": "2027-01-02",
+   "verified_at": "2027-01-02",
+   "status": "open",
+   "below_filter": false,
+   "keyword": "TikTok Influencer Recruiter",
+   "level": null,
+   "apply_ok": true,
+   "apply_note": "صفحة الوظيفة على Ashby فيها نموذج تقديم مباشر.",
+   "fx": true
+  },
+  {
+   "id": "wuzzuf-bensoliman-dm-manager",
+   "title": "Digital Marketing Manager – AI & Innovation",
+   "company": "Ben Soliman",
+   "field": "marketing",
+   "city": "المهندسين، الجيزة",
+   "work_type": "full",
+   "remote": false,
+   "salary": {
+    "min": null,
+    "max": null,
+    "currency": "EGP",
+    "source": "none",
+    "note": ""
+   },
+   "posted": "2026-12-27",
+   "posted_text": "نُشر قبل 6 أيام على Wuzzuf",
+   "source": "Wuzzuf",
+   "url": "https://wuzzuf.net/jobs/p/u4p5s77glkb4-digital-marketing-manager-ai-innovation-ben-soliman-giza-egypt",
+   "summary": "مدير تسويق رقمي في المهندسين، والإعلان بيقبل دوام كامل أو جزئي أو مشروع. الراتب «Confidential» — مفيش رقم معلن، فمسجّل في مسار «براتب مش معلن».",
+   "tags": [
+    "تسويق",
+    "AI",
+    "جزئي متاح"
+   ],
+   "added": "2027-01-02",
+   "verified_at": "2027-01-02",
+   "status": "open",
+   "below_filter": true,
+   "keyword": "Digital Marketing Manager – AI & Innovation",
+   "level": null,
+   "apply_ok": true,
+   "apply_note": "التقديم من صفحة الإعلان على Wuzzuf."
+  },
+  {
+   "id": "wuzzuf-digital-presence-ads",
+   "title": "أخصائي الحضور الرقمي والحملات الإعلانية",
+   "company": "شركة معلنة بدون اسم (Confidential)",
+   "field": "marketing",
+   "city": "القاهرة",
+   "work_type": "full",
+   "remote": false,
+   "salary": {
+    "min": null,
+    "max": null,
+    "currency": "EGP",
+    "source": "none",
+    "note": ""
+   },
+   "posted": "2026-12-28",
+   "posted_text": "نُشر قبل 5 أيام على Wuzzuf",
+   "source": "Wuzzuf",
+   "url": "https://wuzzuf.net/jobs/p/geslkhrnlbly-akhsayy-alhdor-alrkmy-oalhmlat-alaaalany-digital-presence-paid-campaigns-specialist-alkahr-msr",
+   "summary": "حضور رقمي وحملات مدفوعة، والإعلان بيقبل كامل أو جزئي. الراتب غير معلن (Confidential).",
+   "tags": [
+    "تسويق",
+    "حملات مدفوعة",
+    "جزئي متاح"
+   ],
+   "added": "2027-01-02",
+   "verified_at": "2027-01-02",
+   "status": "open",
+   "below_filter": true,
+   "keyword": "أخصائي الحضور الرقمي والحملات الإعلانية",
+   "level": null,
+   "apply_ok": true,
+   "apply_note": "التقديم من صفحة الإعلان على Wuzzuf."
+  },
+  {
+   "id": "wuzzuf-rubiks-senior-graphic",
+   "title": "Senior Graphic Designer",
+   "company": "I'm Rubiks",
+   "field": "graphic",
+   "city": "شيراتون، القاهرة",
+   "work_type": "full",
+   "remote": false,
+   "salary": {
+    "min": null,
+    "max": null,
+    "currency": "EGP",
+    "source": "none",
+    "note": ""
+   },
+   "posted": "2026-12-27",
+   "posted_text": "نُشر قبل 6 أيام على Wuzzuf",
+   "source": "Wuzzuf",
+   "url": "https://wuzzuf.net/jobs/p/1jzuj3wunqxa-senior-graphic-designer-im-rubiks-cairo-egypt",
+   "summary": "سينيور جرافيك في شيراتون، والراتب مكتوب «Confidential» مع بونص ربع سنوي — يعني في حوافز بس مفيش رقم أساسي معلن، فمش مطابق.",
+   "tags": [
+    "جرافيك",
+    "senior"
+   ],
+   "added": "2027-01-02",
+   "verified_at": "2027-01-02",
+   "status": "open",
+   "below_filter": true,
+   "keyword": "Senior Graphic Designer",
+   "level": null,
+   "apply_ok": true,
+   "apply_note": "التقديم من صفحة الإعلان على Wuzzuf."
   }
  ],
  "freelance": [
@@ -5534,13 +5672,13 @@
   }
  ],
  "fx": {
-  "usd_egp": 53.362408,
-  "as_of": "2027-01-01",
+  "usd_egp": 53.339942,
+  "as_of": "2027-01-02",
   "source": "open.er-api.com",
-  "note": "سعر مرجعي بتاريخ 1 يناير 2027 — المعادل بالجنيه تقديري فقط"
+  "note": "سعر مرجعي بتاريخ 2 يناير 2027 — المعادل بالجنيه تقديري فقط"
  },
  "part_time_streak": {
-  "days": 21,
-  "as_of": "2027-01-01"
+  "days": 22,
+  "as_of": "2027-01-02"
  }
 }
